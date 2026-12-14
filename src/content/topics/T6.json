@@ -1,0 +1,401 @@
+{
+  "id": "T6",
+  "title": "The National Liberation Movement in Early 20th Century Kazakhstan: The Alash Movement",
+  "period": "1905–1920 (roots in the 1905 Revolution and the Karkaraly petition; Alash Orda dissolved by March 1920)",
+  "overview": "This topic traces Qazaq political activism from the 1905 Karkaraly petition through the 1916 revolt to the Alash movement and the Alash Orda government. The Karkaraly petition, most likely written by Akhmet Baitursynov and signed by 12,767 people at the Kuiandy fair, consolidated religious, educational, land and legal demands that stayed central to Qazaq politics until the empire collapsed. Uyama Tomohiko compares the 1916 revolt, a mass and largely uncoordinated movement, with the Alash movement, an intellectual-led project of state-building. He argues that the revolt was shaped as much by the hasty and legally dubious labour ukase of 25 June 1916, by rumour and by the absence of a sense of Russian citizenship as by long-term colonial oppression. The Alash movement, by contrast, was Western-oriented and sought autonomy inside a democratic Russian federal republic, not independence. Its provisional government, the Alash Orda, was created in December 1917 and dissolved in March 1920, after which its intellectuals contributed to Qazaq cultural life in the 1920s before being purged.",
+  "mustKnow": [
+    "The Karkaraly petition was submitted on 26 June 1905 by participants of the Kuiandy fair to the Chairman of the Committee of Ministers, Sergei Witte, not to the Tsar.",
+    "The petition was most likely written by Akhmet Baitursynov (1873–1937), then director of the Karkaraly primary school, and was also signed by Alikhan Bokeikhanov and Mirzhakip Dulatov.",
+    "The petition was verified by the signatures of 12,767 people and demanded freedom of conscience and confession, an elected spiritual administration, Qazaq-language education alongside Russian, land rights and a Qazaq-language press.",
+    "On 25 June 1916 an imperial ukase conscripted male inorodtsy aged 19–43 for rear labour and defence works, which triggered the 1916 revolt.",
+    "Uyama rejects the simple formula that colonial oppression was the cause (prichina) and the ukase only the pretext (povod), arguing the ukase's haste, imprecision and illegality were themselves decisive.",
+    "The 1916 revolt lacked common leaders and a shared programme, with khans elected by single tribes or volosts; the Torghay revolt under Amangeldi Jmanov was the exception, mobilising up to 50,000 people and building a quasi-state.",
+    "The First All-Qazaq Congress in July 1917 decided to found a national party, named Alash, and the Second All-Qazaq Congress in December 1917 created the provisional government Alash Orda with 15 Qazaqs and 10 non-Qazaqs.",
+    "Alash never advocated independence: its November 1917 draft programme demanded a democratic federal republic of autonomous states, and Bokeikhanov declared 'We are zapadniki', looking West through Russia.",
+    "In the November–December 1917 Constituent Assembly elections Alash won 85.6% in Semipalatinsk uezd and 75.0% in Torghay and Ural'sk oblasts, showing that opposing the revolt cost the intellectuals no popularity.",
+    "The Alash Orda expelled the Bolsheviks from Semipalatinsk in June 1918 after the Czechoslovak Legion revolt but still deferred final decisions, including the land question, to an All-Russian Constituent Assembly.",
+    "The Alash Orda was dissolved by March 1920, and its amnestied intellectuals contributed to the flowering of Qazaq culture in the 1920s before almost all were purged in the late 1920s and 1930s.",
+    "Uyama concludes that Islam served as an ideology of resistance but not of state-building in either movement."
+  ],
+  "timeline": [
+    {
+      "date": "26 June 1905",
+      "event": "Karkaraly petition of the Kuiandy fair participants to the Chairman of the Committee of Ministers, signed by 12,767 people."
+    },
+    {
+      "date": "October 1905",
+      "event": "Bokeikhanov takes part in the founding congress of the Constitutional Democratic (Kadet) Party."
+    },
+    {
+      "date": "Late 1905 – early 1906",
+      "event": "Bokeikhanov and Baitursynov help organise congresses of Qazaq Kadets in Ural'sk and Semey, raising the issue of settler colonisation."
+    },
+    {
+      "date": "1906–1907",
+      "event": "Four Qazaqs elected to the First State Duma (including Bokeikhanov) and five serve in the Second Duma; the last Qazaq representatives until the end of the Tsarist regime."
+    },
+    {
+      "date": "1913",
+      "event": "The newspaper Qazaq begins publication, around which a loose but large intellectual group forms."
+    },
+    {
+      "date": "1914",
+      "event": "At the Fourth All-Russian Muslim Congress Bokeikhanov says Qazaqs are 'only half-Muslim' and the shari'a is harmful to them, provoking accusations of backing Russification."
+    },
+    {
+      "date": "27 November 1915",
+      "event": "The Council of Ministers hesitates over extending military conscription to the inorodtsy."
+    },
+    {
+      "date": "25 June 1916",
+      "event": "Imperial ukase conscripts male inorodtsy aged 19–43 for rear labour, triggering the revolt."
+    },
+    {
+      "date": "7 August 1916",
+      "event": "Private conference of Qazaq intellectuals in Orenburg criticises hasty enforcement, manipulated lists and Cossack violence."
+    },
+    {
+      "date": "February 1917",
+      "event": "February Revolution; uprisings end elsewhere but continue in Torghay."
+    },
+    {
+      "date": "5 May 1917",
+      "event": "Provisional Government orders demobilisation of labourers; Erkin Dala ('Free Steppe') had formed from labourers and intellectuals."
+    },
+    {
+      "date": "April–May 1917",
+      "event": "Oblast congresses begin, with the Semipalatinsk congress (27 April–7 May) first raising autonomy."
+    },
+    {
+      "date": "July 1917",
+      "event": "First All-Qazaq Congress decides to found a national party, named Alash."
+    },
+    {
+      "date": "October 1917",
+      "event": "Qazaqs join the Siberian regional congress at Tomsk, provisionally joining Siberian autonomy while reserving a Qazaq one."
+    },
+    {
+      "date": "November 1917",
+      "event": "Alash draft programme adopted; Kokand (Turkistan) Autonomy founded with help from Shoqaev and Tynyshpaev."
+    },
+    {
+      "date": "December 1917",
+      "event": "Second All-Qazaq Congress establishes Alash Orda as a provisional government with a militia."
+    },
+    {
+      "date": "June 1918",
+      "event": "After the Czechoslovak Legion revolt Alash Orda expels the Bolsheviks from Semipalatinsk and restores Provisional Government laws."
+    },
+    {
+      "date": "October 1918",
+      "event": "Omsk Provisional Siberian government orders autonomies to dissolve; Alash outwardly complies but continues."
+    },
+    {
+      "date": "Spring 1919",
+      "event": "Baitursynov joins the Soviets; most activists remain with the Whites after the Cossack counteroffensive, and in summer 1919 Kolchak restores Qazaq courts working in Qazaq."
+    },
+    {
+      "date": "March 1920",
+      "event": "Alash Orda dissolved after the White defeat."
+    }
+  ],
+  "people": [
+    {
+      "name": "Akhmet Baitursynov (1873–1937)",
+      "role": "Writer, educator and linguist, most likely author of the Karkaraly petition, co-founder of Alash, and later a Soviet participant in Qazaq culture before being purged."
+    },
+    {
+      "name": "Alikhan Bokeikhanov (1866–1937)",
+      "role": "Middle Zhuz Chinggisid and scholar from Karkaraly district, Kadet activist and Duma deputy, leader of Alash, defender of adat over shari'a, and self-described zapadnik."
+    },
+    {
+      "name": "Mirzhakip (Mirzaqyp) Dulatov (1885–1935)",
+      "role": "Writer and Alash leader who signed the petition and argued in Oian, Qazaq! that the shari'a could reform levirate, polygamy and bride price."
+    },
+    {
+      "name": "Amangeldi Jmanov (1873–1919)",
+      "role": "Leader of the Torghay revolt, grandson of a Kenesary revolt hero, organiser of a quasi-state with military units and a secretariat; later joined the Reds."
+    },
+    {
+      "name": "Abdighapar Janbosynov (1870/71–1920)",
+      "role": "Khan elected by the Qypshaqs during the Torghay revolt; later fought the Soviets."
+    },
+    {
+      "name": "Ospan Sholaqov",
+      "role": "Khan elected by the Arghyns in Torghay, a descendant of the batyr Janibek rather than a Chingizid, with four sons of conscription age."
+    },
+    {
+      "name": "Maghjan Jumabaev (1893–1938)",
+      "role": "Poet who expressed nostalgia and moral superiority for steppe nomadic life."
+    },
+    {
+      "name": "Mukhamedjan Seralin (1872–1929)",
+      "role": "Intellectual who argued settlement was economically necessary given shrinking land and would help religious life (mosques, maktabs, madrasas)."
+    },
+    {
+      "name": "Baqytjan Qarataev (1860–1934)",
+      "role": "Critic of Bokeikhanov's anti-shari'a position, accusing him of serving Russification; this group later opposed Alash Orda and sided with the Bolsheviks or the Ulama Jam'iyyati."
+    },
+    {
+      "name": "Jihansha Seydalin (1877–1923)",
+      "role": "Muslim congress delegate who joined the attack on Bokeikhanov's stance on the shari'a."
+    },
+    {
+      "name": "Jihansha Dosmukhamedov (1886–1932)",
+      "role": "With Khalei Dosmukhamedov, led the independent Western branch of Alash based on the Ural'sk oblast congress."
+    },
+    {
+      "name": "Muhamedjan Tynyshpaev",
+      "role": "Qazaq activist who, with Shoqaev, helped found the Kokand (Turkistan) Autonomy in November 1917."
+    },
+    {
+      "name": "Mustafa Shoqaev",
+      "role": "Qazaq politician who helped found the Kokand autonomy and later led the Turkistan exile government."
+    },
+    {
+      "name": "Sergei Witte",
+      "role": "Foremost late-Tsarist statesman and Chairman of the Committee of Ministers, the addressee of the Karkaraly petition."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Inorodtsy",
+      "def": "Legal category of 'people of other tribes', exempt from military service under the 1913 Regulations; Tatars and Bashkirs were excluded from the category in this context."
+    },
+    {
+      "term": "Povinnost'",
+      "def": "Requisition obligation, the traditional basis of Russian mobilisation rather than civic consciousness."
+    },
+    {
+      "term": "Prichina and povod",
+      "def": "Cause versus pretext; Soviet and modern Qazaq scholarship cast colonial oppression as the cause and the 1916 ukase as the pretext, a split Uyama calls only partly true."
+    },
+    {
+      "term": "Uzyn qulaq",
+      "def": "'Long ears', rumours that outran the ukase and spread fears of being turned into soldiers or digging trenches under fire."
+    },
+    {
+      "term": "Qazattyq",
+      "def": "Holy war, a cry recorded during the 1916 revolt, alongside sejit (martyrdom) and fatwas declaring the conscription sunnat."
+    },
+    {
+      "term": "Adat",
+      "def": "Qazaq customary law, defended by Bokeikhanov against the shari'a."
+    },
+    {
+      "term": "Shari'a",
+      "def": "Islamic law; Dulatov wanted it to reform levirate, polygamy and bride price, while Bokeikhanov judged it unequal between men and women and excessively cruel in punishment."
+    },
+    {
+      "term": "Ereze",
+      "def": "Customary regulations enacted by inhabitants and applied by village and volost courts in the Alash programme."
+    },
+    {
+      "term": "Qalyn mal",
+      "def": "Bride price, one of the customary practices Dulatov hoped the shari'a would temper."
+    },
+    {
+      "term": "Zapadniki",
+      "def": "Westernisers; Bokeikhanov's self-description, meaning Qazaq intellectuals sought Western culture through Russia rather than from Mongolia or the East."
+    },
+    {
+      "term": "Alash Orda",
+      "def": "The provisional Qazaq government established by the Second All-Qazaq Congress in December 1917 with 15 Qazaqs, 10 non-Qazaqs and a militia; it was never officially proclaimed as autonomy."
+    },
+    {
+      "term": "Erkin Dala",
+      "def": "'Free Steppe', an organisation formed by labourers and intellectuals together during 1916–17."
+    },
+    {
+      "term": "Oblastnichestvo",
+      "def": "Siberian regionalism, the autonomy movement Alash provisionally joined at the Tomsk congress in October 1917."
+    },
+    {
+      "term": "Zemstvos",
+      "def": "Elective local self-government institutions that Qazaq liberals hoped to gain by demonstrating reliability in the war."
+    },
+    {
+      "term": "Quasi-state",
+      "def": "Uyama's term for the Torghay revolt organisation under Amangeldi, with chiliarchies, centuries and decuries, a secretariat, elbegi (mediators), a council of judges, zasaqsy (tax collectors) and qazynasy (fund-keepers)."
+    },
+    {
+      "term": "Steppe statute",
+      "def": "The 1891 statute (25 March) governing the Qazaq steppe, criticised in the petition for placing spiritual affairs under the Interior Ministry, requiring a Governor-General's permission for mosques and madrasas, and defining Qazaq land as state property."
+    },
+    {
+      "term": "Aul school",
+      "def": "Schools for Qazaq boys opened in the Steppe region from 1902; the petition complained they used Russian letters unsuited to Qazaq phonetics and refused to teach Qazaq grammar."
+    },
+    {
+      "term": "Musulmanabad",
+      "def": "A Muslim state proclaimed by Jizzakh uprising leaders in Central Asia in 1916."
+    }
+  ],
+  "debates": [
+    {
+      "question": "Was the 1916 revolt a national-liberation revolution or a largely uncoordinated mass explosion?",
+      "sides": [
+        {
+          "who": "Modern Qazaq historians such as M. Kozybaev",
+          "claim": "1916 was a 'revolution' and a 'national-liberation war' whose cause was colonial oppression."
+        },
+        {
+          "who": "Uyama Tomohiko",
+          "claim": "Such labels are misleading because they imply a coordinated movement with clear aims; the revolt was improvised, lacked common leaders and was shaped by administrative failure and rumour."
+        }
+      ],
+      "whyItMatters": "The label determines whether 1916 is treated as the founding moment of Qazaq nationhood or as a contingent collapse of colonial order."
+    },
+    {
+      "question": "Did the colonisation and the ukase cause the revolt, or was the ukase merely a pretext?",
+      "sides": [
+        {
+          "who": "Soviet and modern Qazaq scholarship",
+          "claim": "Colonial oppression was the cause (prichina) and the ukase only the pretext (povod)."
+        },
+        {
+          "who": "Uyama",
+          "claim": "The ukase's hasty, careless and legally dubious content, manipulated lists, poor communications and rumours were themselves decisive, and there was no sense of Russian citizenship among Central Asians."
+        }
+      ],
+      "whyItMatters": "It shifts responsibility from abstract oppression to concrete administrative decisions and to contingency."
+    },
+    {
+      "question": "Should Qazaq society follow the shari'a or customary law (adat)?",
+      "sides": [
+        {
+          "who": "Dulatov and Muslim reformers",
+          "claim": "The shari'a could reduce abuses such as levirate, excessive polygamy and qalyn mal."
+        },
+        {
+          "who": "Bokeikhanov",
+          "claim": "The shari'a does not treat men and women equally and prescribes excessively cruel punishments, so Qazaq customary law is preferable."
+        },
+        {
+          "who": "Qarataev, Seydalin and Lapin",
+          "claim": "Bokeikhanov's position served Russification and Christianisation."
+        }
+      ],
+      "whyItMatters": "It shaped later politics: the Alash programme adopted Bokeikhanov's compromise of a secular state, while his critics opposed Alash Orda and sided with the Bolsheviks or the Ulama Jam'iyyati."
+    },
+    {
+      "question": "Was the Alash movement separatist or autonomist?",
+      "sides": [
+        {
+          "who": "Alash leaders",
+          "claim": "Alash sought autonomy within a democratic Russian federal republic, never independence."
+        },
+        {
+          "who": "Soviet opponents and some contemporaries",
+          "claim": "The Alash Orda was a nationalist or bourgeois government allied with the Whites, a reading that justified its dissolution and later purges."
+        }
+      ],
+      "whyItMatters": "It decides whether Alash belongs to a liberal-reformist or a counter-revolutionary tradition in Qazaq history."
+    },
+    {
+      "question": "Did Islam serve as a state-building ideology in Qazaq movements?",
+      "sides": [
+        {
+          "who": "Uyama",
+          "claim": "Islam mobilised resistance in contradictory ways but no rebel leader explicitly called for an Islamic state."
+        },
+        {
+          "who": "Participants in the 1916 events",
+          "claim": "Cries of qazattyq and fatwas declaring the conscription obligatory or forbidden show mullahs split both ways."
+        }
+      ],
+      "whyItMatters": "It tests the assumption that a Muslim national movement necessarily aimed at an Islamic polity."
+    }
+  ],
+  "seminarQA": [
+    {
+      "q": "What are the main complaints in the Karkaraly petition?",
+      "a": "The petition attacks Russification in religious and cultural affairs, noting that the administration controls permission for mosques, Muslim schools and pilgrimage to Mecca, and has closed existing ones. It criticises the aul schools for using Russian letters that do not express Qazaq phonetics and refusing Qazaq grammar, the closure of the Omsk gymnasium boarding school, and the diversion of Qazaq stipend funds and 80,000 rubles of local tax to other purposes. It also protests land dispossession through the Steppe statute and resettlement, the lack of a Qazaq-language newspaper, Russian-only administration and courts, peasant administrators and rural police, and the right of the Governor-General to administratively exile Qazaqs. It closes by demanding Qazaq deputies in the promised legislative assembly."
+    },
+    {
+      "q": "True or False: the supporters of the petition wanted more opportunities for Qazaq children to study in Russian, since Russian would open wider prospects?",
+      "a": "Partly true but misleading. The petition does ask for 'mandatory instruction in the language of the state' alongside instruction in the children's own language and the introduction of Qazaq grammar. However, it sharply criticises the Russification policy and says Qazaqs distrust the administration's Russian schools while Muslim schools are forbidden. The emphasis is on bilingual, properly organised education, not on Russian as the sole path."
+    },
+    {
+      "q": "True or False: the Kuiandy fair participants questioned the authority of the Russian administration to grant or withhold the right of pilgrimage?",
+      "a": "True. The petition states that permission to build a mosque, open a Muslim school or go on pilgrimage to Mecca legally belongs to the administration, that such permission is very difficult to obtain, and that petitions often go unanswered. It demands freedom of conscience and confession, an elected spiritual administration independent of the state, and a secure procedure for schools and mosques."
+    },
+    {
+      "q": "True or False: the petition denied the Qazaqs' voluntary appeal for Russian subjecthood?",
+      "a": "False. It affirms it: the administration 'has completely lost sight' of the fact that the steppe was never conquered but voluntarily accepted Russian subjecthood. The Qazaqs argue they did so for external defence without expecting interference in internal affairs, which is precisely why they regard religious coercion as a breach of that bargain."
+    },
+    {
+      "q": "True or False: the petition raises women's rights more strongly than land use?",
+      "a": "False. Women's rights are not an explicit theme; the petition concerns confessional freedom, education, land, language of administration and justice. Land is a major request, arguing that resettlement takes the best tracts and fresh water and that Qazaq land should be recognised as their property."
+    },
+    {
+      "q": "True or False: the petition demanded freedom of conscience and freedom of confession?",
+      "a": "True. It states it is necessary to establish freedom of conscience and freedom of confession, together with an elected Qazaq spiritual administration, a secure procedure for building schools and mosques, an end to censorship of religious books in Qazaq, Tatar and Arabic, and the transfer of parish records to the spiritual administration."
+    },
+    {
+      "q": "Why was the petition addressed to the Chairman of the Committee of Ministers rather than to the Tsar?",
+      "a": "Because the Tsar had lost legitimacy after the bloody suppression of the peaceful demonstration in St Petersburg in January 1905. The addressee, Sergei Witte, held a largely powerless post at the time but was the foremost statesman of the late empire and was about to lead the peace talks with Japan. The petition was written amid months of strikes, demonstrations and peasant insurrections, one day after the crushing of the Łódź workers' uprising and one day before the Potemkin mutiny."
+    },
+    {
+      "q": "What were the peculiarities or drawbacks of the 1916 ukase, and did the steppe population see itself as Russian citizens?",
+      "a": "The ukase of 25 June 1916 covered ages 19–43, an unworkable range, and laid down no quota or selection rules because detailed regulations were never made. It was issued with little consultation, on a doubtful legal basis, without a census to check lists, so volost officials could manipulate them and the rich could bribe them. Uyama argues ordinary people did not see themselves as Russian citizens with equal duties, which was understandable given unequal treatment, and this absence of civic consciousness contributed to the panic."
+    },
+    {
+      "q": "How does Uyama portray the 1916 revolt, who led it, and how well was it coordinated?",
+      "a": "He portrays it as an improvised, largely local movement that began in panic, with attacks on officials, tearing up of conscription lists, flight and hiding. There were no common leaders or shared programme; khans were elected by single tribes or volosts, as in Yrghyz uezd where each of the six Junior Juz subtribes elected its own khan. Torghay was the exception, with up to 50,000 mobilised, prepared organisation under Amangeldi Jmanov, two elected khans and a quasi-state with a secretariat, mediators, judges and tax collectors."
+    },
+    {
+      "q": "How does modern Qazaq scholarship depict the revolt, and does Uyama agree?",
+      "a": "Modern Qazaq historians often call 1916 a 'revolution' and 'national-liberation war' and stress colonial oppression as its cause. Uyama finds these labels misleading because they suggest a coordinated movement with clear aims, and he treats the cause/pretext split as only partly true. He is more sympathetic to document-based research than to conceptual labels."
+    },
+    {
+      "q": "How did Qazaq intellectuals perceive adat and shari'a, and what was Bokeikhanov's position on women's rights?",
+      "a": "Dulatov wanted the shari'a to reform levirate, excessive polygamy and bride price, while Bokeikhanov defended adat, arguing the shari'a is unequal between men and women and punishes too cruelly. At the 1914 Muslim congress Bokeikhanov called Qazaqs 'only half-Muslim', and Qarataev, Seydalin and Lapin accused him of serving Russification. The Alash programme encoded his compromise: a secular state, with mullahs handling marriage, divorce, funerals and naming, but widows' remarriage disputes going to civil courts."
+    },
+    {
+      "q": "Did Qazaq intellectuals support the 1916 revolt?",
+      "a": "Mostly not. Although they criticised the ukase's hasty enforcement at the Orenburg conference of 7 August 1916, Bokeikhanov, Baitursynov and Dulatov wrote that Russians, Tatars and neighbours were 'burning in fire' and Qazaqs could not remain untouched, since unarmed labour seemed insulting and resistance far more dangerous than compliance. In Torghay villagers ignored Baitursynov's pleas. In 1916 some mullahs and elders also urged submission, and later the intellectuals partnered with labourers in Erkin Dala and helped them adapt in Minsk, Kiev and elsewhere."
+    },
+    {
+      "q": "Did Alash Orda's agenda change between 1917 and 1919?",
+      "a": "The goal of autonomy inside a federal Russia stayed constant, but the means shifted with circumstances. After October 1917, seen as anarchy, the Second Congress created Alash Orda but hesitated to proclaim autonomy officially, and it was never officially proclaimed. In June 1918 it expelled the Bolsheviks from Semipalatinsk, annulled Soviet decrees, restored Provisional Government laws, created military councils, oblast and uezd councils, courts and a tax monopoly, yet still deferred final decisions to a Constituent Assembly. In 1919 some, like Baitursynov, joined the Soviets while most stayed with the Whites, and the Alash Orda was dissolved in March 1920."
+    },
+    {
+      "q": "How did Alash relate to Siberian, Ural and Turkestan neighbours?",
+      "a": "In October 1917 Qazaqs joined the Tomsk Siberian regional congress and provisionally joined Siberian autonomy while reserving a Qazaq one; the Omsk government later ridiculed it as 'Eralash Orda'. Bokeikhanov rejected joining the Turkistan autonomy, saying it would be like tying a camel and a donkey to the cart, yet Shoqaev and Tynyshpaev helped found the Kokand autonomy in November. Internally, the Dosmukhamedov brothers led a Western branch in Ural'sk oblast that Omsk ordered dissolved in October 1918."
+    },
+    {
+      "q": "What were the educational demands of the petition and their religious dimension?",
+      "a": "The petition demanded Qazaq grammar in aul schools, instruction in the children's own language plus the state language, restoration of closed boarding schools including the Omsk gymnasium one, a new boarding school in Semipalatinsk gymnasium, and more stipends for professional and higher education. It noted that 80,000 rubles of local Qazaq tax were managed by the administration, which gave interest-free loans to third parties, including 47,000 rubles for the Akmolinsk military governor's house. The religious request was for inherent freedom of conscience, an elected spiritual administration, and an end to censorship of Qazaq, Tatar and Arabic religious books."
+    },
+    {
+      "q": "What Russian imperial policies does Uyama attribute the major public discontent to?",
+      "a": "Uyama points to land confiscation and Russian migration, which Turkistan's Governor-General Samsonov himself warned had already made Qazaqs and Qyrghyz discontented, and to an administration that denied political rights while demanding service. He also stresses the wartime burden of taxes, requisitions and the traditional povinnost' system of obligation, resting on subjects who had no sense of Russian citizenship. The immediate grievance in 1916 was the 25 June ukase drafting men aged 19-43 for rear labour."
+    },
+    {
+      "q": "How did World War I affect the people inhabiting the Steppe?",
+      "a": "Russia mobilised enormously (10,168,000 soldiers by 1 September 1915 and 14,293,000 by 1 November 1916), which shifted resources to munitions and crippled civilian industry and railways. The Steppe population faced war taxes and requisitions, and Qazaqs donated money, horses and yurts to the army, though Uyama notes war burdens met little resistance before 1916. In 1916 the labour ukase brought conscription, panic and the revolt with its violent suppression; inorodtsy had previously been exempt from military service under Article 42 of the 1913 Regulations."
+    },
+    {
+      "q": "What were the main causes of the 1916 revolt, long-term and short-term, and what is the difference between cause (prichina) and pretext (povod)?",
+      "a": "Long-term causes (pre-1914) are colonial land confiscation, Russian resettlement, legal and administrative inequality and the absence of citizenship rights; short-term causes (1914-1918) are the war's taxes and requisitions, the labour shortage, the 25 June 1916 ukase and the rumours around it. The prichina/povod formula says oppression was the cause and the ukase only the pretext. Uyama calls it only partly true, since the ukase's haste, lack of quota and selection rules, doubtful legality, manipulated lists, poor communications and rumour were themselves decisive."
+    },
+    {
+      "q": "Which complaints in the Karkaraly petition were most important to its authors?",
+      "a": "The readings do not weigh the petition's clauses directly, so this is partly interpretive; the religious and land demands are the most developed in summaries of the text - confessional freedom, an elected spiritual administration, and Qazaq land recognised as Qazaq property - alongside Qazaq-language education and courts. Bokeikhanov later noted that ordinary Qazaqs felt religious issues more than political representation, which supports ranking religion highly. The petition aggregated the concerns of 12,767 signatories, so no single ranking can be certain."
+    }
+  ],
+  "traps": [
+    "Do not date Alash from 1905: Uyama dates the movement properly from summer 1917, although its roots lie in the 1905 Kadet initiative and the Qazaq newspaper of 1913.",
+    "Do not say Alash demanded independence; it sought autonomy within a democratic Russian federal republic, and the Alash Orda autonomy was never officially proclaimed.",
+    "Do not describe 1916 as fully coordinated with common leaders; khans were elected per tribe or volost, and Torghay was the exception.",
+    "Do not claim the Karkaraly petition denied Russian subjecthood or put women's rights first; it affirmed voluntary subjecthood and did not raise women's rights explicitly.",
+    "Do not confuse the petition's date and addressee: 26 June 1905, to Sergei Witte as Chairman of the Committee of Ministers, not to the Tsar.",
+    "Do not say Islam was the state-building ideology; Uyama concludes it served as an ideology of resistance only."
+  ],
+  "sources": [
+    "Seminar 6 Slides.pdf.txt",
+    "Seminar 6 The Karkaraly Petition.pdf.txt",
+    "T5_uyama_1916_alash.md"
+  ]
+}

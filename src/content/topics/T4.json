@@ -1,0 +1,715 @@
+{
+  "id": "T4",
+  "title": "The Colonisation of Kazakhstan by the Russian Empire",
+  "period": "c. 1723–1917 (from the Dzungar crisis and Abulkhair's oath to the end of the Steppe Statute era)",
+  "overview": "Topic 4 follows Russia's relationship with the Kazakhs from negotiated eighteenth-century oaths and contested khan titles to bureaucratic districts and, by 1900, mass settler colonisation justified by statistical surveys. Noda shows that Abulkhair's 1730 petition and 1731 Quran oath were read by Russia as subjection (poddanstvo) while Kazakhs treated them as situational formalities, and that the khan title became the hinge of Russian–Qing rivalry until the 1822 Regulation abolished khanship in the Middle Juz and reclassified Kazakhs as inorodtsy. Campbell shows that after the 1891 Steppe Statute allowed seizure of 'surplus' Kazakh land, expeditions from Shcherbina's (1896–1903) to Kuznetsov's (1907) defined how much land nomads 'needed' and therefore how much could be handed to peasant settlers. Each revision lowered the norms as resettlement became a state priority, so the norms were political choices dressed as measurements. Together the readings present colonisation as uneven and contested, shaped by Kazakh diplomacy, rival empires and the production of knowledge.",
+  "mustKnow": [
+    "Abulkhair of the Small Juz sent his envoy to Ufa on 20 July 1730, and his petition of 8 September 1730 was read by the Russian government as a wish to be 'completely subject' to the empress.",
+    "Empress Anna approved the petition on 19 February 1731 and Abulkhair swore poddanstvo on the Quran on 10 October 1731, but Noda calls the subjection 'formal and superficial' because elders resisted and the Middle and Great Juz sent no hostages or yasak.",
+    "The Dzungar invasion of 1723–1725, which Noda calls the 'Barefoot Retreat' and Kazakh memory often calls the 'Years of the Great Disaster', destroyed the unified khanate and left three Juz under separate khans.",
+    "Kazakhs used situational words for subjection (ra'īyat, tāba', bodam, albatu) while Russia meant poddanstvo, a tax-based legal dependence, and the Qing meant albatu, duties owed to the Ejen emperor.",
+    "Ablai balanced Russia and the Qing: he took the Qing title han in 1757 while presenting the same meeting to Russia as a peace, and Russia recognised him as khan in 1778 after he became khan in 1771.",
+    "The 1822 Regulation of 22 June 1822 (the statute on the 'Sibirskie Kirgizy', part of Speransky's Siberian reforms) created the Western Siberian Governor-Generalship at Tobol'sk with Omsk province, replaced khans with elected three-year agha-sultans and classified Kazakhs as inorodtsy.",
+    "Article 78 of the 1822 Regulation forbade Kazakhs to cross district borders, and yasak was fixed at one percent of livestock per kibitka after a five-year exemption.",
+    "Russia was cautious about creating districts in the Great Juz because its pastures bordered Qing territory, refusing Siuk's request for districts in 1824 and Adil's children in 1823 because the Qing respected them.",
+    "The Steppe Statute of 1891 allowed surplus Kazakh land (izlishki) to be seized for other state needs once a norm (norma) of land needed per household had been defined.",
+    "Shcherbina's Expedition (1896–1903) produced 13 volumes using a budget method, and its knowingly high norms (livestock norm raised from 16 to 24) were further raised by the Ministry of Agriculture's 25 per cent addition.",
+    "Kuznetsov's 1907 Akmolinsk revision cut norms by at least half and raised the Petropavlovsk land fund from 738,603 to 1,583,362 desiatinas, even though Kokshetau budgets showed falling grain, milk and meat consumption.",
+    "The Pahlen senatorial inquest of 1908–09 condemned norming as irrational and corrupt in practice, yet the norms survived because Krivoshein, Glinka and the Duma ignored or rejected his report."
+  ],
+  "timeline": [
+    {
+      "date": "1680–1715",
+      "event": "Reign of Tauke khan; after his death the Kazakhs split into three Juz with separate khans."
+    },
+    {
+      "date": "1710–1748",
+      "event": "Reign of Abulkhair as khan in the Small Juz."
+    },
+    {
+      "date": "1723–1725",
+      "event": "Dzungar invasion of the Kazakh steppe, the 'Barefoot Retreat' (Aqtaban shubryndy), dated by Noda 1723–1725 and often given as 1723–1727 under the name 'Years of the Great Disaster'."
+    },
+    {
+      "date": "20 July 1730",
+      "event": "Abulkhair's envoy reaches Ufa."
+    },
+    {
+      "date": "8 September 1730",
+      "event": "Abulkhair's petition, written in Tatar in Arabic script, is sent to the Russian government."
+    },
+    {
+      "date": "19 February 1731",
+      "event": "Empress Anna approves the Kazakh petition."
+    },
+    {
+      "date": "10 October 1731",
+      "event": "Abulkhair swears poddanstvo and kisses the Quran, as Tevkelev had been instructed."
+    },
+    {
+      "date": "1732",
+      "event": "Semeke swears an oath of loyalty."
+    },
+    {
+      "date": "1733",
+      "event": "Great Juz sultans petition Russia."
+    },
+    {
+      "date": "November 1740",
+      "event": "Abulkhair travels to Khiva, invited to be khan, with the Russians Gladyshev and Muravin."
+    },
+    {
+      "date": "1740",
+      "event": "Nadir Shah takes Khiva; Jolbars is killed."
+    },
+    {
+      "date": "14 April 1742",
+      "event": "Galdan Tsering demands hostages, residency at Turkistan and a fox fur from every Small Juz household on pain of annihilation."
+    },
+    {
+      "date": "1748",
+      "event": "Abulkhair dies; Elizaveta recognises Nurali, who rules only the Small Juz."
+    },
+    {
+      "date": "1757",
+      "event": "Ablai opens relations with the Qing and receives the Qing title han; Russia presents the Ayaguz meeting of June 1757 as a 'conclusion of peace'."
+    },
+    {
+      "date": "1771",
+      "event": "Ablai becomes khan of the Middle Juz."
+    },
+    {
+      "date": "1778",
+      "event": "Russia formally recognises Ablai's khan title."
+    },
+    {
+      "date": "1781",
+      "event": "Ablai dies; his son Wali succeeds him."
+    },
+    {
+      "date": "23 January 1782",
+      "event": "Wali informs Russia of his accession after first reporting to the Qing; a second coronation with a Quran oath follows at Petropavlovsk."
+    },
+    {
+      "date": "1785",
+      "event": "Nurali is deposed."
+    },
+    {
+      "date": "1795",
+      "event": "A petition is raised for Wali's dethronement."
+    },
+    {
+      "date": "1797",
+      "event": "Khan Advisory Board established."
+    },
+    {
+      "date": "1801",
+      "event": "The Bokei (Inner) Orda is created across the Ural."
+    },
+    {
+      "date": "1810",
+      "event": "Khoqand takes Tashkent; southern Kazakhs 'who follow Tashkent' pay alim and zaqat to the Qoshbegi."
+    },
+    {
+      "date": "1812–1819",
+      "event": "Bokei is khan; Russia approves him in 1816 in Wali's place."
+    },
+    {
+      "date": "1821",
+      "event": "Wali's rule ends and Nesselrode orders the choice of a new khan postponed."
+    },
+    {
+      "date": "22 June 1822",
+      "event": "The Regulation on the 'Sibirskie Kirgizy' (the 1822 Regulation) and the statute on inorodtsy are issued as part of the Siberian reforms."
+    },
+    {
+      "date": "1824",
+      "event": "First districts, Karkarali and Kokchetau, are organised; Siuk's request for a Great Juz district is refused."
+    },
+    {
+      "date": "1838",
+      "event": "Khobdo sends 1500 troops against Kerei raiders; the Kerei pay compensation but refuse to surrender their sultans."
+    },
+    {
+      "date": "1844",
+      "event": "The Kokpekti district is formed, the last in Noda's account."
+    },
+    {
+      "date": "1891",
+      "event": "The Steppe Statute authorises seizure of surplus Kazakh lands for other state needs."
+    },
+    {
+      "date": "1895",
+      "event": "Planning conference: establish which lands can support only nomadic stock raising and what guarantees year-round livestock keeping."
+    },
+    {
+      "date": "1896–1903",
+      "event": "The Shcherbina Expedition compiles statistical surveys of the steppe, producing 13 volumes."
+    },
+    {
+      "date": "1897",
+      "event": "Kaufman's audit criticises the expedition's methods while urging modification rather than abolition."
+    },
+    {
+      "date": "1899",
+      "event": "Smirnov's audit accepts many criticisms but recommends larger margins of error, which removed a brake on seizure."
+    },
+    {
+      "date": "1904",
+      "event": "Consensus shifts in favour of resettlement (Witte, Plehve, Kulomzin conference)."
+    },
+    {
+      "date": "1905",
+      "event": "Sedel'nikov publishes 'The Battle for Land on the Kazakh Steppe'; after 1905 the Resettlement Administration moves to GUZiZ; Semirech'e is reopened temporarily."
+    },
+    {
+      "date": "1906",
+      "event": "Stolypin makes resettlement a priority; Vasil'chikov argues the government should not support nomadism at the expense of landless Russian peasants."
+    },
+    {
+      "date": "1907",
+      "event": "Kuznetsov revises the Akmolinsk norms downward; Lykoshin chairs a conference on zemleustroistvo."
+    },
+    {
+      "date": "1908",
+      "event": "Grodekov resigns; Nicholas II orders a senatorial inquest under Count Pahlen in June."
+    },
+    {
+      "date": "1908–1909",
+      "event": "The Semirech'e crisis: Pahlen investigates, and the norms remain in force."
+    },
+    {
+      "date": "1910",
+      "event": "Pahlen's 18 volumes are published; Semirech'e is permanently reopened to resettlement."
+    },
+    {
+      "date": "1911",
+      "event": "A conference rejects Pahlen's administrative recommendations."
+    }
+  ],
+  "people": [
+    {
+      "name": "Abulkhair (r. 1710–1748)",
+      "role": "Small Juz khan who petitioned Russia in 1730 and swore allegiance in 1731, then used Russian ties in his 1740 Khiva adventure."
+    },
+    {
+      "name": "Empress Anna",
+      "role": "Russian empress who approved the Kazakh petition in February 1731 and received Abulkhair's reports."
+    },
+    {
+      "name": "Tevkelev",
+      "role": "Russian envoy instructed to take Abulkhair's oath on the Quran in 1731."
+    },
+    {
+      "name": "Semeke",
+      "role": "Khan who swore loyalty to Russia in 1732."
+    },
+    {
+      "name": "Nadir Shah",
+      "role": "Persian ruler who took Khiva in 1740 and addressed Abulkhair as vali-yi Qazaq, ignoring Russia's claims."
+    },
+    {
+      "name": "Muravin",
+      "role": "Russian envoy who told Nadir Shah that Abulkhair was a Russian subject, though Abulkhair's own letter omitted this."
+    },
+    {
+      "name": "Galdan Tsering",
+      "role": "Dzungar ruler who demanded hostages, residence at Turkistan and a fur from each Small Juz household in 1742."
+    },
+    {
+      "name": "Nepliuev",
+      "role": "Russian official who insisted the Kazakhs were vernopoddannye and sent a copy of the oath."
+    },
+    {
+      "name": "Manji",
+      "role": "Dzungar noyan who replied that, given Russian–Dzungar friendship, the Kazakhs could not truly be Russian subjects."
+    },
+    {
+      "name": "Tsewang Rabtan",
+      "role": "Dzungar ruler whose campaigns against the Kazakhs opened the invasion of the 1720s, the catastrophe Kazakhs call the Years of the Great Disaster."
+    },
+    {
+      "name": "Abulmanbet",
+      "role": "Middle Juz khan recognised by Russia in 1740."
+    },
+    {
+      "name": "Nurali",
+      "role": "Abulkhair's son, recognised by Elizaveta in 1748 as Small Juz khan and deposed in 1785."
+    },
+    {
+      "name": "Ablai (khan 1771–1781)",
+      "role": "Middle Juz leader who held both Qing and Russian recognition, practising bilateral diplomacy."
+    },
+    {
+      "name": "Wali (khan 1781–1821)",
+      "role": "Ablai's son who continued the double policy but faced growing Russian suspicion and a rival in Bokei."
+    },
+    {
+      "name": "Bokei",
+      "role": "Rival khan approved by Russia in 1816; after his death in 1819 no Middle Juz khan was recognised."
+    },
+    {
+      "name": "Nesselrode",
+      "role": "Russian foreign minister who ordered the choice of a new khan postponed in 1821."
+    },
+    {
+      "name": "Sibanqul",
+      "role": "Qing taiji title-holder who sheltered Naiman fugitives inside Qing-recognised grazing grounds."
+    },
+    {
+      "name": "Jankhoja",
+      "role": "Qing wang under whom the Nazar Naiman came to consider themselves Qing subjects."
+    },
+    {
+      "name": "M. M. Speransky",
+      "role": "Architect of the Siberian reforms of which the 1822 Regulation on the Siberian Kirgizy formed part."
+    },
+    {
+      "name": "F. A. Shcherbina",
+      "role": "Head of the 1896–1903 statistical expedition, a Kuban Cossack priest's son and former Populist exile who used the budget method."
+    },
+    {
+      "name": "Älikhan Bökeikhanov",
+      "role": "Kazak participant in the Shcherbina Expedition and later autonomist; Campbell suspects his hand in the Pavlodar volume."
+    },
+    {
+      "name": "Zhaqïp-Mirza Aqbaev",
+      "role": "Kazak participant in the Shcherbina Expedition."
+    },
+    {
+      "name": "Sedel'nikov",
+      "role": "Orenburg Cossack surveyor, expedition veteran and author of 'The Battle for Land on the Kazakh Steppe' (1905); expelled for opposing resettlement."
+    },
+    {
+      "name": "Chermak",
+      "role": "Expedition statistician kept under watch and arrested in 1903, after which the Omsk bureau was dispersed."
+    },
+    {
+      "name": "A. A. Kaufman",
+      "role": "Auditor of 1897 who criticised the surveys but put settler interests first."
+    },
+    {
+      "name": "Smirnov",
+      "role": "Auditor of 1899 who recommended larger margins of error rather than a halt."
+    },
+    {
+      "name": "M. A. Taube",
+      "role": "Baron who ordered surveyors to take about a third of the counted surplus."
+    },
+    {
+      "name": "S. N. Veletskii",
+      "role": "Resettlement statistician whose 1907 Semirech'e norms of 40–82 desiatinas were later condemned as hurried and corrupt."
+    },
+    {
+      "name": "Voronkov",
+      "role": "Veletskii's assistant who rebutted amateur district norms in 1908."
+    },
+    {
+      "name": "N. I. Grodekov",
+      "role": "Semirech'e Governor-General who argued the region 'should be primarily for the Russians' and resigned in 1908."
+    },
+    {
+      "name": "V. A. Mustafin",
+      "role": "Head of Grodekov's chancery who turned the 'idea of norming' against Veletskii's flimsy data."
+    },
+    {
+      "name": "P. I. Mishchenko",
+      "role": "Grodekov's successor, equally obstructive toward resettlement, later replaced by Samsonov."
+    },
+    {
+      "name": "Count K. K. von der Pahlen",
+      "role": "Baltic German lawyer and estate manager who led the 1908–09 senatorial inquest in Turkestan and condemned norms while remaining a colonisation advocate."
+    },
+    {
+      "name": "A. V. Krivoshein",
+      "role": "Minister who ignored Pahlen's criticisms."
+    },
+    {
+      "name": "G. V. Glinka",
+      "role": "Official who rejected Pahlen's findings in the Duma."
+    },
+    {
+      "name": "A. V. Samsonov",
+      "role": "Mishchenko's replacement, described as the compliant executor of Russian national interests."
+    },
+    {
+      "name": "Rumiantsev",
+      "role": "Head of a later Semirech'e expedition whose norms of 38–129 desiatinas were almost all higher than Veletskii's."
+    },
+    {
+      "name": "V. K. Kuznetsov",
+      "role": "Zemstvo statistician who revised the Akmolinsk norms in 1907 without new environmental research."
+    },
+    {
+      "name": "A. N. Troinitskii",
+      "role": "Semipalatinsk governor who thought Kuznetsov's norms too lenient."
+    },
+    {
+      "name": "P. A. Stolypin",
+      "role": "Prime minister who made resettlement a state priority after 1906."
+    },
+    {
+      "name": "B. A. Vasil'chikov",
+      "role": "Prince who argued in 1906 that the government should not support nomadism at the expense of landless Russian peasants."
+    },
+    {
+      "name": "A. I. Lykoshin",
+      "role": "Official who chaired the 1907 conference on zemleustroistvo."
+    },
+    {
+      "name": "A. B. Vrevskii",
+      "role": "Turkestan governor-general under whom resettlement into Semirech'e was banned."
+    }
+  ],
+  "terms": [
+    {
+      "term": "poddanstvo / poddannyi",
+      "def": "Russian 'subject status' / 'a subject', derived from dan' (tax); Noda renders it as subject status rather than vassalage because it implies tribute."
+    },
+    {
+      "term": "inorodtsy",
+      "def": "'Another genus', the legal category that replaced inoverets ('infidel') in 1822; Kazakhs under it paid tribute but were exempt from conscription and the poll tax."
+    },
+    {
+      "term": "yasak",
+      "def": "Tribute in fur or livestock; after 1822 it was one percent of livestock per kibitka after a five-year exemption."
+    },
+    {
+      "term": "amanat",
+      "def": "Hostages held to guarantee a subject people's loyalty; the Middle and Great Juz refused to provide them."
+    },
+    {
+      "term": "shert'",
+      "def": "An oath of loyalty sworn on the Quran."
+    },
+    {
+      "term": "khānlïq",
+      "def": "The Kazakh word for khan as a rank or title, as opposed to the Russian understanding of khan as an office to be filled."
+    },
+    {
+      "term": "agha-sultan",
+      "def": "Elected senior sultan heading a district after 1822: a Chinggisid töre, chosen for three years with the rank of major, assisted by two Russian and two Kazakh delegates."
+    },
+    {
+      "term": "prikaz / divan",
+      "def": "The district office after 1822, which collected taxes, took census and livestock data, formed punitive detachments and heard judicial cases."
+    },
+    {
+      "term": "albatu",
+      "def": "Qing term for subjects who owe duties (alban) to the Ejen emperor; Noda argues it was used generically, not as proof of Qing self-identification."
+    },
+    {
+      "term": "ejen",
+      "def": "The Qing emperor as master; some Kazakh letters say 'we follow the Ejen' without using albatu."
+    },
+    {
+      "term": "bodam",
+      "def": "A word for vassalage used by Kazakhs for both Russian and Khoqand subjection."
+    },
+    {
+      "term": "karun",
+      "def": "A Qing guard-post line that Kazakhs, and in practice both empires, treated as a legal border."
+    },
+    {
+      "term": "kibitka",
+      "def": "A tent or household, the unit on which yasak and land norms were calculated."
+    },
+    {
+      "term": "volost / aul",
+      "def": "Administrative sub-units below the district: a volost was headed by a hereditary Chinggisid sultan and an aul by a starshina or bi."
+    },
+    {
+      "term": "bi",
+      "def": "A clan elder and judge."
+    },
+    {
+      "term": "töre / sultan",
+      "def": "The Chinggisid aristocracy from whom khans and post-1822 agha-sultans were drawn."
+    },
+    {
+      "term": "Juz / orda",
+      "def": "The three Kazakh confederations (Great, Middle and Small), each of which became a separate khanate after 1723."
+    },
+    {
+      "term": "Orenburg",
+      "def": "Russian frontier town and administrative centre on the steppe border; Noda cites the Orenburg expedition and Commission archives, Sedel'nikov was an Orenburg Cossack, and the Small Juz Kazakhs were officially 'Orenburg Kirgiz'."
+    },
+    {
+      "term": "norma",
+      "def": "The land a statistical expedition deemed necessary for an average Kazakh household; multiplied by households and subtracted from total land, it gave the surplus."
+    },
+    {
+      "term": "izlishki",
+      "def": "The 'surplus' Kazakh lands left after the norm and seizable by the state under the 1891 Steppe Statute."
+    },
+    {
+      "term": "land / colonising fund",
+      "def": "The pool of expropriated land reserved for peasant settlers."
+    },
+    {
+      "term": "budget method",
+      "def": "Shcherbina's approach: detailed study of household income and outlay to establish needs in food and land, checked against mass data."
+    },
+    {
+      "term": "natural-historical regions",
+      "def": "Areas classified by soil, water and vegetation; Kaufman criticised the classification as arbitrary and blind to community land use."
+    },
+    {
+      "term": "zemleustroistvo",
+      "def": "Reorganisation of nomadic usufruct into fixed permanent allotments, with the remainder going to settlers."
+    },
+    {
+      "term": "anketnoe issledovanie",
+      "def": "Questionnaire survey of a few 'representative' townships, used by Veletskii in Semirech'e in place of full expedition research."
+    },
+    {
+      "term": "emkost'",
+      "def": "Colonising capacity, the notion that the steppe could absorb a calculable number of settlers."
+    },
+    {
+      "term": "correct colonization",
+      "def": "Willard Sunderland's term for orderly, scientised, systematic settlement, the ideal the norming system claimed to serve."
+    },
+    {
+      "term": "desiatina",
+      "def": "Russian land measure of about 2.7 acres; norms are expressed in it (e.g. Veletskii 40–82, Rumiantsev 38–129)."
+    }
+  ],
+  "debates": [
+    {
+      "question": "Were the Kazakh oaths of the 1730s–40s the completion of annexation?",
+      "sides": [
+        {
+          "who": "Soviet and later scholars (as summarised by Noda)",
+          "claim": "The oaths mark a real, if gradual, annexation of the Kazakh Juz."
+        },
+        {
+          "who": "Jin Noda",
+          "claim": "The subjection was 'formal and superficial': Kazakhs treated the oath as a formality while Russia read it as submission, and the relationship kept shifting with Dzungar, Qing, Khivan and Khoqand pressure."
+        }
+      ],
+      "whyItMatters": "It decides whether Kazakh history is told as a one-way conquest or as the diplomacy of a still-sovereign people between empires."
+    },
+    {
+      "question": "Can Kazakhs be called Qing subjects by 1800?",
+      "sides": [
+        {
+          "who": "Onuma",
+          "claim": "A 1800 letter by Jochi sultan using albatu shows Kazakh self-identification as Qing subjects."
+        },
+        {
+          "who": "Jin Noda",
+          "claim": "Kazakhs used albatu, bodam and other words loosely and situationally; Dair said 'we follow the Ejen' without albatu, and Ghubaidulla used albatu for Russian subjection."
+        }
+      ],
+      "whyItMatters": "The vocabulary of subjecthood is a translation problem, and reading one term as national allegiance distorts how Kazakhs navigated several empires."
+    },
+    {
+      "question": "Was Wali's Qing diplomacy real?",
+      "sides": [
+        {
+          "who": "V. Basin",
+          "claim": "Wali's Qing ties were largely unreal or insignificant."
+        },
+        {
+          "who": "Jin Noda",
+          "claim": "Wali reported to the Qing first, received an edict as heir to han, told Russia only in 1782 and kept envoys in Beijing, even if the 1785 Qing war edict is unverified."
+        }
+      ],
+      "whyItMatters": "If the Qing side is real, Russia-only accounts of the annexation of the Middle Juz are incomplete."
+    },
+    {
+      "question": "Was the 1822 Regulation a break or a continuation?",
+      "sides": [
+        {
+          "who": "Noda (on the reform's design)",
+          "claim": "It was a break in legal status: khanship ended, Kazakhs became inorodtsy under Omsk, and border crossing was forbidden."
+        },
+        {
+          "who": "Noda (on its practice)",
+          "claim": "It also preserved continuity, because agha-sultans were still Chinggisid töre, volost sultans stayed hereditary and clan structures were reused, but with their powers limited."
+        }
+      ],
+      "whyItMatters": "It shows how empire ruled through existing elites while narrowing their authority, the pattern later repeated in the land question."
+    },
+    {
+      "question": "Were the land norms objective measurements or political choices?",
+      "sides": [
+        {
+          "who": "Shcherbina's defenders and later officials (Kuznetsov, Krivoshein, Glinka)",
+          "claim": "The norms rested on scientific, statistical method and gave a rational basis for managed colonisation."
+        },
+        {
+          "who": "Ian Campbell",
+          "claim": "Norms were 'more political than their proponents ever publicly acknowledged': choices about the average household, pasture quality and livestock needs redistributed land, and later studies inexorably lowered the norms as resettlement became policy."
+        }
+      ],
+      "whyItMatters": "It asks whether expertise can be separated from the expropriation it enabled, and why critique strengthened rather than ended the system."
+    },
+    {
+      "question": "Is the link between statistics and imperial power 'entirely uncomplicated' or 'ambiguous'?",
+      "sides": [
+        {
+          "who": "Campbell's 'uncomplicated' side",
+          "claim": "Statistics supplied a legalistic, scientistic basis for expropriation on a huge scale, and after 1906 gained institutional backing under GUZiZ."
+        },
+        {
+          "who": "Campbell's 'ambiguous' side",
+          "claim": "Multiple generations of knowledge let colonisation be both implemented and contested, even by Kazakh intermediaries invoking older paternalist norms, until that space closed after 1906."
+        }
+      ],
+      "whyItMatters": "The answer determines whether Kazakh expertise is treated as an object of colonial policy or as a producer of knowledge that could sometimes restrain it."
+    },
+    {
+      "question": "Was resettlement modernisation or dispossession?",
+      "sides": [
+        {
+          "who": "Vasil'chikov, Kuznetsov and settler officials",
+          "claim": "Settlers brought markets, technology, schooling and example, and the government should not subsidise nomadism at the expense of landless Russian peasants."
+        },
+        {
+          "who": "Pahlen, Sedel'nikov and the Shcherbina volumes' critical sections",
+          "claim": "Kazaks were undercompensated or crowded out, norms concealed irrationality, and current resettlement practices would prepare an agrarian crisis in the borderlands."
+        }
+      ],
+      "whyItMatters": "Even Pahlen wanted 'a rich Russian colony and not a poor backwater', so the debate is about how empire should colonise, not whether it should."
+    }
+  ],
+  "seminarQA": [
+    {
+      "q": "Why did Abulkhair ask to become a Russian subject in 1730, and how did Russians and Kazakhs understand this differently?",
+      "a": "Abulkhair wanted protection and leverage amid Jungar and Torghut pressure after the disasters of the 1720s, and his envoy reached Ufa in July 1730. The Russian government read its Tatar-language petition in translation as 'desirous to be completely subject to Your Majesty'. Kazakhs, as Khodarkovsky argues and Noda follows, treated an oath as a practical formality rather than permanent legal submission."
+    },
+    {
+      "q": "How did Russia try to make the Kazakhs' submission binding, and why does Noda call it 'formal and superficial'?",
+      "a": "Russia relied on Quran oaths, hostages (amanat), yasak, caravan protection and later confirmation of khans. Yet elders refused, the Middle and Great Juz sent no hostages or taxes, and the Small Juz sometimes refused too, so Noda concludes that the Kazakhs never accepted the Russian meaning of the relationship."
+    },
+    {
+      "q": "How did Abulkhair use his Russian ties when dealing with Nadir Shah and Khiva, and what does this show?",
+      "a": "In November 1740 Abulkhair went to Khiva with the Russians Gladyshev and Muravin, and Muravin told Nadir Shah he was a Russian subject, although Abulkhair's own letter to Nadir left this out. Abulkhair soon fled, then told Anna that Khiva had wanted Russian subjection but Nadir had taken it, casting himself as Russia's agent. It shows how he played both sides while each empire ignored the relationship when it suited them."
+    },
+    {
+      "q": "What did Jungar pressure in the 1740s show about Kazakh loyalty to Russia?",
+      "a": "In April 1742 Galdan Tsering demanded that Abulmanbet and Batur live at Turkistan, send their sons as hostages and pay a fox fur per Small Juz household on pain of annihilation. Nepliuev insisted the Kazakhs were vernopoddannye, but the noyan Manji replied that, given Russian–Jungar friendship, they could not truly be Russian subjects. The oaths offered no protection, and Russia could only assert a claim."
+    },
+    {
+      "q": "How did Kazakhs, Russians and the Qing each understand being a 'subject', and why should we read Kazakh oaths carefully?",
+      "a": "Russians meant poddanstvo, a tax-based legal dependence; Qing officials meant albatu, duties owed to the Ejen emperor. Kazakhs used loose, situational words such as ra'īyat, tāba', bodam and albatu for whichever power mattered, often at the same time. Because these words were borrowed rather than translated into a single political concept, one oath cannot be read as exclusive allegiance."
+    },
+    {
+      "q": "Why does Noda study the title of 'khan', and how did Russian recognition compare with the khans' real authority?",
+      "a": "Kazakhs treated khānlïq as a rank or title, while Russians treated the khan as an office they appointed, and that gap drove interference in Qing titles. Ablai was khan from 1771 but Russia recognised the title only in 1778, and Russia had earlier called him only sultan while the Qing called him han. Recognition lagged behind and was manipulated against real authority."
+    },
+    {
+      "q": "How did Ablai keep the favour of both Russia and the Qing, and why did this depend on limited information?",
+      "a": "Ablai had sworn fealty to Russia in 1740, opened Qing relations in 1757 and accepted a Qing han title, while presenting the Ayaguz meeting to Russia as a 'conclusion of peace' and accepting a sword inscribed 'To my subject Ablai, sultan of the Kirgis-kazak'. Neither court knew the full content of his dealings with the other, so each read the same act differently. Limited information let both be satisfied until they compared notes."
+    },
+    {
+      "q": "How did Wali continue Ablai's approach, and why did it become harder to sustain?",
+      "a": "Wali reported to the Qing first, received an edict as heir to han, told Russia only on 23 January 1782, and took a second coronation with a Quran oath at Petropavlovsk. He kept sending envoys to Beijing, and an officer explained that 'the khan title is recognized by both the Russian and Qing empires'. Growing Russian power brought suspicion, a 1795 dethronement petition, trade interference in 1803 and the rival Bokei, so the double position became impossible."
+    },
+    {
+      "q": "Why did Russia stop recognising khans in the Middle Juz in the early nineteenth century?",
+      "a": "Khans tied to two empires were unreliable, as Wali's 1803 trade interference showed, and the khanal authority fragmented into several self-styled khans by 1817. After Bokei's death in 1819 no khan was recognised, and Nesselrode ordered the choice postponed in 1821. The 1822 reform then offered direct bureaucratic administration as the alternative."
+    },
+    {
+      "q": "How did Kazakhs and Russians understand the title 'khan' differently, and how did the khanship end in the Small Juz?",
+      "a": "For Kazakhs it was khānlïq, a rank within a Chinggisid order; for Russians a post to be confirmed or withheld. Russia recognised Nurali in 1748 and deposed him in 1785, later approving Bokei and then declining to name a Middle Juz khan. In the Small Juz the khanate ended after Shir-Ghazi's reign in the 1820s, when the district administration replaced it, and Kenesari's later claim is remembered as that of 'the last Kazakh khan'."
+    },
+    {
+      "q": "What was the 1822 Regulation meant to achieve, and how did it change the Kazakhs' legal position?",
+      "a": "The Regulation on the 'Sibirskie Kirgizy' of 22 June 1822, part of the Siberian reforms, replaced khanship with districts under elected agha-sultans and district offices. Kazakhs became inorodtsy under Omsk province, subject to yasak of one percent of livestock per kibitka after a five-year exemption, and Article 78 forbade crossing district borders. It was meant to make the Middle Juz legible and taxable rather than merely allied."
+    },
+    {
+      "q": "The Regulation abolished the khanship but gave sultans new roles. How did Russia combine continuity with control?",
+      "a": "Agha-sultans were still Chinggisid töre, volost sultans remained hereditary and clan structures were reused. But their term was fixed at three years, Russian delegates sat beside them, their rank was defined as major, and their districts were bounded. As Petersburg put it, 'the rank of khan had ceased to exist and no one could possess it'."
+    },
+    {
+      "q": "Why was Russia cautious about creating districts in the Great Juz, and where did Russian authority stop?",
+      "a": "Great Juz pasturelands bordered Qing territory, so Russia feared provoking the Qing. Siuk sultan petitioned in 1818 and asked for districts in 1824, but Russia refused, and in 1823 it also refused Adil's children because the Qing respected them; troops might verify, but Qing relations came first. Russian authority stopped at the district border, beyond which Russian law did not run."
+    },
+    {
+      "q": "How did Russia and the Qing deal with Kazakhs who crossed the border, and how did this change Kazakh ideas of allegiance?",
+      "a": "Both empires treated the karun line as a legal limit: the Qing executed raiders and demanded sultans, while Russia could neither pursue nor try people there, though some repatriations occurred (Qanbar, 1813). As borders hardened, Kazakhs with Qing ties, such as the Nazar Naiman under the Qing wang Jankhoja, began to think of themselves as Qing subjects. Kazakhs also used the gap to escape punishment or taxes."
+    },
+    {
+      "q": "Why does Noda argue that Kazakh–Russian relations must be studied together with Kazakh relations with the Qing and Khoqand?",
+      "a": "Each power reacted to the others: Russian recognition of khan titles, border negotiations and the 1822 districts were all shaped by Qing claims, while Khoqand's alim and zaqat after its takeover of Tashkent in 1810 created another pole of loyalty in the south. Russian sources alone cannot explain Kazakh decisions, because Ablai and Wali were acting on information from both courts. Noda therefore places Kazakh history inside the international relations of Central Eurasian empires."
+    },
+    {
+      "q": "Why did the tsarist state pay for statistical expeditions, and what was a land 'norm' supposed to allow it to do?",
+      "a": "The 1891 Steppe Statute allowed seizure of surplus Kazakh land only if the surplus could be defined, which required knowing need, total area and quality. A norm was the land deemed necessary for an average household; multiplied by households and subtracted from total land it produced the seizable surplus. Expeditions thus turned a legal permission into an operational land fund."
+    },
+    {
+      "q": "Why were land norms attractive to many different groups, and why does Campbell say they were more political than their defenders admitted?",
+      "a": "Norms looked scientific, were administratively simple and could satisfy Kazakh advocates of gradualism, governors wanting order and revenue, settlers wanting land, and Shcherbina himself, who saw them as temporary. But every technical choice, such as the 'average' household, pasture grading or the livestock figure, distributed land between nomads and settlers. As resettlement became policy, later studies inexorably lowered the norms while the rhetoric of managed colonisation survived."
+    },
+    {
+      "q": "How does Campbell connect the norming project to the aims of the late Russian Empire and to colonial practice elsewhere?",
+      "a": "It served Russification, modernisation, agrarian relief and security, and it exchanged expertise with other colonial powers, such as German East Africa's native reserve idea, French scientific institutions in the Maghreb and the US Dawes Act of 1887. Yet Russian statistics grew out of zemstvo practice, which could also be used to scrutinise officials. Campbell calls the project 'uniquely colonial' because reform was inseparable from colonisation and legal land estrangement."
+    },
+    {
+      "q": "Why was Shcherbina both a logical and an unusual choice to lead the expedition?",
+      "a": "He was logical because he had pioneered the budget method in Voronezh, exactly the expertise needed to establish household needs in food and land. He was unusual because he was a Populist exiled in 1877–1880, a latecomer to Moscow, and later a Kuban Rada figure, and his expedition employed suspect statisticians such as Sedel'nikov and Chermak along with Kazakh intellectuals Bökeikhanov and Aqbaev."
+    },
+    {
+      "q": "In what ways did the expedition's published volumes support settler colonisation, and in what ways did they question it?",
+      "a": "The 13 volumes used teleological district histories, described Kazakhs as 'half-wild men' and promised settlers would bring culture, labour and knowledge; Shcherbina, per Campbell and Rottier, saw virtue in sedentarisation. Yet volume seven warned of 'a true national tragedy' if the herder's age-old economy collapsed, and documented landlessness, rising rents and Kazakhs 'completely crowded out' in Omsk district. Ecologically, it concluded that 'the Kazak is the best and most desirable manager in the steppe semidesert'."
+    },
+    {
+      "q": "Why were Shcherbina's norms so high, and why does Campbell say they could be read in two contradictory ways?",
+      "a": "They rested on prosperous households as 'average', quality-graded pasture and a livestock norm raised from 16 to 24, so some households received over 500 desiatinas of poor pasture. They were high because many interests were satisfied at once, at a moment when regulation mattered more than mass settlement. The work was both unprecedentedly thorough and 'self-consciously incorrect', so both defenders and critics could use it."
+    },
+    {
+      "q": "What did Kaufman, Smirnov and Sedel'nikov each criticise about Shcherbina's work, and why did norming survive their criticism?",
+      "a": "Kaufman (1897) doubted the surveys, the commune-village borders and the arbitrary natural-historical regions but urged modification, not abolition. Smirnov (1899) accepted many charges as unfixable or minor and argued that approximate data sufficed, recommending larger error margins, which removed a brake on seizure. Sedel'nikov (1905) argued the legal preconditions were unmet and the norms rested 'on sand', with peasants taking Kazakhs' best land without recompense. Norming survived because no critic rejected the premise that economic knowledge should manage colonisation, and because the state wanted land."
+    },
+    {
+      "q": "How did state priorities change after 1904–1906, and what three methods did the state try in order to enlarge the land fund?",
+      "a": "Witte's modernisation and Plehve's agrarian fears had already pushed toward resettlement by 1904, and after 1905 Stolypin made it a priority under GUZiZ. The three methods were lowering the norms (Kuznetsov, Akmolinsk, 1907), zemleustroistvo (fixed smaller allotments urged by Stolypin and Vasil'chikov and debated at Lykoshin's 1907 conference), and opening closed regions, especially Semirech'e, banned under Vrevskii, reopened temporarily in 1905 and permanently in 1910."
+    },
+    {
+      "q": "How were the flaws critics found in Shcherbina's norms used differently once state priorities changed?",
+      "a": "Kaufman's, Smirnov's and Sedel'nikov's methodological charges were recycled as grounds for drastic revision rather than slower colonisation. Kuznetsov's brief condemned Shcherbina for ignoring Kazakh agriculture, lacking hay norms and inflating livestock figures. The 'idea of norming' itself was then turned against Veletskii's hurried Semirech'e numbers."
+    },
+    {
+      "q": "Why did Veletskii calculate Semirech'e's norms the way he did, and why did Turkestan officials attack them?",
+      "a": "Semirech'e was under the Steppe Statute without prior research while migrants poured in, and Veletskii, now managing the work, believed the region 'should be primarily for the Russians'. He used a simplified questionnaire in a few 'representative' townships with Voronkov, borrowed natural-historical regions and produced norms of 40–82 desiatinas, lower than the steppe's because nomads migrated less and farmed more, claiming they were maximal and therefore safe. Officials such as Mustafin attacked them because they were flimsy and because Grodekov wanted the 1901 circular's 25 per cent addition."
+    },
+    {
+      "q": "What did Pahlen find in Turkestan, and why does Campbell call his attack on norms 'paradoxical'?",
+      "a": "Pahlen found chaos, poverty, corrupt resettlement officials, undercompensated Kazakhs and drunken, diseased settlers farming extensively on the best soil. He concluded that every ruble spent on current resettlement prepared an agrarian crisis in the borderlands. The paradox is that he was no anti-imperialist, wanting 'a rich Russian colony and not a poor backwater', yet his defence of scientific integrity led him to attack the norms that served colonisation."
+    },
+    {
+      "q": "Why did the norms survive this 'highest-level challenge', and what changed on the ground as a result?",
+      "a": "Pahlen's 18 volumes gathered dust, a 1911 conference rejected his administrative recommendations, Krivoshein ignored him and Glinka rejected him in the Duma, while Mishchenko was replaced by the compliant Samsonov. The report itself was ambivalent and preferred Shcherbina's approach to the hurried numbers, and no alternative data existed while up to 60,000 settlers were landless. On the ground, resettlement into Semirech'e continued and Rumiantsev's new expedition produced higher norms of 38–129 desiatinas, at times 50 per cent above Veletskii's."
+    },
+    {
+      "q": "How did Kuznetsov justify sharply lowering Shcherbina's norms, and how did he present resettlement's effects as progress?",
+      "a": "Kuznetsov claimed superior objective data and irreversible change: the 'former vastness of the steppes has ceased to be', the nomad now lives 'within limits', and 'the time of concern and work has arrived' instead of 'lying about'. He depicted fewer poor households and more middling and rich ones, settlers supplying markets, technology and example, and Kazakhs becoming settled, legible, less bound by the clan principle and allegedly welcoming Russian culture. He also posited an absolute ceiling on stock raising, which naturalised the settlers' presence."
+    },
+    {
+      "q": "Why does Campbell conclude that Kuznetsov's claims 'were not actually true', and why were they accepted anyway?",
+      "a": "Kokshetau budgets showed declines of 8.1 per cent in grain, 21.5 in fat, 35.4 in milk and 61.6 in meat, while the claimed 86.2 per cent meat increase was conjured from slight differences in livestock weight, and Kuznetsov's own data showed only 20 per cent of Akmolinsk households sowing grain and falling sown area in Atbasar. The norms were accepted because officials 'hardly had the time or the expertise', the figures looked correct, and mass resettlement was already a political consensus. Petropavlovsk's fund rose from 738,603 to 1,583,362 desiatinas."
+    },
+    {
+      "q": "Why does Campbell describe the link between statistics and imperial power as both 'entirely uncomplicated' and 'ambiguous', and what was lost?",
+      "a": "It was 'entirely uncomplicated' because statistics gave a legalistic, scientistic basis for expropriating vast areas, backed after 1906 by GUZiZ. It was 'ambiguous' because successive generations of knowledge let colonisation be implemented and contested, even by Kazakh intermediaries invoking older paternalist norms. What was lost after 1906 was the participatory space in which Kazakh expertise could shape imperial policy, and Kazakhstan's steppe provinces received over a million settlers between 1893 and 1912."
+    }
+  ],
+  "traps": [
+    "Treating the 1731 Quran oath as completed annexation: Noda explicitly rejects that Soviet-era reading and calls the subjection formal and superficial.",
+    "Crediting Abulkhair's letter with announcing Russian subjecthood to Nadir Shah: it was Muravin who said it, while Abulkhair's own letter omitted it.",
+    "Assuming albatu proves Kazakh self-identification as Qing subjects: Noda shows Ghubaidulla used albatu for Russian subjection and Dair used the Ejen without albatu.",
+    "Assuming lower norms meant a more generous policy: Kuznetsov's lower norms doubled the Petropavlovsk land fund, while Shcherbina's high norms were also a political product of a moment when regulation mattered more than settlement.",
+    "Confusing the Semirech'e numbers: Veletskii's were 40–82 desiatinas and Rumiantsev's later 38–129 desiatinas, almost all higher, sometimes by 50 per cent.",
+    "Calling Pahlen an anti-colonial hero: he wanted 'a rich Russian colony and not a poor backwater', and he attacked the norms' irrationality in the name of better colonisation, not its end.",
+    "Dating the land-seizure law wrongly: it was the Steppe Statute of 1891, not the 1868 Provisional Statute, that authorised seizure of surplus Kazakh lands."
+  ],
+  "sources": [
+    "T4_noda_russian_advances.md",
+    "T4_campbell_norming_steppe.md",
+    "Cardiff Topic 4 2026NOVDEC.pptx.txt",
+    "Topic 4 Formative Assessment_.docx.txt"
+  ]
+}

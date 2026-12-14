@@ -1,0 +1,518 @@
+{
+  "id": "T5",
+  "title": "Resistance to Colonial Domination",
+  "period": "1773–1920 (Pugachev's revolt to the dissolution of the Alash Orda)",
+  "overview": "Between the 1770s and 1920, Qazaq resistance against the Russian Empire moved from steppe revolts against forts, land seizures and the abolition of the khanate (Pugachev, Syrym Datov, Zholaman Tlenshin, Kenesary Kasymov) to the mass revolt of 1916 and the political project of the Alash intelligentsia. Sabol argues that Kenesary's 1837–47 rebellion continued earlier insurrections, was driven above all by land and khanly authority, and had no deliberate national-liberative design, even though it has been celebrated later as a national-liberation movement. Uyama shows that the 1916 revolt was a mass uprising without common leaders or aims, produced by colonial policy together with the hasty, legally dubious 25 June ukase, rumour and the absence of any sense of Russian citizenship; Torghay under Amangeldy Jmanov was the exceptional quasi-state. The Alash movement, whose roots lie in the 1905 Karkaraly petition, became in 1917–20 a Western-oriented, reformist autonomy project inside a democratic Russian federal republic rather than a drive for independence. A central theme is historiographical: interpretations of both movements have tracked pre-revolutionary, Soviet and post-Soviet political needs rather than the events alone.",
+  "mustKnow": [
+    "In 1734 Abulkhair of the Kishi Zhuz swore submission to Russia, but he was seeking a title and assistance; St Petersburg read the oath as real subjection, encouraged by European ideas of the horde as the 'key and gate' of Asia.",
+    "Kazaks joined Pugachev's revolt of 1773–74 and besieged Orenburg, after which access to the Inner Side was further restricted.",
+    "Syrym Datov (Srym Batyr) led an Orta zhuz revolt from 1782–83 until 1797, when he was killed.",
+    "Speransky's 1822 reforms annexed the Kishi and Orta zhuz lands, imposed the okrug–volost–uezd–aul grid and labelled Orta zhuz Kazaks 'Siberian Kirgiz'; in 1824 the khan title was abolished and the first kibitka (yurt) tax imposed.",
+    "Kenesary Kasymov (born 1802, grandson of Ablai Khan) fought both Russia and Kokand and in December 1838 demanded the demolition of Aktau, other steppe establishments and the Akmolinsk tribunal (divan), plus the release of prisoners.",
+    "Sabol argues that the revolt had no deliberate national-liberative design: Kenesary's aims did not reach beyond reasserting his traditional authority as khan and halting Russian expansion.",
+    "Support for Kenesary was internecine and shifting across clans and zhuz, and troop estimates conflict: about 500 (tsarist officials), 6,000–10,000 (Bekmakhanov) and over 20,000 (his son).",
+    "The 25 June 1916 ukase drafted inorodtsy men aged 19–43 for rear labour without a census, quota rules or selection rules, so volost officials could manipulate lists and the rich could bribe them.",
+    "Uyama rejects the simple formula that oppression was the cause and the ukase only a pretext: its haste, imprecision, doubtful legality, poor communications and the rumours around it were themselves decisive causes.",
+    "Torghay was the exception: up to 50,000 people mobilised under Amangeldy Jmanov (1873–1919), with elected khans, chiliarchies and a quasi-state administration, continuing past the February Revolution.",
+    "The Karkaraly petition (26 June 1905), most likely written by Akhmet Baitursynov and signed by Alikhan Bokeikhanov and Mirzaqip Dulatov, demanded religious freedom, Qazaq land rights, Qazaq-language education and courts, and Qazaq deputies in the legislative assembly.",
+    "Alash never demanded independence: the Alash Orda, created in December 1917 as a provisional government of 15 Qazaqs and 10 non-Qazaqs, was dissolved by March 1920 and its intellectuals were later purged."
+  ],
+  "timeline": [
+    {
+      "date": "1716–1752",
+      "event": "Russia builds the Irtish fortified line (Omsk 1716, Semipalatinsk 1718, Pavlodar 1720, Ilek 1731, Orsk 1735, Orenburg 1743, Petropavlovsk 1752), a zone 4–7 miles wide and over 2,500 miles long with almost 40 forts."
+    },
+    {
+      "date": "1734",
+      "event": "Abulkhair of the Kishi Zhuz formally swears submission to Russia; the aqsaqaldar had not been consulted and forced the oath mission to take refuge."
+    },
+    {
+      "date": "1773–1774",
+      "event": "Kazaks join Pugachev's revolt and besiege Orenburg; afterwards access to the Inner Side is further restricted."
+    },
+    {
+      "date": "1775–1782",
+      "event": "Kazaks are barred from grazing west of the Ural, with offenders lashed or imprisoned, while Ural Cossacks hold the land as compensation for service."
+    },
+    {
+      "date": "1782–1797",
+      "event": "Syrym Datov (Srym Batyr) leads the Orta zhuz revolt; he is killed in 1797."
+    },
+    {
+      "date": "1801",
+      "event": "Paul I creates the Bukei (Inner) Horde west of the Ural."
+    },
+    {
+      "date": "1822",
+      "event": "Speransky's reforms annex the Kishi and Orta zhuz lands, impose the okrug–volost–uezd–aul grid and rename the Kazaks 'Siberian Kirgiz' and 'Orenburg Kirgiz'."
+    },
+    {
+      "date": "1822–1825",
+      "event": "Zholaman Tlenshin attacks Cossack settlements on the Ilek line over lost pasture rights; by 1825 the rebels are dispersed and he is exiled to Siberia."
+    },
+    {
+      "date": "1824",
+      "event": "The title of khan is abolished and the first kibitka (yurt) tax is imposed."
+    },
+    {
+      "date": "1836",
+      "event": "Sarzhan, Kenesary's brother, is killed near Tashkent; Kenesary takes over resistance to both Russia and Kokand."
+    },
+    {
+      "date": "December 1838",
+      "event": "Kenesary writes to Nicholas I demanding the demolition of Aktau, other steppe establishments and the Akmolinsk tribunal, and the release of imprisoned people and messengers."
+    },
+    {
+      "date": "1839",
+      "event": "Russia's Khivan campaign fails, losing nearly 1,000 men, with Perovskii barely escaping."
+    },
+    {
+      "date": "1840",
+      "event": "Khiva agrees to stop buying Russian slaves and soon abandons its claim to jurisdiction over the steppe."
+    },
+    {
+      "date": "June 1841",
+      "event": "Kenesary lists accumulated killings in a letter to the Orenburg Border Commission, calling the Russians 'leeches sucking the blood of the Kazaks'; a quryltai discusses making him khan of all Kazaks."
+    },
+    {
+      "date": "1844",
+      "event": "The revolt reaches its peak according to most scholars, while Kenesary's speed and fresh horses frustrate Russian troops."
+    },
+    {
+      "date": "1847",
+      "event": "After moving towards Semirechie, the Chinese border and the Tien Shan, Kenesary is betrayed and killed."
+    },
+    {
+      "date": "26 June 1905",
+      "event": "The Karkaraly petition, most likely written by Baitursynov, is sent from the Kuiandy fair to the Chairman of the Committee of Ministers with 12,767 signatures."
+    },
+    {
+      "date": "1913",
+      "event": "The newspaper Qazaq begins publication, around which a loose but large group of intellectuals coalesces."
+    },
+    {
+      "date": "27 November 1915",
+      "event": "The Council of Ministers hesitates over military conscription of inorodtsy after warnings that they did not regard Russia as their motherland."
+    },
+    {
+      "date": "25 June 1916",
+      "event": "The imperial ukase orders male inorodtsy aged 19–43 to be drafted for rear defence works and communications lines."
+    },
+    {
+      "date": "7 August 1916",
+      "event": "Qazaq intellectuals meet privately in Orenburg and criticise hasty enforcement, manipulated lists and Cossack violence; the lobbying achieves little."
+    },
+    {
+      "date": "February 1917",
+      "event": "The February Revolution ends most uprisings, but the Torghay revolt continues."
+    },
+    {
+      "date": "5 May 1917",
+      "event": "The Provisional Government orders the demobilisation of labourers."
+    },
+    {
+      "date": "July 1917",
+      "event": "The First All-Qazaq Congress decides to found a national party, named Alash."
+    },
+    {
+      "date": "November 1917",
+      "event": "The Alash draft programme is adopted, and the Kokand (Turkistan) Autonomy is proclaimed."
+    },
+    {
+      "date": "December 1917",
+      "event": "The Second All-Qazaq Congress creates the Alash Orda provisional government of 15 Qazaqs and 10 non-Qazaqs with a militia, but it never officially proclaims autonomy."
+    },
+    {
+      "date": "June 1918",
+      "event": "After the Czechoslovak Legion revolt, the Alash Orda expels the Bolsheviks from Semipalatinsk, annuls Soviet decrees and restores Provisional Government laws."
+    },
+    {
+      "date": "October 1918",
+      "event": "The Omsk government orders autonomies dissolved; Alash outwardly complies but continues to work."
+    },
+    {
+      "date": "1919",
+      "event": "Baitursynov joins the Soviets, while most activists stay with the Whites; Kolchak restores Qazaq courts working in Qazaq."
+    },
+    {
+      "date": "March 1920",
+      "event": "The Alash Orda is dissolved; amnestied intellectuals contribute to the 1920s cultural flourishing before almost all are purged in the late 1920s and 1930s."
+    }
+  ],
+  "people": [
+    {
+      "name": "Abulkhair",
+      "role": "Kishi Zhuz khan whose 1734 oath opened Russian influence; he wanted Russian support and an official title to strengthen his own position, not incorporation, and claimed to be khan of all the Kazaks."
+    },
+    {
+      "name": "Syrym Datov (Srym Batyr)",
+      "role": "Leader of the Orta zhuz revolt from 1782–83 to 1797, when he was killed; Sabol treats his rising as part of the long continuity of steppe resistance."
+    },
+    {
+      "name": "Isatai Taimanov",
+      "role": "Leader of a Qazaq resistance movement against colonial rule who is studied in this course alongside Makhambet Utemisov; he is not discussed in the assigned T5 texts, so no further details are asserted here."
+    },
+    {
+      "name": "Makhambet Utemisov",
+      "role": "Paired with Isatai Taimanov in this course as a leader of the same anti-colonial resistance movement; like Isatai he is absent from the assigned T5 readings, so no further details are asserted here."
+    },
+    {
+      "name": "Zholaman Tlenshin",
+      "role": "Led attacks on Cossack settlements on the Ilek line in 1822–25 over the loss of pasture rights; he was exiled to Siberia by 1825."
+    },
+    {
+      "name": "Kenesary Kasymov",
+      "role": "Grandson of Ablai Khan, born 1802 at Kokchetav and killed in 1847; leader of the 1837–47 revolt against Russia and Kokand, who sought to be recognised as khan and to halt Russian expansion."
+    },
+    {
+      "name": "Sarzhan",
+      "role": "Kenesary's brother, killed near Tashkent in 1836, after which Kenesary took over the resistance."
+    },
+    {
+      "name": "Kasym",
+      "role": "Kenesary's father, Ablai's son, whose 1824 protest to Governor-General Kaptsyvich complained that Russian posts, councils and taxes were destroying the old steppe order."
+    },
+    {
+      "name": "Ablai Khan",
+      "role": "Kenesary's grandfather, whose reign was remembered as a time of peace and whose name Kenesary's family used as a battle-cry (uran)."
+    },
+    {
+      "name": "Speransky",
+      "role": "Author of the 1822 'Regulations on Siberian Kirgiz' that annexed the steppe and imposed the okrug–volost–uezd–aul administration."
+    },
+    {
+      "name": "Nicholas I",
+      "role": "Tsar to whom Kenesary addressed his December 1838 demands and who was later told by Perovskii that the rebel had been pardoned."
+    },
+    {
+      "name": "V. A. Perovskii",
+      "role": "Orenburg military governor whose 1839 Khivan campaign failed; his 1841 report admitted that expeditions against Kenesary only punished whole tribes and intensified hatred of Russia."
+    },
+    {
+      "name": "Bekmakhanov",
+      "role": "Historian whose 1948 study, based on archives and folklore, portrayed the revolt as a national-liberation movement; attacked in the Soviet era, he 'recognised' his errors, and his work was republished in 1991."
+    },
+    {
+      "name": "Steven Sabol",
+      "role": "Historian of the Kenesary revolt who rejects the national-liberation label and reads its post-1991 celebration as a present-minded construction of national memory."
+    },
+    {
+      "name": "Eric Wolf",
+      "role": "Anthropologist whose colonial framework Sabol uses: conquest drives a 'wide wedge' into society, some regions stay anchored in tradition, and uncontrolled areas become 'sanctuaries' where leaders unite disassociated elements."
+    },
+    {
+      "name": "Mukhammedzhan Seralin",
+      "role": "Writer whose novel Top zharghan depicted Kenesary as a dishonest dictator enriching himself with biis and rich Kazaks."
+    },
+    {
+      "name": "Abai Kunanbaev",
+      "role": "Poet who, in contrast to Seralin, blamed Qazaq disunity and livestock-greed for the steppe's troubles."
+    },
+    {
+      "name": "Akhmet Baitursynov",
+      "role": "Educator, linguist and Alash leader (1873–1937), most likely author of the 1905 Karkaraly petition and later a co-founder of the Alash party; he joined the Soviets in 1919 and was purged."
+    },
+    {
+      "name": "Alikhan Bokeikhanov",
+      "role": "Qazaq political leader (1866–1937), signer of the Karkaraly petition, Kadet participant in 1905, and Alash's central figure, who declared 'We are zapadniki' and defended adat against the shari'a."
+    },
+    {
+      "name": "Mirzaqip Dulatov",
+      "role": "Writer (1885–1935) and Alash founder who signed the Karkaraly petition and argued in Oian, Qazaq! that the shari'a could reform levirate, polygamy and bride price."
+    },
+    {
+      "name": "Amangeldy Jmanov",
+      "role": "Torghay revolt leader (1873–1919), grandson of a Kenesary-revolt hero, who organised chiliarchies, centuries and decuries and redirected a prepared armed struggle against Tsarism; he later joined the Reds."
+    },
+    {
+      "name": "Abdighapar Janbosynov",
+      "role": "Qypshaq khan elected during the Torghay revolt (1870/71–1920), who later fought the Soviets."
+    },
+    {
+      "name": "Ospan Sholaqov",
+      "role": "Arghyn khan in Torghay, a descendant of the batyr Janibek and not a Chingizid, who had snatched conscription lists and had four sons of conscription age."
+    },
+    {
+      "name": "Baqytjan Qarataev",
+      "role": "Qazaq religious figure who, with Jihansha Seydalin and Seraly Lapin, accused Bokeikhanov of backing Russification and Christianisation at the 1914 Muslim congress; their group later opposed Alash Orda."
+    },
+    {
+      "name": "Jihansha Dosmukhamedov",
+      "role": "Leader (1886–1932), with Khalei Dosmukhamedov, of the independent Alash western branch around the 'Ojyl Walaaty' provisional government in Ural'sk oblast."
+    },
+    {
+      "name": "M. Kozybaev",
+      "role": "Post-Soviet Qazaq historian who called 1916 a 'revolution' and 'national-liberation war', a label Uyama finds misleading."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Barymta",
+      "def": "Dispute resolution by retaliation under customary law, read by Russians as theft and raiding."
+    },
+    {
+      "term": "Inorodtsy",
+      "def": "The empire's legal category for non-Christian subjects ('people of other tribes'), exempt from military service under Art. 42 of the 1913 Regulations, excluding Tatars and Bashkirs in 1916."
+    },
+    {
+      "term": "Povinnost'",
+      "def": "The traditional requisition obligation on which Russian mobilisation rested in the absence of civic consciousness in a non-nation-state."
+    },
+    {
+      "term": "Prichina vs povod",
+      "def": "Cause versus pretext: the Soviet and modern Qazaq formula that colonial oppression caused the 1916 revolt and the ukase merely triggered it, which Uyama calls only partly true."
+    },
+    {
+      "term": "Uzyn qulaq",
+      "def": "Rumours ('long ears') that outran the 1916 ukase, spreading fears of frontline service and trench digging under fire."
+    },
+    {
+      "term": "Qazattyq and sejit",
+      "def": "Holy war and martyrdom, invoked in 1916 sermons and fatwas, though many mullahs instead preached obedience."
+    },
+    {
+      "term": "Ereze",
+      "def": "Customary law regulations applied by village and volost courts under the Alash programme."
+    },
+    {
+      "term": "Qalyn mal and levirate",
+      "def": "Bride price and widow-marriage to a husband's kin, customs that Dulatov wanted the shari'a to reform and Bokeikhanov preferred to treat through adat."
+    },
+    {
+      "term": "Zapadniki",
+      "def": "Westernisers; Bokeikhanov's self-description, meaning Qazaqs should seek Western culture through Russia rather than towards Mongolia or the East."
+    },
+    {
+      "term": "Oblastnichestvo",
+      "def": "Siberian regionalism; in October 1917 Qazaqs provisionally joined the Siberian autonomy at Tomsk while reserving their own."
+    },
+    {
+      "term": "Zemstvos",
+      "def": "Elective local self-government institutions that Qazaq intellectuals hoped to gain by proving reliability during the war."
+    },
+    {
+      "term": "Elbegi, zasaqsy, qazynasy",
+      "def": "Torghay rebel officials: mediators, tax and food collectors, and fund-keepers, part of Uyama's 'quasi-state'."
+    },
+    {
+      "term": "Erkin Dala",
+      "def": "'Free Steppe', formed by 1916 labourers and intellectuals who followed the conscripts and helped them adapt."
+    },
+    {
+      "term": "Alash Orda",
+      "def": "The provisional Qazaq government created in December 1917, dissolved by March 1920; never officially proclaimed as an autonomy."
+    },
+    {
+      "term": "Musulmanabad",
+      "def": "The Muslim state urged by Jizzakh uprising leaders (isan Nazir Khoja, 'Jevachi' Abdurakhman Khoja and Qadi Turaqul Turadbekov), who also forcibly converted Russians."
+    },
+    {
+      "term": "Print-nationalism",
+      "def": "Sabol's term for late-19th and early-20th-century cultural resistance driven by native Qazaq publishing, especially Qazaq and Ai Qap."
+    },
+    {
+      "term": "Institutional vs collective memory",
+      "def": "Scholars and institutions shaping national identity versus the shared memory of a society; Sabol studies how historians' interpretations of Kenesary became national symbolism."
+    },
+    {
+      "term": "Kibitka tax",
+      "def": "The yurt tax first imposed in 1824 when the khan title was abolished."
+    },
+    {
+      "term": "Quryltai",
+      "def": "A steppe assembly; in 1841 one discussed making Kenesary khan of all Kazaks, though some refused and nothing came of it."
+    },
+    {
+      "term": "Quasi-state",
+      "def": "Uyama's description of Torghay's rebel organisation: khans, military ranks, a secretariat, courts and fiscal officials, without a fully formed state."
+    },
+    {
+      "term": "Aqsaqaldar",
+      "def": "Elders who had not been consulted when Abulkhair swore loyalty in 1734 and who forced the Russian oath mission to take refuge."
+    }
+  ],
+  "debates": [
+    {
+      "question": "Was Kenesary Kasymov's revolt a national-liberation movement?",
+      "sides": [
+        {
+          "who": "Steven Sabol (using Eric Wolf's colonial framework)",
+          "claim": "No: the revolt was widespread and continued earlier resistance, but it had no deliberate national-liberative design, its aims were khanly authority and halting Russian expansion, and its shifting clan support shows no sustained national unity; the later celebration says more about present political imperatives than about the events."
+        },
+        {
+          "who": "Bekmakhanov",
+          "claim": "Yes: his archival and folklore-based 1948 study treated the revolt as a national-liberation movement, a view that made the book an 'instant rare book' after official attacks."
+        },
+        {
+          "who": "Soviet historiography",
+          "claim": "The movement was national in character but reactionary in its feudal-patriarchal essence and resisted by the masses; the 1979 Istoriia Kazakhskoi SSR called Kenesary a 'prominent feudal' who saw the zhuz as hereditary property."
+        },
+        {
+          "who": "Post-Soviet Qazaq scholarship",
+          "claim": "The revolt was an anti-colonial national-liberation struggle and a symbol of national unity, a reversal of the Soviet verdict that Sabol respects but treats as present-minded overstatement."
+        }
+      ],
+      "whyItMatters": "The label decides whether Kazakhstan's national identity is presented as deep and continuous or as substantially modern, and it bears on the political claim that Kazakhstan 'is not an accident of history'; Sabol's print-nationalism argument places real national consciousness with the later Qazaq press."
+    },
+    {
+      "question": "What caused the 1916 revolt, and what kind of movement was it?",
+      "sides": [
+        {
+          "who": "Uyama Tomohiko",
+          "claim": "Colonial oppression interacted with the ukase's hasty, careless, legally dubious issuance, unworkable age range 19–43, manipulated lists, poor communications and rumour; the revolt lacked common leaders and shared aims, and the locally elected khans were amorphous, so it was not a coordinated state-building movement."
+        },
+        {
+          "who": "Soviet and modern Qazaq historiography (including Kozybaev)",
+          "claim": "Colonial oppression was the cause (prichina) and the ukase only the pretext (povod); 1916 is often called a 'revolution' or 'national-liberation war'."
+        },
+        {
+          "who": "Tsarist administrators",
+          "claim": "They blamed agitators and the untrustworthiness of the inorodtsy, though some, like Turkistan's Samsonov, had warned that land confiscation already created discontent."
+        }
+      ],
+      "whyItMatters": "If the ukase was merely a pretext, 1916 looks like a proto-national revolution with deep roots; if its making and enforcement were decisive, contingency, administrative failure and rumour matter, and the revolt's incoherence has to be explained rather than smoothed over."
+    },
+    {
+      "question": "Was Qazaq subjecthood to Russia voluntary or imposed?",
+      "sides": [
+        {
+          "who": "Karkaraly petition authors (1905)",
+          "claim": "The steppe was never conquered: Qazaqs voluntarily accepted Russian subjecthood for external defence and never anticipated interference in their internal affairs or religion."
+        },
+        {
+          "who": "Sabol and the documentary record",
+          "claim": "Abulkhair's 1734 oath was a misunderstood bargain read as annexation, and the subsequent record is one of forts, land expropriation, the abolition of the khanate and forced administrative reform."
+        },
+        {
+          "who": "Kenesary and Kasym in their letters",
+          "claim": "They appealed to the memory of Ablai's peaceful reign and asked for the removal of forts, councils and taxes, arguing that junior officials had falsely shown that all the Kirgiz had submitted."
+        }
+      ],
+      "whyItMatters": "The claim of voluntary subjecthood was the Qazaqs' strongest legal argument for self-government and land rights, while the Russian side used the same oath to justify sovereignty; the debate shapes how the whole colonial period is understood."
+    },
+    {
+      "question": "Should Qazaq society be reformed through adat or the shari'a?",
+      "sides": [
+        {
+          "who": "Mirzaqip Dulatov",
+          "claim": "The shari'a could reduce the harms of levirate, excessive polygamy and qalyn mal, and in Oian, Qazaq! he urged Qazaqs to embrace it."
+        },
+        {
+          "who": "Alikhan Bokeikhanov",
+          "claim": "The shari'a does not treat men and women equally and prescribes excessively cruel punishments; he defended Qazaq customary law, telling the 1914 Muslim congress that Qazaqs were 'only half-Muslim'."
+        },
+        {
+          "who": "Baqytjan Qarataev, Jihansha Seydalin and Seraly Lapin",
+          "claim": "Bokeikhanov's position amounted to backing Russification and Christianisation, and they later opposed Alash Orda."
+        }
+      ],
+      "whyItMatters": "The dispute shaped the Alash programme's secular compromise (secular state, mullahs for family rites, civil courts for widows' remarriage) and split Qazaq politics between Alash and its opponents, who sided with the Bolsheviks or the Ulama Jam'iyyati."
+    }
+  ],
+  "seminarQA": [
+    {
+      "q": "Why do revolts against colonial rule usually happen, and what is Eric Wolf's position?",
+      "a": "Sabol treats resistance as reactive: an external power disrupts and replaces traditional authority, which lacks legitimacy while the old power loses respect. Wolf argues that in colonial situations some regions stay anchored in tradition while others are caught up completely in change; conquerors drive a 'wide wedge' into society without foreseeing the cultural shock waves, and uncontrolled areas become 'sanctuaries' where leaders unite disassociated elements. Kenesary fits this pattern, but the framework explains the shape of the revolt, not a national program."
+    },
+    {
+      "q": "How did Russian officials and the Tsarist government interpret Abulkhair's allegiance?",
+      "a": "They read the 1734 oath as real subjection of the Kishi Zhuz. Abulkhair himself wanted Russian assistance and an officially recognised title to strengthen his position against rivals, and he even claimed to be khan of all the Kazaks, while the elders had not been consulted and the oath mission had to take refuge. European ideas that the horde was the 'key and gate' to Asia encouraged the Russian reading."
+    },
+    {
+      "q": "Why did land become the tense issue between Kazaks and Russian authorities?",
+      "a": "Pasture was the basis of the nomadic economy, but from 1775–82 Kazaks were barred from grazing west of the Ural and were lashed or imprisoned for crossing, while Ural Cossacks received the land for service. Catherine II granted land to compliant native elites, Russian settlement and the 1822 administrative grid took millions of desiatins, and the frontier economy was split between herders and colonists. The 1905 petition still argued that the steppe feeds the herds and the herds feed the Qazaqs, so dispossession was existential."
+    },
+    {
+      "q": "How did the 1822 reforms affect steppe traditions and customs?",
+      "a": "The reforms formally annexed the Kishi and Orta zhuz territory, imposed the okrug–volost–uezd–aul grid and renamed the populations 'Siberian Kirgiz' and 'Orenburg Kirgiz'. In 1824 the khan title was abolished and a yurt tax introduced. Sabol stresses that Qazaq political authority had been fluid, genealogical, personal and consensual, so the reforms replaced a system based on followers' willingness to accept a leader with a bureaucratic one that had no legitimacy."
+    },
+    {
+      "q": "When was the title of khan ultimately abolished, and what does that suggest about the imperial administration?",
+      "a": "It was abolished in 1824, two years after the 1822 reforms, along with the first kibitka tax. It shows that St Petersburg aimed not merely at a protectorate but at direct administrative control and revenue extraction. Whether it reveals fear, misconception or incompetence, the reforms certainly ignored the consensual nature of steppe authority, and the resulting resentment fed the revolts of Zholaman and Kenesary."
+    },
+    {
+      "q": "How did Russian officials depict Kenesary's actions at the beginning of the rebellion?",
+      "a": "They described his bands as raiders taking slaves for Khivan and Kokand markets, and the 1837 report by Prince Chanyshev records an attack on auls near Boz-Kul with hundreds of horses, camels and thousands of sheep taken, plus nine killed. Raids on Kazak auls were real and sometimes punitive, resembling barymta, but the officials' language of 'traitor' and 'robber' ignored Kenesary's political demands. Sabol notes that this framing persisted in Russian writing (Meier called him a robber in 1865)."
+    },
+    {
+      "q": "What was Bekmakhanov's position on the revolt, and how was it received?",
+      "a": "Bekmakhanov used archives, oral epics and correspondence to reconstruct a revolt he treated as a national-liberation movement, and he showed that clan participation depended on whom Kenesary was fighting. In 1948 he was attacked for having 'idealized Kenesary, misinterpreted the movement, and confused the lines of the class struggle', and the book became an 'instant rare book'. He 'recognised' his errors, probably for political reasons, and the study was republished in 1991."
+    },
+    {
+      "q": "Did Khiva and Kokand support Kenesary?",
+      "a": "Only intermittently and for their own reasons. Kokand had sheltered his father and brother and became a partner, then proved unreliable, while Bokhara helped mainly in rivalry with Kokand. Russia's failed 1839 Khivan campaign led Khiva in 1840 to stop buying Russian slaves and soon to abandon its claim over the steppe, and St Petersburg increasingly needed the khanates to stop sheltering refugees."
+    },
+    {
+      "q": "Was Kenesary a robber?",
+      "a": "Not simply. His bands did seize livestock and slaves, and some actions against Kazak auls resembled punitive barymta, but he also pursued political aims: in 1838 he demanded the demolition of forts, councils and the Akmolinsk tribunal, and in 1841 he blamed Russian killings of hundreds of people. Russian officials first framed him as a raider, while Sabol's verdict is neither 'robber' nor national-liberation leader: the revolt was broad but dynastic and internecine in its aims and support."
+    },
+    {
+      "q": "What were the main reasons for the 1916 revolt, and what is the difference between cause (prichina) and pretext (povod)?",
+      "a": "Long-term causes include land confiscation, resettlement, administrative and legal inequality, the war's requisitions and wartime inflation of tension, while the immediate trigger was the 25 June 1916 ukase drafting men aged 19–43 for rear labour. The prichina/povod formula says oppression caused the revolt and the ukase only triggered it. Uyama calls that only partly true: the ukase's haste, unclear quotas, doubtful legality, lists manipulated without a census, Cossack violence and rumour were themselves decisive causes."
+    },
+    {
+      "q": "How does Uyama portray the 1916 revolt, who led it, and how well was it coordinated?",
+      "a": "He portrays it as a mass, improvised uprising that began in panic, with attacks on officials, torn-up conscription lists, flight and hiding. It had no common leaders or shared programme; locally elected khans came from single tribes or volosts (in Yrghyz each of six Junior Juz subtribes elected its own), and not all were Chingizids. Torghay was the exception, where Amangeldy Jmanov mobilised up to 50,000 with elected khans and a quasi-state administration."
+    },
+    {
+      "q": "Did Qazaq intellectuals support the 1916 revolt?",
+      "a": "Mostly not. Bokeikhanov, Baitursynov and Dulatov argued that Russians, Tatars and neighbours were 'burning in fire' and Qazaqs could not stay untouched, while resistance seemed more dangerous than compliance; at Orenburg on 7 August 1916 they criticised the ukase's enforcement but lobbied rather than led rebels. Their calculation was that unarmed labour was insulting and economically damaging but that revolt would destroy the people. Villagers in Torghay ignored Baitursynov's pleas, and the 85.6% and 75% Alash votes of 1917 show this stance cost them little popularity."
+    },
+    {
+      "q": "Did Alash Orda's agenda change between 1917 and 1919?",
+      "a": "It shifted tactically while keeping its core aim of autonomy inside a democratic federal Russia. In December 1917 it was a provisional government that hesitated to proclaim autonomy; in June 1918 it expelled the Bolsheviks, restored Provisional Government laws and built military councils, courts and a tax monopoly, yet still deferred final decisions, including land, to an All-Russian Constituent Assembly. In 1919 most activists stayed with the Whites after Kolchak restored Qazaq courts, while Baitursynov joined the Soviets, and the Orda dissolved in March 1920."
+    },
+    {
+      "q": "What are the main complaints in the Karkaraly petition, and which mattered most?",
+      "a": "It complains of Russification of religious life (mosque, school and pilgrimage permissions withheld or denied, religious books censored, exiles for belief), dispossession of Qazaq land, inadequate and russifying schooling, use of Russian in volost offices and courts, an expanded bureaucracy and rural police, and administrative exile. It demands freedom of conscience and confession, an elected spiritual administration, Qazaq land as property, Qazaq grammar and language in education, Qazaq-language courts and administration, and Qazaq deputies in the legislative assembly. Religious and land clauses carry most weight in the text, and Bokeikhanov later noted that common Qazaqs felt religious issues more than political representation."
+    },
+    {
+      "q": "How does modern Qazaq scholarship depict the 1916 revolt, and does Uyama agree?",
+      "a": "Modern Qazaq historians such as Kozybaev call it a revolution or national-liberation war and stress colonial oppression as the cause. Uyama finds such labels misleading because they suggest a coordinated movement with clear aims, and he considers the cause/pretext split only partly true. He is more sympathetic to research on specific documents, such as administrative correspondence, press and interrogation records, than to conceptual labels."
+    },
+    {
+      "q": "What are the examples of print-nationalism?",
+      "a": "Sabol uses 'print-nationalism' for the late nineteenth- and early twentieth-century cultural resistance driven by native Qazaq publishing, and the examples he names are the newspapers Qazaq and Ai Qap. It belongs to his argument that real national consciousness came with the later Qazaq press rather than with Kenesary's revolt. The reading gives no further examples or detail."
+    },
+    {
+      "q": "How did Qazaq-Russian relations evolve from the mid-sixteenth century to the mid-eighteenth century?",
+      "a": "Contacts began in the mid-sixteenth century, and Sabol cites a Qazaq embassy in Moscow in 1573. Under Peter the Great, missions after 1714 (the Bukholtz mission) produced the Irtish fortified line - Omsk 1716, Semipalatinsk 1718, Pavlodar 1720, Ilek 1731, Orsk 1735, Orenburg 1743, Petropavlovsk 1752 - a zone 4-7 miles wide and over 2,500 miles long with almost forty forts. Under Empress Anna (1730-40) Abulkhair of the Kishi Zhuz offered submission (formal oath 1734), which Russia read as annexation although he sought support and an official title."
+    },
+    {
+      "q": "How does Sabol describe Qazaq political organization and leadership?",
+      "a": "Sabol stresses that Qazaq political authority was fluid, genealogical, personal and consensual: citing Bacon, he notes that authority was proportional to followers' willingness to accept a leader. The zhuz were not political units in his account, which is why the administrative grid imposed in 1822 had no legitimacy. Support for a leader such as Kenesary therefore had to be renegotiated clan by clan rather than commanded."
+    },
+    {
+      "q": "How did the resettlement campaign during the 1820s affect the local population?",
+      "a": "According to Sabol, roughly seven million desiatin in the Ural region were expropriated for Russian settlement, and 600,000 desiatin in the Orta zhuz were occupied by Cossacks and peasants. Pasture loss directly provoked Zholaman Tlenshin's 1822-25 attacks on Cossack settlements on the Ilek line, to which 3,000 people rallied; by 1825 the rebels were dispersed and he was exiled to Siberia. Sabol frames this as 'alien methods of proprietorship' breaking the symbiosis of nomad and cultivator."
+    },
+    {
+      "q": "How did the clan leaders in the Steppe treat Kenesary, and did he want to restore the khan title?",
+      "a": "Support was internecine and shifting: Bekmakhanov showed participation depended on whom Kenesary was fighting, Middle Horde clans fighting to expel Russians and Great Horde clans seeking escape from Kokand and Khiva, and he never held all clans at once. Troop estimates conflict (about 500 for tsarist officials, 6,000-10,000 for Bekmakhanov, over 20,000 for his son), a clan feud and the killing of the esaul Baitabyl drove some leaders, such as Elemes Sultanbaev, into Russian sanctuary, and in 1841 a quryltai discussed making him khan of all Kazaks but some refused and nothing came of it. Sabol argues his aims were mainly to reassert his traditional authority as khan and to halt Russian expansion."
+    },
+    {
+      "q": "How was Kenesary portrayed in folklore and oral epics?",
+      "a": "Aqyndar who had fought with him wrote poems lamenting lost land and the khan, asking how the people could be strong while 'dragging their lives without a khan'. Sabol argues, with Thomas Winner, that it was not the revolt but its memory that stirred nascent national passions. Not all poets were favourable: Seralin's Top zharghan depicted Kenesary as a dishonest dictator enriching himself with biis and rich Kazaks, Abai blamed Qazaq disunity and livestock-greed, and Russian writers called him a robber (Meier, 1865) or a horseman-partisan."
+    },
+    {
+      "q": "How did the Soviet authorities interpret Kenesary's uprising?",
+      "a": "A serious debate was stifled, and the official verdict was that the revolt was reactionary in its feudal-patriarchal character and resisted by the masses, yet 'national in character'. In the 1930s Asfendiarov compared Kenesary to the 'Kazak Shamil', Steblin-Kamenskaia's 1942 article was for Sabol one of the most balanced accounts, and the 1979 Istoriia Kazakhskoi SSR called him a 'prominent feudal' who treated the zhuz as hereditary property. Bekmakhanov's national-liberation reading was attacked in 1948 and the book became an 'instant rare book'."
+    }
+  ],
+  "traps": [
+    "Do not call the 25 June 1916 ukase merely the cause or merely a random pretext: Uyama says the traditional prichina/povod split is only partly true, since the ukase's drafting and enforcement were themselves decisive.",
+    "Do not say Alash wanted independence: Bokeikhanov called his movement zapadniki and the programme demanded Qazaq autonomy inside a democratic federal republic, looking West through Russia rather than to Mongolia.",
+    "Do not date the abolition of the khan title to 1822: the 1822 reforms annexed the steppe, while the title was abolished in 1824, together with the first kibitka tax.",
+    "Do not treat Torghay as typical of 1916: Uyama calls it the exception, with up to 50,000 mobilised and a quasi-state, while elsewhere khans were elected by single tribes or volosts.",
+    "Do not reduce Kenesary to either a robber or a national-liberation leader: raids and barymta-like violence are documented, but so are his political demands, and Sabol rejects the fully national-liberation label.",
+    "Do not attribute the Karkaraly petition to Bokeikhanov as author: it was most likely written by Baitursynov, Bokeikhanov and Dulatov signed it, and it was addressed to the Chairman of the Committee of Ministers, not the tsar."
+  ],
+  "sources": [
+    "T5_sabol_kenesary.md",
+    "T5_uyama_1916_alash.md",
+    "Seminar 5 Slides.pdf.txt",
+    "Seminar 6 Slides.pdf.txt",
+    "Seminar 5 Primary Source.pdf.txt",
+    "Seminar 6 The Karkaraly Petition.pdf.txt"
+  ]
+}

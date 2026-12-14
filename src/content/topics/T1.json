@@ -1,0 +1,458 @@
+{
+  "id": "T1",
+  "title": "Introduction to the Discipline: Prehistoric Human Development and the Formation of Nomadic Civilisation",
+  "period": "Deep geological background from the Permian (299-251 Ma) through the Pleistocene to the Agricultural Revolution, c. 9500-3500 BC",
+  "overview": "Topic 1 introduces the discipline through two very different readings. Harari's chapter on the Agricultural Revolution argues that the shift to farming about 10,000 years ago was 'history's biggest fraud': it increased the total food supply and the human population but made individual lives harder, less healthy and less secure, with the surplus going to population growth and elites. Baumer supplies the deep geographic and climatic background for Central Asia, insisting that the region is best defined by a combination of geographic and ethnic factors and that its flat, dry, continental environment shaped mobility, pastoralism and migration, while explicitly rejecting mechanistic climate determinism. Together the readings frame the course's central claim that nomadic civilisation was a rational adaptation to steppe ecology rather than a deviation from 'normal' history, and that Kazakhstan's territory sits at the heart of the Eurasian steppe corridor. The seminar runs these texts through an Expert Carousel, so every student ends up responsible for explaining all fourteen questions.",
+  "mustKnow": [
+    "Harari argues that the Agricultural Revolution (about 10,000 years ago) raised total food and population but lowered individual welfare, which is why he calls it 'history's biggest fraud'.",
+    "Scholars today agree that agriculture arose independently in several regions rather than spreading from one Middle Eastern origin.",
+    "More than 90 per cent of modern human calories come from plants domesticated between 9500 and 3500 BC.",
+    "Baumer argues that Central Asia is best defined by a combination of geographic and ethnic factors, not by language, economy or modern politics alone.",
+    "Baumer quotes Huntington's 'Geography is the basis of history' but explicitly rejects mechanistic climate determinism.",
+    "Alexander von Humboldt first used the term 'Central Asia', after his 1829 expedition through Russia.",
+    "In the Permian (299-251 Ma), Laurussia, Siberia and Kazakhstania collided to form Laurasia and raised the Urals.",
+    "Migration is the 'leitmotif' of Central Asian history, eased by a steppe belt running 4,400 km from the Mongolian Altai to the Danube.",
+    "Roy Chapman Andrews's Gobi expeditions found the first scientifically known dinosaur eggs at Bayan Zag in 1923, and Mesolithic tools with dinosaur-egg-shell beads in 1925, showing the Gobi was once humid.",
+    "Five factors determine Earth's climate: solar orientation (orbital cycles), solar activity, greenhouse gases, volcanism, and ocean/atmospheric currents."
+  ],
+  "timeline": [
+    {
+      "date": "299-251 Ma",
+      "event": "In the Permian, Laurussia, Siberia and Kazakhstania collide to form Laurasia, raising the Urals."
+    },
+    {
+      "date": "c. 40 Ma",
+      "event": "India collides with Eurasia, raising the Himalayas."
+    },
+    {
+      "date": "24,000-16,000 years ago",
+      "event": "Sea level is about 125 m lower, joining Britain to Europe and creating the Bering land bridge."
+    },
+    {
+      "date": "11,700-6000 BC",
+      "event": "The Mesolithic period as dated in Baumer's book."
+    },
+    {
+      "date": "9500-8500 BC",
+      "event": "The Agricultural Revolution begins in the hill country of south-eastern Turkey, western Iran and the Levant."
+    },
+    {
+      "date": "c. 9000 BC",
+      "event": "Wheat and goats are domesticated."
+    },
+    {
+      "date": "c. 8000 BC",
+      "event": "Peas and lentils are domesticated."
+    },
+    {
+      "date": "5000 BC",
+      "event": "Olive trees are domesticated."
+    },
+    {
+      "date": "4000 BC",
+      "event": "Horses are domesticated."
+    },
+    {
+      "date": "3500 BC",
+      "event": "Grapevines are domesticated; the main wave of domestication is over."
+    },
+    {
+      "date": "4th millennium BC",
+      "event": "Proto-urban culture develops in the Kara Kum."
+    },
+    {
+      "date": "Turn of the 3rd-2nd millennium BC",
+      "event": "Bronze Age oases appear in the Taklamakan."
+    },
+    {
+      "date": "535 AD",
+      "event": "A volcanic eruption is noted by Procopius."
+    },
+    {
+      "date": "1730",
+      "event": "Strahlenberg fixes the Europe-Asia boundary along the Urals, the Emba River and the Kuma-Manych Depression."
+    },
+    {
+      "date": "1815-1816",
+      "event": "The Tambora eruption causes the 1816 'year without a summer'."
+    },
+    {
+      "date": "1829",
+      "event": "Alexander von Humboldt's Russian expedition, after which he first uses the term 'Central Asia'."
+    },
+    {
+      "date": "1922-1923",
+      "event": "Roy Chapman Andrews begins his Gobi expeditions; the first scientifically known dinosaur eggs are found at Bayan Zag in 1923."
+    }
+  ],
+  "people": [
+    {
+      "name": "Yuval Noah Harari",
+      "role": "Historian and author of Sapiens: A Brief History of Humankind; the assigned chapter 5, 'History's Biggest Fraud' (pp. 87-109), argues that agriculture benefited the species but not the average person."
+    },
+    {
+      "name": "Christoph Baumer",
+      "role": "Explorer and historian of Central Asia (b. 1952, exploring the region since 1984); author of The History of Central Asia, Vol. 1, which supplies the geographic, climatic and prehuman background for the course."
+    },
+    {
+      "name": "Alexander von Humboldt",
+      "role": "Geographer (1769-1859) who first used the term 'Central Asia', after his 1829 Russian expedition from St Petersburg to the Altai and the Chinese border."
+    },
+    {
+      "name": "Tsar Nicholas I",
+      "role": "Russian ruler who requested Humboldt's 1829 expedition."
+    },
+    {
+      "name": "Strahlenberg",
+      "role": "Scholar who in 1730 fixed the Europe-Asia boundary along the Urals, the Emba River and the Kuma-Manych Depression."
+    },
+    {
+      "name": "Ellsworth Huntington",
+      "role": "Author of The Pulse of Asia (1907) and pioneer of climate-history study, with fieldwork in Turkmenistan (1903-4) and the Taklamakan (1905-6); his line 'Geography is the basis of history' is Baumer's epigraph."
+    },
+    {
+      "name": "Roy Chapman Andrews",
+      "role": "American Museum of Natural History explorer (1884-1960) who led five Gobi expeditions from 1922, finding dinosaur eggs and Mesolithic tools with egg-shell beads."
+    },
+    {
+      "name": "Henry Fairfield Osborn",
+      "role": "Theorist who encouraged Andrews's Gobi expeditions with the idea that Central Asia was a cradle of dinosaur and possibly human origins."
+    },
+    {
+      "name": "Procopius",
+      "role": "Writer who recorded the volcanic eruption of 535 AD."
+    },
+    {
+      "name": "Marshall Sahlins",
+      "role": "Anthropologist whose phrase 'original affluent society' the digest says Harari's argument about foragers echoes."
+    },
+    {
+      "name": "Milanković",
+      "role": "Name attached to the orbital-cycle explanation of climate (eccentricity, axial tilt, precession) that Baumer cites as 'Milanković-type orbital cycles'."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Central Asia",
+      "def": "A region defined differently by different criteria; Baumer locates it between the Caspian, Mongolia, the southern Siberian steppe and the Hindu Kush/Kun Lun (roughly 48-115 degrees E, 35-55 degrees N)."
+    },
+    {
+      "term": "Steppe belt",
+      "def": "The flat grassland corridor running 4,400 km from the Mongolian Altai to the Danube, which made migration and mobile pastoralism feasible."
+    },
+    {
+      "term": "Palimpsest of cultures",
+      "def": "Baumer's image for Central Asia as a layered record of successive cultures, produced by constant interaction with the region's peripheries."
+    },
+    {
+      "term": "Leitmotif (migration)",
+      "def": "The recurring theme Baumer identifies in Central Asian history: movement of peoples, eased by the open steppe."
+    },
+    {
+      "term": "Kazakhstania",
+      "def": "A geological continental block that collided with Laurussia and Siberia in the Permian to form Laurasia; not the same as the Kazakh state or people."
+    },
+    {
+      "term": "Laurasia",
+      "def": "The northern supercontinent formed in the Permian from Laurussia, Siberia and Kazakhstania, whose collision raised the Urals."
+    },
+    {
+      "term": "Pangaea",
+      "def": "The earlier single supercontinent, formed in the Carboniferous before Laurasia's assembly is described."
+    },
+    {
+      "term": "Hominin vs hominid",
+      "def": "Post-DNA usage: hominin covers humans and their ancestors only, while hominid also includes chimps and gorillas."
+    },
+    {
+      "term": "Mesolithic",
+      "def": "The middle stone age, dated 11,700-6000 BC in Baumer's book."
+    },
+    {
+      "term": "Jaxartes / Oxus",
+      "def": "The classical names of the Syr Darya and Amu Darya, the rivers bounding the Central Asian deserts."
+    },
+    {
+      "term": "Taklamakan",
+      "def": "A Central Asian desert receiving less than 20 mm of rain a year, with up to 2,900 mm of potential evaporation."
+    },
+    {
+      "term": "Kyzyl Kum",
+      "def": "A Central Asian desert whose name means 'red sand'; the Kara Kum is its western counterpart."
+    },
+    {
+      "term": "Continental climate",
+      "def": "The harsh climate of Central Asia's northern inland position: west winds drained of moisture by the Urals, aridity increasing eastward and southward, with monsoon moisture blocked by the Hindu Kush, Pamir, Kun Lun and Himalaya."
+    },
+    {
+      "term": "Agricultural Revolution",
+      "def": "The shift about 10,000 years ago from foraging to devoting almost all time and effort to manipulating a few plant and animal species."
+    },
+    {
+      "term": "History's biggest fraud",
+      "def": "Harari's label for the Agricultural Revolution, because total food rose while individual welfare fell."
+    },
+    {
+      "term": "Domestication",
+      "def": "From Latin domus, 'house'; Harari inverts the usual direction, arguing that wheat domesticated Homo sapiens rather than the reverse."
+    },
+    {
+      "term": "Staple dependence",
+      "def": "Reliance on one or a few crops, which made farmers vulnerable to drought, locusts and blight."
+    },
+    {
+      "term": "Pampered elites",
+      "def": "Harari's term for the groups who captured the agricultural surplus, which otherwise went into population growth."
+    },
+    {
+      "term": "Original affluent society",
+      "def": "Sahlins's phrase, echoed by Harari's picture of foragers as well fed, mobile and relatively leisured; the digest notes the picture is idealised."
+    },
+    {
+      "term": "Climate determinism",
+      "def": "The view that environment fully determines historical outcomes; Baumer rejects it, since responses depend on mobility, social organisation, technology, military strength and ideology."
+    }
+  ],
+  "debates": [
+    {
+      "question": "Why did humans adopt agriculture, and was it progress?",
+      "sides": [
+        {
+          "who": "Older progress narrative (as Harari describes it)",
+          "claim": "Growing human intelligence let people master nature and cheerfully abandon a gruelling forager life."
+        },
+        {
+          "who": "Harari",
+          "claim": "It was 'history's biggest fraud': total food rose but individual lives became harder, less healthy and less secure, with the surplus going to population growth and elites."
+        },
+        {
+          "who": "Critics (as summarised in the digest)",
+          "claim": "Harari idealises forager life, slides between aggregate and individual welfare, and the 'fraud' charge is a value judgement, since by evolutionary standards population growth is success."
+        }
+      ],
+      "whyItMatters": "It decides whether the Agricultural Revolution is taught as a leap forward or as a trade-off with winners and losers."
+    },
+    {
+      "question": "Did agriculture spread from one Middle Eastern origin or arise independently?",
+      "sides": [
+        {
+          "who": "Earlier scholars",
+          "claim": "Agriculture spread from a single Middle Eastern point of origin."
+        },
+        {
+          "who": "Harari (reporting current consensus)",
+          "claim": "Agriculture sprang up independently: maize and beans in Central America, potatoes and llamas in South America, rice, millet and pigs in China, pumpkins in North America, sugar cane and bananas in New Guinea, and millet, rice, sorghum and wheat in West Africa."
+        }
+      ],
+      "whyItMatters": "It changes whether the invention of farming is explained by one lucky culture or by local conditions such as the availability of domesticable species."
+    },
+    {
+      "question": "How should Central Asia be defined?",
+      "sides": [
+        {
+          "who": "Linguistic definition",
+          "claim": "Central Asia is the homeland of the Indo-European, Altaic and Uralic families - partly inadequate because their speakers have spread far beyond the region."
+        },
+        {
+          "who": "Economic-cultural definition",
+          "claim": "The region is defined by steppe stockbreeding and irrigation agriculture, though the semi-mobile livestock economy from the start of the 3rd millennium BC was a climate adaptation rather than something uniquely Central Asian."
+        },
+        {
+          "who": "Political definition",
+          "claim": "Central Asia is the five former Soviet republics - Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan - some 4 million km2 and 62 million people."
+        },
+        {
+          "who": "UNESCO definition",
+          "claim": "It is the vast oceanless space from the Caspian to Mongolia, including parts of Russia, Iran, Afghanistan, Pakistan, Kashmir, Ladakh, Tibet and Mongolia, up to 5,000 km east-west and 2,000 km north-south."
+        },
+        {
+          "who": "Baumer",
+          "claim": "The best definition combines geographic and ethnic factors: Caspian to Mongolia to the southern Siberian steppe to the Hindu Kush/Kun Lun, roughly 48-115 degrees E and 35-55 degrees N."
+        }
+      ],
+      "whyItMatters": "Each definition draws a different region, and therefore a different history to write."
+    },
+    {
+      "question": "Does geography and climate determine history?",
+      "sides": [
+        {
+          "who": "Ellsworth Huntington",
+          "claim": "'Geography is the basis of history' - climate is a primary driver of human history."
+        },
+        {
+          "who": "Baumer",
+          "claim": "Climate matters greatly but is not mechanistic: the same environmental change produces different responses depending on mobility, social organisation, technology, military strength and ideology."
+        }
+      ],
+      "whyItMatters": "It sets the limits of environmental explanation for the rise of nomadic and settled societies."
+    },
+    {
+      "question": "Was steppe pastoralism a deviation from 'normal' history or an adaptation?",
+      "sides": [
+        {
+          "who": "Cultural-deficiency view",
+          "claim": "Nomadic life is an inferior or incomplete form of development compared with settled agriculture."
+        },
+        {
+          "who": "Baumer",
+          "claim": "The steppe's semi-arid, plough-hostile environment made hunting, fishing, rotational herding, trade and raid rational; the semi-mobile livestock economy from the 3rd millennium BC was an adaptation to climate, and nomadic empires were defined by rule over peoples rather than territory."
+        }
+      ],
+      "whyItMatters": "It determines whether nomadic civilisation is treated as a genuine centre of history or as a periphery."
+    },
+    {
+      "question": "Did Homo sapiens interbreed with other human species or replace them?",
+      "sides": [
+        {
+          "who": "Interbreeding theory",
+          "claim": "Sapiens mixed with populations such as Neanderthals and Denisovans, so modern humans are partly a mixture."
+        },
+        {
+          "who": "Replacement theory",
+          "claim": "Sapiens displaced other human populations with little or no mixture."
+        }
+      ],
+      "whyItMatters": "It decides whether modern humans are one branch or a blend, and how the extinction of other species is explained; note that the provided files do not give DNA percentages or settle the question."
+    }
+  ],
+  "seminarQA": [
+    {
+      "q": "What are the three 'revolutions' Harari identifies, and how are they connected?",
+      "a": "The provided files do not cover the three revolutions as a set: the Harari digest deals only with the Agricultural Revolution, the shift about 10,000 years ago to manipulating a few plant and animal species. Its argument is that this revolution raised total food and population while lowering individual welfare. For the other two revolutions and how Harari connects them, the provided excerpt gives no evidence, so the question cannot be fully answered from these files."
+    },
+    {
+      "q": "What does 'Homo sapiens is part of a large primate family' mean, and why is this a 'secret' for popular views?",
+      "a": "The Baumer excerpt supplies the relevant terminology: 'hominin' now means humans and their ancestors only, while 'hominid' also includes chimps and gorillas, so Sapiens belongs to a larger primate family rather than standing apart. Why Harari treats this as a 'secret' for popular views is not discussed in the provided files."
+    },
+    {
+      "q": "Describe Homo neanderthalensis, Homo erectus, Homo floresiensis and Homo denisova.",
+      "a": "The provided files do not describe these species. The Baumer excerpt only clarifies hominin/hominid terminology, and the Harari digest covers chapter 5 rather than the earlier species portraits. Any characterisation of these groups would have to come from another source."
+    },
+    {
+      "q": "Why does a small share of Neanderthal or Denisovan DNA not mean a full merging of species?",
+      "a": "No Neanderthal or Denisovan DNA percentages appear in the provided files, so no figure can be cited from them. The underlying distinction is between interbreeding (modern humans mixing with other populations) and replacement (displacing them without substantial mixing); a small shared share is compatible with limited interbreeding rather than a full merging of species. The files do not develop the argument further."
+    },
+    {
+      "q": "What is the 'cost of thinking'? Name the biological trade-offs of a big brain and their social effects.",
+      "a": "The provided files do not contain Harari's discussion of the 'cost of thinking' or of the biological trade-offs of a large brain. The only related claim in the Harari digest is that there is no evidence people became more intelligent over time, since foragers already knew nature intimately. The question therefore needs another source."
+    },
+    {
+      "q": "How does early (premature) human birth relate to cultural learning and complex societies?",
+      "a": "This is not covered in the provided files: the Harari digest focuses on forager society and agriculture, and Baumer's excerpt on geography and prehuman history. No statement about premature birth, cultural learning or complex societies can be documented from them."
+    },
+    {
+      "q": "What was the utility of domesticating fire, and how did it affect human evolution?",
+      "a": "The provided files do not discuss the domestication of fire. The digest covers Harari's chapter on agriculture plus some forager material, and Baumer's excerpt concerns climate, geology and prehuman history. Nothing on fire or its evolutionary effects can be drawn from these sources."
+    },
+    {
+      "q": "What was the position of humans in the food chain up to the last 100,000 years?",
+      "a": "The files do not document this argument. The digest notes only that humans foraged for 2.5 million years on plants and animals that lived and bred without their intervention. The 'fast jump to the top of the food chain' appears as a slide question but is not developed in the sources."
+    },
+    {
+      "q": "Explain the difference between the Interbreeding Theory and the Replacement Theory.",
+      "a": "The provided files do not set out either theory in detail; the question comes from the seminar slide. In outline, interbreeding holds that Sapiens mixed with other human populations such as Neanderthals and Denisovans, while replacement holds that Sapiens displaced them with little or no mixture. The digest cannot confirm the versions Harari uses or any figures."
+    },
+    {
+      "q": "What percentage of Neanderthal and Denisovan DNA is found in modern populations, and what does it suggest?",
+      "a": "No percentages are given in the provided files, so a figure cannot be quoted from them. What the Baumer excerpt does explain is the hominin/hominid distinction, which bears on how close these groups are to Sapiens. The relationship itself is not settled in these sources."
+    },
+    {
+      "q": "Case study: two human species share a valley. Outline a) displacement without violence and b) violent elimination. What archaeological traces would each leave?",
+      "a": "The provided files contain no discussion of this case study. A general archaeological expectation would be that gradual displacement leaves overlapping occupation layers and exchange in tool traditions, while violent elimination might leave abrupt discontinuities or trauma on remains; that is method reasoning, not evidence from these files."
+    },
+    {
+      "q": "What was the 'Tree of Knowledge' mutation, and how did it enable new tools, art, religion and social structures?",
+      "a": "Not covered by the provided files. The Harari digest covers chapter 5 on the Agricultural Revolution and does not summarise the Cognitive Revolution or the 'Tree of Knowledge' mutation, and the Baumer excerpt concerns geography and prehuman history. Nothing about it can be documented here."
+    },
+    {
+      "q": "How did the cognitive leap contribute both to the spread of Homo sapiens and to the extinction of other human species?",
+      "a": "Not covered by the provided files, for the same reason: the Harari digest does not summarise the Cognitive Revolution. The link between the cognitive leap, global spread and the extinction of other species would need the earlier chapters of Sapiens, which these files do not include."
+    },
+    {
+      "q": "What makes Sapiens language special (gossip versus 'the lion by the river'; talking about fictions)?",
+      "a": "The provided files do not discuss gossip, the 'lion by the river' example or language about fictions. The Harari digest mentions only that forager life supported 'a rich world of social structures, religious beliefs and political dynamics'. The language argument belongs to a part of the book not covered by the excerpt."
+    },
+    {
+      "q": "How can talking about myths, gods, money or laws support cooperation among strangers? Give examples.",
+      "a": "The provided files do not cover this. The Harari digest explicitly notes that 'imagined orders' - the concept behind cooperation among strangers through myths, gods, money and laws - are not in the excerpt used for the course. Baumer's excerpt does not treat the question either."
+    },
+    {
+      "q": "Where is the line between a useful fiction and a dangerous illusion? Give one example of each.",
+      "a": "Not covered by the provided files, since 'imagined orders' do not appear in the Harari excerpt. No examples can be drawn from these sources."
+    },
+    {
+      "q": "Do you agree that 'Sapiens is a serial ecological killer'? Propose one alternative explanation and how to test it.",
+      "a": "The provided files do not use this phrase or argument. The nearest material is Baumer's point that even deserts supported cultures where mountain-fed rivers flowed, and that climate change pushed societies to adapt, migrate or collapse rather than simply being destroyed by humans. An alternative explanation based on environmental change could in principle be tested against the archaeological record, but the files do not outline such a test."
+    },
+    {
+      "q": "How does the 'fast jump to the top of the food chain' make humans different from other predators, and how does it affect wars and ecology?",
+      "a": "This is not documented in the provided files. The digest notes only the 2.5-million-year history of foraging and the subsequent agricultural turn; the food-chain argument is a slide topic without supporting text in these sources."
+    },
+    {
+      "q": "Why do some experts call pre-agricultural forager societies 'the original affluent societies', and what does that suggest about their quality of life?",
+      "a": "The Harari digest notes that his argument echoes Sahlins's 'original affluent society' and rests on ethnographic analogy with modern foragers: foragers fed themselves amply from dozens of species, could shift between them, and had less fixed labour than farmers. It also warns that the picture is idealised, since hunter-gatherers faced violence, famine and disease. The implication is that forager life may have been better than early farming life, not that it was idyllic."
+    },
+    {
+      "q": "Why does Harari call agriculture 'history's biggest fraud'? Name two costs for ordinary people and the indicators.",
+      "a": "Because agriculture increased total food and supported many more people while making individual lives worse. Two costs are a poorer cereal diet (vitamin- and mineral-poor, hard to digest, bad for teeth and gums) and greater insecurity, since farmers depended on one or a few staples and could not abandon their fields when attacked. The indicators in the digest are diet, disease, injuries (slipped discs, arthritis, hernias) and vulnerability."
+    },
+    {
+      "q": "Why does more food not equal a better individual life? How did more production lead to a population boom and stronger elites?",
+      "a": "The surplus was converted into 'population explosions and pampered elites' rather than leisure or well-being, and farmers worked harder for a worse diet than foragers. More food supported more people, and the digest says elites captured part of the surplus, though it also notes that Harari gives no evidence for the 'pampered elites' claim in this excerpt. Fixed villages bound people to land they had to defend, which reinforced the cycle."
+    },
+    {
+      "q": "What kinds of evidence does Harari use, and where are the method limits?",
+      "a": "The digest documents a chronology of domestication dates, skeletal evidence (slipped discs, arthritis, hernias), the comparative geography of domesticable species, and ethnographic analogy with modern foragers; it does not explicitly say he uses genetics or palaeoanthropology. The limits are that the excerpt gives no figures or sources, idealises forager life, slides between aggregate and individual welfare, treats wheat as an agent in a rhetorical metaphor, and ends mid-chapter before Harari's later replies to objections."
+    },
+    {
+      "q": "What geographic and environmental factors make Central Asia a region of 'superlatives and extremes', and how did they shape early human activity?",
+      "a": "Baumer describes a vast continental space - the UNESCO definition alone reaches 5,000 km east-west and 2,000 km north-south - with a harsh continental climate caused by its northern inland position, west winds drained by the Urals, and aridity increasing eastward and southward as the Hindu Kush, Pamir, Kun Lun and Himalaya block monsoon moisture. He distinguishes four east-west zones: tundra, taiga, grass steppe and desert. These conditions made plough agriculture difficult (salinisation, wind erosion, moisture deficit) and favoured hunting, fishing, rotational herding, trade and raid, while even deserts supported proto-urban and Bronze Age cultures where mountain-fed rivers flowed."
+    },
+    {
+      "q": "In the absence of written records for early Central Asian civilizations, what primary sources do historians use?",
+      "a": "Baumer's excerpt relies on climatology (orbital cycles, CO2, volcanism), geology (plate tectonics, the Permian collision), physical geography (precipitation against potential evaporation) and archaeology (the Bayan Zag eggs and Mesolithic tools, Bronze Age oases in the Taklamakan from the turn of the 3rd-2nd millennium BC, proto-urban culture in the Kara Kum from the 4th millennium BC). For the prehistoric period it offers archaeology rather than written records; later written sources are not part of this excerpt."
+    },
+    {
+      "q": "Why has migration been a 'leitmotif' throughout the history of Central Asia?",
+      "a": "Because the flat steppe belt runs 4,400 km from the Mongolian Altai to the Danube and eased movement, and because the region constantly interacted with its peripheries, making it a 'palimpsest of cultures'. Climate change repeatedly pushed societies to adapt, migrate or collapse, and nomadic empires were defined more by rule over peoples than over territory. The result is a layered identity - Iranian-speaking nomads, then Turkic, then Mongol - as Baumer's forward reference notes."
+    },
+    {
+      "q": "What criteria are used to define the boundaries of Central Asia, and why is a single definition difficult?",
+      "a": "Baumer tests four: linguistic (homeland of Indo-European, Altaic and Uralic, but inadequate because speakers have spread far beyond the region); economic-cultural (steppe stockbreeding plus irrigation agriculture along rivers); political (the five former Soviet republics, about 4 million km2 and 62 million people); and UNESCO (the oceanless space from the Caspian to Mongolia, including parts of Russia, Iran, Afghanistan, Pakistan, Kashmir, Ladakh, Tibet and Mongolia, up to 5,000 km east-west and 2,000 km north-south). His own definition lies between the Caspian, Mongolia, the southern Siberian steppe and the Hindu Kush/Kun Lun, roughly 48-115 degrees E and 35-55 degrees N, combining geographic and ethnic factors. A single definition is difficult because the region's borders have shifted constantly with migration and political change."
+    },
+    {
+      "q": "What were the most significant paleontological discoveries made by Roy Chapman Andrews in the Gobi Desert, and what did they reveal about the environment?",
+      "a": "Andrews (1884-1960), of the American Museum of Natural History, led five Gobi expeditions from 1922, encouraged by Henry Fairfield Osborn's theory that Central Asia was a cradle of dinosaur and perhaps human origins. Finds included the titanothere at Iren Dabasu, Baluchitherium/Paraceratherium (the largest land mammal, over 16 tons), Protoceratops andrewsi, the first scientifically known dinosaur eggs at Bayan Zag (1923), and Mesolithic stone tools with dinosaur-egg-shell beads (1925). They showed that the now-harsh Gobi was humid in the past."
+    },
+    {
+      "q": "How does the 'continental climate' differ across the four main climatic zones of Central Asia?",
+      "a": "Baumer distinguishes four east-west zones - tundra, taiga, grass steppe and desert - with aridity increasing eastward and southward because monsoon moisture is blocked by the Hindu Kush, Pamir, Kun Lun and Himalaya. The steppe is semi-arid and ill-suited to plough agriculture, while the deserts range from the Kyzyl Kum and Kara Kum to the Taklamakan and Gobi; the Taklamakan receives less than 20 mm of rain a year with up to 2,900 mm of potential evaporation. Per-zone temperatures are not given in the excerpt."
+    },
+    {
+      "q": "How did the geological formation of Eurasia, particularly tectonic collisions, shape the geography of Central Asia?",
+      "a": "The Eurasian continent (55 million km2) is geologically young. In the Permian (299-251 Ma) Laurussia, Siberia and Kazakhstania collided to form Laurasia and raise the Urals; Pangaea had formed in the Carboniferous; India hit Eurasia around 40 Ma, raising the Himalayas; and the continents are still moving, with a projected Africa-Eurasia union in about 50 million years. Strahlenberg had already fixed the Europe-Asia boundary along the Urals, Emba River and Kuma-Manych Depression in 1730. These uplifts and inland positions explain the region's aridity and continental climate."
+    },
+    {
+      "q": "What was the 'paradox' of the horse in the relationship between steppe nomads and settled societies?",
+      "a": "The excerpt states that from the tenth century BC horses, two-part bits and recurve bows gave steppe peoples a military edge, and that China, lacking pasture, had to buy horses from them. That interdependence is the paradox: the nomads' advantage rested on exchange with the settled societies they often threatened. Baumer does not spell the paradox out further in the excerpt, so this reading is an inference from those two statements."
+    },
+    {
+      "q": "According to the sources, what five factors determine the Earth's climate, and how have catastrophic events such as volcanic eruptions affected the region?",
+      "a": "Baumer lists five factors: solar orientation (eccentricity, axial tilt and precession, producing about 100,000-year ice ages with 5,000-17,000-year warm intervals), solar activity, greenhouse gases, volcanism, and ocean/atmospheric currents. Catastrophic examples include Tambora's 1815 eruption, which caused the 1816 'year without a summer', and the 535 AD eruption noted by Procopius. Baumer stresses that climate does not fully determine history: responses depend on mobility, social organisation, technology, military strength and ideology."
+    }
+  ],
+  "traps": [
+    "Harari does not say agriculture failed in aggregate: total food and population rose while individual welfare fell. Do not claim he denies any benefit.",
+    "The Harari file ends mid-chapter: the 'luxury trap' and 'imagined orders' are NOT in this excerpt, even though they are often associated with Sapiens chapter 5.",
+    "Humboldt coined the term 'Central Asia'; Strahlenberg fixed the Europe-Asia boundary in 1730. These are easily swapped.",
+    "Baumer quotes Huntington's 'Geography is the basis of history' but explicitly rejects mechanistic climate determinism.",
+    "Kazakhstania is a geological block welded into Laurasia in the Permian, not the Kazakh state or the Kazakh people.",
+    "The Mesolithic is dated 11,700-6000 BC in this book, and one extracted line dates the 'Quaternary' to 'since 66.5 million years ago', which is inconsistent with standard geology and is probably a book or extraction error."
+  ],
+  "sources": [
+    "T1_harari_sapiens_ch5.md",
+    "T1_baumer_central_asia.md",
+    "Seminar Topic 1.pptx.txt",
+    "1 week 2026.pptx.txt"
+  ]
+}

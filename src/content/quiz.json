@@ -1,0 +1,3400 @@
+{
+ "variants": [
+  {
+   "id": "A",
+   "title": "Variant A",
+   "questions": [
+    {
+     "n": 1,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Marc Bloch’s “detective” metaphor, how does a historian approach primary evidence?",
+     "options": [
+      "A) By accepting archives at face value to build one unchallenged story",
+      "B) By memorising lists of rulers, battles and key dates in order",
+      "C) By questioning conflicting sources and comparing scattered clues",
+      "D) By summarising secondary books without checking original texts"
+     ],
+     "answer": "C",
+     "why": "Bloch’s image casts the historian as a detective: witnesses (sources) are cross-examined, contradictory testimonies are compared, and scattered clues are pieced together. A and D describe the opposite (credulous or second-hand work), and B is chronology-learning, not source criticism."
+    },
+    {
+     "n": 2,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Yuval Noah Harari, which three revolutions were the main turning points in human history?",
+     "options": [
+      "A) The linguistic, military and industrial revolutions",
+      "B) The political, commercial and scientific revolutions",
+      "C) The cognitive, agricultural and scientific revolutions",
+      "D) The religious, urban and navigational revolutions"
+     ],
+     "answer": "C",
+     "why": "Harari’s framework in Sapiens is built on three turning points: the Cognitive Revolution (the emergence of fictive language), the Agricultural Revolution (the subject of chapter 5, “history’s biggest fraud”), and the Scientific Revolution."
+    },
+    {
+     "n": 3,
+     "topic": "T1",
+     "type": "Matching",
+     "q": "Matching. Match each type of source with a correct example: 1. Primary source; 2. Secondary source.",
+     "options": [
+      "A) 1 – modern university lectures; 2 – original 19th-century Russian imperial reports",
+      "B) 1 – academic monographs by historians; 2 – artefacts excavated from burial mounds",
+      "C) 1 – modern school and university textbooks; 2 – letters written by medieval khans",
+      "D) 1 – diaries of 19th-century travellers; 2 – academic textbooks and journal articles"
+     ],
+     "answer": "D",
+     "why": "A primary source originates in the period studied (travellers’ diaries); a secondary source interprets such evidence afterwards (textbooks, journal articles). A, B and C reverse or mix the two types."
+    },
+    {
+     "n": 4,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Harari, why was Homo sapiens more successful than other human species?",
+     "options": [
+      "A) It began farming before other species",
+      "B) It had greater physical endurance",
+      "C) It adapted better to harsh climates",
+      "D) It could cooperate in large groups"
+     ],
+     "answer": "D",
+     "why": "Harari’s central claim is that Sapiens won out through large-scale, flexible cooperation, made possible by language capable of sharing fictions. He explicitly denies that greater intelligence or physique alone explains it."
+    },
+    {
+     "n": 5,
+     "topic": "T1",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. The 19th-century Islamic education movements on the Kazakh steppe were divided between ______, which favoured traditional education, and ______, which promoted modern reform.",
+     "options": [
+      "A) Qadimism / Jadidism",
+      "B) Sufism / Yasaviyya",
+      "C) Tengrism / Shamanism",
+      "D) Naqshbandiyya / Zhyr"
+     ],
+     "answer": "A",
+     "why": "Qadimism (“old method”) defended the traditional maktab/madrasa curriculum, whereas Jadidism (“new method”) promoted phonetic-method schools and modern subjects. The other pairs are religious traditions, not educational movements."
+    },
+    {
+     "n": 6,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. What main idea does Christoph Baumer link with migration in the history of Central Asia?",
+     "options": [
+      "A) Migration began only after the first states arose",
+      "B) Migration had little lasting effect on local society",
+      "C) Migration was a central force in the region’s history",
+      "D) Migration was a limited, local process in the region"
+     ],
+     "answer": "C",
+     "why": "Baumer calls migration the “leitmotif” of Central Asian history, facilitated by the 4,400 km steppe corridor. He therefore treats it as a central, long-term force, not something marginal or post-state."
+    },
+    {
+     "n": 7,
+     "topic": "T1",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “When Homo sapiens first met Neanderthals in the Levant, Sapiens won easily because they had larger brains, stronger muscles and better adaptation to cold.”",
+     "options": [
+      "A) True; Sapiens were top predators who easily defeated all rival species",
+      "B) True; Neanderthals were physically weak and failed to adapt to cold",
+      "C) False; Neanderthals had larger brains and at first defeated Sapiens",
+      "D) False; the two species merged peacefully and never fought at all"
+     ],
+     "answer": "C",
+     "why": "The statement is false. Harari notes that Neanderthals had bigger brains, were more muscular and were better adapted to cold, and that Sapiens initially lost ground in the Middle East before eventually replacing them."
+    },
+    {
+     "n": 8,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Baumer, who introduced the term “Central Asia” in 1829?",
+     "options": [
+      "A) Alexander von Humboldt",
+      "B) Marco Polo of Venice",
+      "C) Ferdinand von Richthofen",
+      "D) Pyotr Semenov-Tyan-Shansky"
+     ],
+     "answer": "A",
+     "why": "Baumer notes that Alexander von Humboldt first used the term after his 1829 Russian expedition, made at Tsar Nicholas I’s request. Richthofen and Semenov-Tyan-Shansky came later."
+    },
+    {
+     "n": 9,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. Using Max Weber’s types of authority, why was rule in the First Türk Qaghanate fragile?",
+     "options": [
+      "A) Rulers followed written laws enforced by a large permanent bureaucracy",
+      "B) Rulers relied on personal charisma and war spoils, not on formal laws",
+      "C) Rulers were chosen in regular elections held among ordinary herders",
+      "D) Power always passed by strict law from a father to his eldest son"
+     ],
+     "answer": "B",
+     "why": "Golden stresses that power rested on pastoral wealth, tribute, raiding and redistribution: a qaghan was “loved” only while he fed and enriched his followers. That is charismatic/traditional authority without a legal-rational bureaucracy, and succession was open to any rival in the royal clan."
+    },
+    {
+     "n": 10,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Peter Golden, why was control of the Silk Road important for Türk rulers?",
+     "options": [
+      "A) It helped them move their capital to farming regions in China",
+      "B) It strengthened their political influence and trade income",
+      "C) It mattered only because it helped spread their religion",
+      "D) It allowed them to give up the nomadic economy completely"
+     ],
+     "answer": "B",
+     "why": "Golden treats silk as diplomatic currency and international money, so controlling the route legitimated sovereignty and filled the treasury. The Türks never abandoned pastoralism for a Chinese capital."
+    },
+    {
+     "n": 11,
+     "topic": "T2",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. In Türk political ideas, the sky god ______ gave ______ to the qaghan, and this right to rule was tied to the sacred mountain of ______.",
+     "options": [
+      "A) Anagui / er / Tashkent",
+      "B) Mani / qut / Samarkand",
+      "C) Tengri / qut / Ötüken",
+      "D) Tengri / yabghu / Turfan"
+     ],
+     "answer": "C",
+     "why": "Golden defines qut as heaven-granted fortune and mandate, bestowed by Tengri, with possession of the sacred Ötüken highlands confirming legitimacy. Yabghu is a title below qaghan, not a divine gift."
+    },
+    {
+     "n": 12,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Golden, in what form did the Türks pay tribute to the Avars (Rouran)?",
+     "options": [
+      "A) In grain and livestock",
+      "B) In silk and other textiles",
+      "C) In products made of iron",
+      "D) In gold and silver coins"
+     ],
+     "answer": "C",
+     "why": "Golden describes the Ashina as subject ironsmiths of the Avars/Rouran, so their tribute was ironwork. The silk traffic belonged to the Sogdian-dominated trade of the Türks after 552."
+    },
+    {
+     "n": 13,
+     "topic": "T2",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “The Old Turkic proverb ‘Tatsız Türk bolmas’ reflects a partnership in which Türks gave military protection while Sogdians ran trade and administration.”",
+     "options": [
+      "A) True; it reflects mutual reliance between Türk warriors and Sogdian townspeople",
+      "B) True; it shows that Sogdian merchants were forced to become mobile cavalrymen",
+      "C) False; it shows that the qaghans killed the Iranian city-dwellers of the oases",
+      "D) False; the Sogdians refused all political and trade contact with Türk rulers"
+     ],
+     "answer": "A",
+     "why": "“There is no Türk without a Tat” points to symbiosis: Sogdian merchants and scribes provided commerce, diplomacy and administration while the Türks provided military protection. D contradicts the documented Sogdian colonies and embassies."
+    },
+    {
+     "n": 14,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Carter Vaughn Findley, what did the term böri refer to in the Türk Qaghanate?",
+     "options": [
+      "A) The elite bodyguard loyal to the Türk ruler",
+      "B) A tribute tax collected from settled cities",
+      "C) A guild of ironworkers who forged weapons",
+      "D) A sacred mountain sanctuary for ancestor rites"
+     ],
+     "answer": "A",
+     "why": "Findley glosses böri as “wolf”, the ruler’s retinue or guard, a term he thinks is probably an Iranian loanword; the guard may have identified itself with the wolf ancestor myth more than ordinary tribesmen did."
+    },
+    {
+     "n": 15,
+     "topic": "T2",
+     "type": "Matching",
+     "q": "Matching. Match each Seljuk battle with its result: 1. Dandanaqan (1040); 2. Manzikert (1071).",
+     "options": [
+      "A) 1 – Bumin Qaghan destroyed the Rouran Qaghanate; 2 – al-Kashghari completed his Turkic dictionary",
+      "B) 1 – the Karluks changed sides to join the Abbasids; 2 – the Qirghiz sacked the Uyghur capital Ordu-Baliq",
+      "C) 1 – Toghril Beg took Baghdad from the Abbasids; 2 – Sviatoslav I destroyed the Khazar fortress of Sarkel",
+      "D) 1 – Seljuks beat Ghaznavids and won Khorasan; 2 – Alp Arslan beat Byzantium, opening Anatolia to Turkmens"
+     ],
+     "answer": "D",
+     "why": "At Dandanaqan (1040) the Seljuks defeated the Ghaznavids and gained Khorasan; at Manzikert (1071) Alp Arslan defeated the Byzantine army and opened Anatolia to Turkmen settlement. The other options mix unrelated steppe events."
+    },
+    {
+     "n": 16,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Findley, which image is central in the Ashina origin myth of the Türks?",
+     "options": [
+      "A) The camel",
+      "B) The stag",
+      "C) The eagle",
+      "D) The she-wolf"
+     ],
+     "answer": "D",
+     "why": "Findley recounts the myth of the surviving mutilated boy fed and mated by a she-wolf, who bore ten sons in a cave near Turfan. The wolf is both ancestor and shamanic form, and this is why böri (“wolf”) names the ruler’s retinue."
+    },
+    {
+     "n": 17,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. What does David Sneath’s term “headless state” mean?",
+     "options": [
+      "A) A state where law, offices and taxes work locally, without one permanent central ruler",
+      "B) A state where the khan had been killed and the nobles could not agree on a successor",
+      "C) A state with no laws or taxes at all, held together only by ties of kinship and family",
+      "D) A state ruled from abroad by a foreign monarch through appointed local governors"
+     ],
+     "answer": "A",
+     "why": "Sneath’s concept describes Inner Asian polities in which government was distributed among aristocrats and local offices, and the ruler was not the sole, permanent legislative centre. It does not mean anarchy without law (C) or a dead khan (B)."
+    },
+    {
+     "n": 18,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. According to István Vásáry, how did the name “Golden Horde” appear?",
+     "options": [
+      "A) It referred only to the khan’s personal army and guard",
+      "B) It was already the official name of the state under Batu",
+      "C) It was the name Chinese sources used for the Ulus of Jochi",
+      "D) It appeared later and was not the state’s original name"
+     ],
+     "answer": "D",
+     "why": "Vásáry shows “Golden Horde” (Zolotaia Orda) is a sixteenth-century Russian term derived from ordu, the royal camp. Contemporaries spoke of “Jochi’s ulus” or simply the ordu."
+    },
+    {
+     "n": 19,
+     "topic": "T3",
+     "type": "Matching",
+     "q": "Matching. Match each ruler of the Golden Horde with the correct description. 1. Batu Khan 2. Berke 3. Mengü-Temür 4. Özbek a. Minted coins in his own name; Italian colonies such as Caffa and Tana appeared in Crimea b. Likely the first Horde ruler to convert to Islam; began a census in 1257 c. Founded the capital Sarai; welcomed Muslim merchants d. Firmly rooted Islam among the elite; took no taxes from the Orthodox Church",
+     "options": [
+      "A) 1-a, 2-b, 3-c, 4-d",
+      "B) 1-b, 2-c, 3-d, 4-a",
+      "C) 1-c, 2-b, 3-a, 4-d",
+      "D) 1-c, 2-d, 3-a, 4-b"
+     ],
+     "answer": "C",
+     "why": "Vásáry: Batu founded Sarai and welcomed Muslim merchants (c); Berke probably converted to Islam and organised the 1257 census (b); Mengü-Temür (1267–80) first minted coins in his own name while Caffa and Tana appeared (a); Özbek (1312–42) rooted Islam among the elite while the Orthodox Church kept its tax exemptions (d)."
+    },
+    {
+     "n": 20,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Vásáry, what was the advantage of dividing the state into uluses among members of the dynasty?",
+     "options": [
+      "A) It quickly turned nomads into settled people",
+      "B) It made it easier to govern a vast territory",
+      "C) It made the capital the only centre of power",
+      "D) It completely removed dynastic conflicts"
+     ],
+     "answer": "B",
+     "why": "Vásáry treats the ulus system as the practical administration of an enormous steppe and trading empire. He equally stresses that it bred fragmentation and rival khans, so D is clearly false and C contradicts the record."
+    },
+    {
+     "n": 21,
+     "topic": "T3",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “At first, the Blue Horde was under the authority of the khans at Sarai.”",
+     "options": [
+      "A) True; the khans of the Blue Horde were appointed by Amir Timur, who ruled from Samarkand",
+      "B) True; as the left wing of Jochi’s ulus, it could not mint coins and joined Horde campaigns",
+      "C) False; from the very beginning Mubārak-khoja minted coins in his own name at Sïghanaq",
+      "D) False; Urus Khan ruled the Blue Horde independently of Sarai from the very start"
+     ],
+     "answer": "B",
+     "why": "Vásáry states that Orda was khan of the Blue Horde but militarily the left wing of Jochi’s ulus, subordinate to the Batuids at Sarai; its khans could not mint until Mubārak-khoja (1366–68), and Urus Khan ruled independently only from 1368."
+    },
+    {
+     "n": 22,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Allen J. Frank, why did the Syr Darya corridor become a key base of the Kazakh Khanate in the 16th century?",
+     "options": [
+      "A) It stood completely outside the struggle among the Kazakh khans",
+      "B) It was used only as a seasonal winter camp for nomadic herders",
+      "C) It was isolated from the main trade routes and foreign policy",
+      "D) It was important for power, the economy and religious influence"
+     ],
+     "answer": "D",
+     "why": "Frank calls the Syr Darya cities the khanate’s political, economic and religious centre, with Turkestan the most sacred site because of the Yasavi shrine. It was thus the opposite of isolated or marginal."
+    },
+    {
+     "n": 23,
+     "topic": "T3",
+     "type": "Odd one out",
+     "q": "Odd one out. Three of these belonged to the Chinggisid aristocracy (“white bone”). Which one did not?",
+     "options": [
+      "A) Biys",
+      "B) Sultans",
+      "C) Khans",
+      "D) Töres"
+     ],
+     "answer": "A",
+     "why": "Frank explains that the aq söyek (“white bone”) comprised Chinggisids (khans, sultans, töräs) and khwājas. Biys were not hereditary: they were chosen for character, influence, wealth and legal skill and administered adat among the qara söyek."
+    },
+    {
+     "n": 24,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Frank, how did pressure from the Oirats and Kalmyks in the 17th and early 18th centuries change Kazakh political development?",
+     "options": [
+      "A) It did not change the separate paths of development of the zhuzes",
+      "B) It forced all three zhuzes to submit to Qing China at the same time",
+      "C) It strengthened the united khanate and ended the search for allies",
+      "D) It weakened unity and led the Junior Zhuz to seek outside protection"
+     ],
+     "answer": "D",
+     "why": "Frank describes Qalmaq expansion as “this last Mongol invasion”, which ended the unified khanate: after 1723 the zhüzes went separate ways, and Abulkhair of the Junior Zhüz sought Russian protection in 1730. A reverses the point, since unity collapsed rather than persisting."
+    },
+    {
+     "n": 25,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. What gave the Dzungars a lasting military advantage over the Kazakhs?",
+     "options": [
+      "A) Ottoman cannons and janissaries sent to support them",
+      "B) A centralised state, a standing army and firearms",
+      "C) Larger pastures and faster horses than the Kazakhs",
+      "D) Treaties with Bukhara and Khiva against the Kazakhs"
+     ],
+     "answer": "B",
+     "why": "The Dzungar empire was a centralised state with a standing army and firearms, while the Kazakhs were politically fragmented among competing khans and sultans. Ottoman aid and steppe-pasture size are not what is documented."
+    },
+    {
+     "n": 26,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. What was a major social cause of Russian peasant migration to Kazakhstan after 1861?",
+     "options": [
+      "A) The end of serfdom, which freed peasants to move but left many without land",
+      "B) A compulsory industrial labour draft for peasants in central Russian cities",
+      "C) The collapse of the grain market, which forced farmers to become nomads",
+      "D) A decree by the Tsar that all Russians must move to the borders of the empire"
+     ],
+     "answer": "A",
+     "why": "Emancipation in 1861 freed serfs but allotted them little land, creating land hunger and mobility; the state then answered it with resettlement onto Kazakh land. There was no general decree forcing Russians to the borders (D)."
+    },
+    {
+     "n": 27,
+     "topic": "T4",
+     "type": "Matching",
+     "q": "Matching. Match each person with the idea linked to him or her in the lecture. 1. Mikhail Speransky 2. Ian Campbell 3. Virginia Martin 4. Tomohiko Uyama",
+     "options": [
+      "A) 1-a, 2-b, 3-d, 4-c",
+      "B) 1-b, 2-a, 3-d, 4-c",
+      "C) 1-b, 2-c, 3-a, 4-d",
+      "D) 1-d, 2-a, 3-b, 4-c"
+     ],
+     "answer": "B",
+     "why": "Speransky drafted the 1822 statute for the Middle Zhüz (b); Campbell argued the state was a “half-blind giant” in how it knew the steppe (a); Martin showed adat was a flexible oral legal system (d); Uyama noted that the goal was full integration (c). Only B keeps 1 with b and 2 with a while also matching Martin and Uyama."
+    },
+    {
+     "n": 28,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. What did the term izlishki mean in the Kazakh land surveys?",
+     "options": [
+      "A) The profit earned from selling the Shcherbina Expedition’s reports",
+      "B) Extra livestock that Kazakh families had to sell to the Russian army",
+      "C) Surplus land left over after subtracting household norms from the total",
+      "D) Illegal Russian villages set up on the steppe without official permission"
+     ],
+     "answer": "C",
+     "why": "Campbell defines norma as the land deemed necessary for an average household; multiplied by households and subtracted from the total, it left the izlishki, the surplus seizable under the 1891 Steppe Statute. The surveys were about land, not livestock or illegal villages."
+    },
+    {
+     "n": 29,
+     "topic": "T4",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “Slavery in 19th-century Central Asia was the same as plantation slavery in the American South.”",
+     "options": [
+      "A) True; slaves everywhere had no families, property or hope of freedom",
+      "B) True; only the Kazakhs, never Khiva or Bukhara, held many slaves",
+      "C) False; slavery did not exist in Central Asia before the Russian conquest",
+      "D) False; slaves could be adopted, marry, own yurts and even hold office"
+     ],
+     "answer": "D",
+     "why": "Central Asian slavery was largely domestic and assimilative, unlike the racialised plantation system: slaves could be adopted into households, marry, own property and hold office. C is wrong because slavery existed long before the conquest."
+    },
+    {
+     "n": 30,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. Abulkhair Khan’s Tatar petition and its Russian translation differed on the term poddanstvo. What was the difference?",
+     "options": [
+      "A) The Tatar text was written in Arabic script to suggest a holy war against Russia",
+      "B) The Tatar text spoke of seeking protection; the Russian stressed becoming a subject",
+      "C) The Russian text called him a ‘vassal’, while the Tatar text called him an ‘ally’",
+      "D) The Tatar text claimed full sovereignty; the Russian made it a temporary alliance"
+     ],
+     "answer": "B",
+     "why": "Noda shows the Russian translation read “Desirous to be completely subject to Your Majesty”, while Kazakh/Tatar idioms spoke of protection and patronage. Kazakhs treated the oath as a formality, whereas Russians saw real submission."
+    },
+    {
+     "n": 31,
+     "topic": "T4",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. The most traumatic period of the Kazakh–Dzungar war (1723–1727) is remembered as the Years of the ______, when the invasion was led by ______.",
+     "options": [
+      "A) Great Migration / Galdan Tsering",
+      "B) Great Famine / Tsewang Rabtan",
+      "C) Great Disaster / Tsewang Rabtan",
+      "D) Great Disaster / Galdan Tsering"
+     ],
+     "answer": "C",
+     "why": "1723–27 is remembered as the Years of the Great Disaster (Aqtaban Shubryndy, “the great flight”), a catastrophe of flight, loss of herds and starvation during Dzungar invasion led by Tsewang Rabtan. Galdan Tsering made demands on the Kazakhs in the 1740s, after Tsewang Rabtan’s death."
+    },
+    {
+     "n": 32,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. Ablai Khan’s “bilateral diplomacy” in the mid-18th century is best described by which action?",
+     "options": [
+      "A) Uniting the three Juz under a Russian-style constitution to resist the Dzungars",
+      "B) Allying with the Ottoman Empire to drive out both Russian and Qing influence",
+      "C) Taking a Qing title while describing his tie to Russia as only a peace agreement",
+      "D) Refusing all Qing titles to show his loyalty only to Empress Elizaveta of Russia"
+     ],
+     "answer": "C",
+     "why": "Noda: Ablai took the Qing han title in 1757, yet the same meeting was presented to Russia as a “conclusion of peace” on the Ayaguz, and he used both to be recognised as khan (1771/1778) without a new oath. He did not refuse Qing titles (D)."
+    },
+    {
+     "n": 33,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. What was the main cause of Kazakh discontent that led many to join the Pugachev War?",
+     "options": [
+      "A) Losing pastures to fortified lines and Cossack settlers",
+      "B) Forced conversion to Orthodoxy by Russian missionaries",
+      "C) A new tax imposed on every nomadic household of the steppe",
+      "D) A ban on trade with the Khanates of Khiva and Kokand"
+     ],
+     "answer": "A",
+     "why": "Sabol stresses land as the central tension: from 1775–82 Kazakhs were barred from grazing west of the Ural, Cossacks had been given the land, and access to the Inner Side was further restricted after the revolt. Pasture loss, not missionary conversion, is the documented grievance."
+    },
+    {
+     "n": 34,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Steven Sabol, why does Kenesary Kasymov’s revolt not meet the criteria of a modern “national-liberation movement”?",
+     "options": [
+      "A) It was limited to one zhuz, so there was no united national front",
+      "B) It lacked a formal political ideology and looked back to the past",
+      "C) It focused on religious conversion rather than on land rights",
+      "D) Kenesary refused traditional warfare and relied only on diplomacy"
+     ],
+     "answer": "B",
+     "why": "Sabol argues the revolt “had no deliberate national-liberative design”: its purpose never went beyond reasserting Kenesary’s khanly authority and halting Russian expansion, with no political programme for a nation. A is wrong because every clan of every zhüz sided with him at some point."
+    },
+    {
+     "n": 35,
+     "topic": "T5",
+     "type": "Matching",
+     "q": "Matching. Match each person with the correct description. 1. Zholaman Tlenshiuly 2. Isatai Taimanov 3. Makhambet Utemisov 4. Khan Dzhangir a. Ruler who personally controlled 400,000 desiatinas of land b. Poet whose verses attacked the khan and the unjust system c. Tabyn batyr who resisted the Novo-Iletskaya fortified line d. Batyr who led the military side of the Bukey Horde revolt",
+     "options": [
+      "A) 1-c, 2-d, 3-b, 4-a",
+      "B) 1-a, 2-d, 3-b, 4-c",
+      "C) 1-c, 2-b, 3-d, 4-a",
+      "D) 1-d, 2-c, 3-b, 4-a"
+     ],
+     "answer": "A",
+     "why": "Sabol places Zholaman Tlenshin’s 1822–25 Tabyn rising against the Ilek/Novo-Iletsk line (c); Isatai Taimanov led the armed side of the Bukey Horde revolt (d); Makhambet Utemisov was the poet of protest (b); Khan Dzhangir of the Inner Horde controlled large land areas (a)."
+    },
+    {
+     "n": 36,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. What parallel does Sabol draw between the Kazak experience and French colonisation in Algeria?",
+     "options": [
+      "A) The European press romanticised both rebel leaders as heroic ‘noble savages’",
+      "B) Both empires used ‘alien methods of proprietorship’ that pushed out local herders",
+      "C) Both movements were led by khans who sought to restore their hereditary property",
+      "D) Both regions saw a rise of print-nationalism that drove their revolts of the 1840s"
+     ],
+     "answer": "B",
+     "why": "Sabol uses Wolf’s “alien methods of proprietorship” for land passing from pastoralists to colonial use, breaking the symbiosis of nomad and cultivator; the Algerian revolt of 1832–47 was contemporaneous. Print-nationalism belongs to the later Kazakh period, not the 1840s revolts."
+    },
+    {
+     "n": 37,
+     "topic": "T5",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “Syrym Datov’s rebellion achieved nothing, because the Russian Empire made no concessions.”",
+     "options": [
+      "A) True; the Bokey Horde was created before the uprising even began",
+      "B) True; the uprising was crushed and Datov was later assassinated",
+      "C) False; Datov himself was made khan of the Bokey Horde in 1801",
+      "D) False; it won real concessions, such as the Bokey Horde in 1801"
+     ],
+     "answer": "D",
+     "why": "The statement is false: Syrym’s 1783–97 revolt was followed by real concessions, most notably the creation of the Bukey (Inner) Horde west of the Ural in 1801. He was not made khan (C), and he was not assassinated but died later, so B’s second clause is also wrong."
+    },
+    {
+     "n": 38,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. During the 1916 revolt, how did the election of new ‘khans’ break with traditional legitimacy?",
+     "options": [
+      "A) Only graduates of Russian universities were allowed to become khan",
+      "B) Candidates needed formal recognition from the Siberian government in Omsk",
+      "C) Khans were chosen for local influence or readiness to fight, not lineage",
+      "D) Elections needed agreement across all three Juzes to be valid at all"
+     ],
+     "answer": "C",
+     "why": "Uyama shows elected khans came from single tribes or volosts rather than from Chinggisid prestige across tribes; not all were Chinggisids (e.g. Ospan Sholaqov) and descent was not the sole criterion. In Yrghyz uezd each of six Junior Zhüz subtribes elected its own khan."
+    },
+    {
+     "n": 39,
+     "topic": "T5",
+     "type": "Odd one out",
+     "q": "Odd one out. Three of these are historians whose research on the 1916 revolt is discussed in the lecture. Which one is not?",
+     "options": [
+      "A) Tatiana Kotiukova",
+      "B) Niccolò Pianciola",
+      "C) Alexei Kuropatkin",
+      "D) Alexander Morrison"
+     ],
+     "answer": "C",
+     "why": "Kuropatkin was the tsarist general and Turkestan governor-general whose troops suppressed the revolt, not a historian studying it. Kotiukova, Pianciola and Morrison are scholars of the revolt and of imperial Central Asia."
+    },
+    {
+     "n": 40,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. How did the Alash movement define “autonomy” in relation to the Russian state?",
+     "options": [
+      "A) A protectorate under Western European powers such as England or Germany",
+      "B) A complete, immediate break of all political and economic ties with Russia",
+      "C) A return to the nomadic state that existed before the 18th century",
+      "D) A self-governing Qazaq unit within a democratic, federal Russian republic"
+     ],
+     "answer": "D",
+     "why": "Uyama shows Alash never advocated independence: article one of its November 1917 programme demanded a democratic federal republic of autonomous states including a Qazaq one. Bokeikhanov’s “We are zapadniki” confirms the orientation through Russia, not against it."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Variant B",
+   "questions": [
+    {
+     "n": 1,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. Michel Foucault’s idea of a “discourse”, applied to professional historians, means that history is…",
+     "options": [
+      "A) a product built only on the isolated personal opinions of writers",
+      "B) an ongoing conversation among specialists that follows shared rules",
+      "C) a fixed set of facts that simply speak for themselves without analysis",
+      "D) an amateur hobby of memorising important dates, rulers and battles"
+     ],
+     "answer": "B",
+     "why": "For Foucault a discourse is a body of knowledge governed by shared rules, institutions and conventions of what may be said. Applied to historians, this makes history a rule-governed conversation among specialists rather than isolated opinion (A) or raw self-evident facts (C)."
+    },
+    {
+     "n": 2,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. In Harari’s view, what was the main advantage of the language of Homo sapiens?",
+     "options": [
+      "A) The ability to describe nature and animals in greater detail",
+      "B) The ability to share information quickly about danger and food",
+      "C) The ability to organise everyday actions better during the hunt",
+      "D) The ability to talk about imagined things that do not really exist"
+     ],
+     "answer": "D",
+     "why": "Harari argues that other animals can already warn about predators and food, but Sapiens’ language can communicate about fictions, which makes large-scale cooperation around shared myths possible."
+    },
+    {
+     "n": 3,
+     "topic": "T1",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “The 19th-century ‘Translators’ focused mainly on big theories, while the ‘Disciplined Scholars’ mastered ancient languages and epics.”",
+     "options": [
+      "A) True; the Translators preferred theory to the study of languages",
+      "B) True; both groups had the same analytical and language skills",
+      "C) False; the Translators had the deep language skills, not theory",
+      "D) False; both traditions rejected the study of all primary texts"
+     ],
+     "answer": "C",
+     "why": "The statement reverses the two traditions: the “Translators” were the philologists with deep language skills in Arabic, Persian, Turkic and Chinese, while the “Disciplined Scholars” brought theoretical frameworks. Both worked on primary texts, so D is also wrong."
+    },
+    {
+     "n": 4,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. What does Harari call the “cost of thinking”?",
+     "options": [
+      "A) The rapid end of hunting and gathering",
+      "B) The biological costs of having a large brain",
+      "C) The reduced importance of human communication",
+      "D) The human shift to a fully peaceful life"
+     ],
+     "answer": "B",
+     "why": "Harari points out that the big human brain consumes much energy, forces early birth and long dependency, and slows development: these are the biological costs of intelligence."
+    },
+    {
+     "n": 5,
+     "topic": "T1",
+     "type": "Matching",
+     "q": "Matching. Match each archaeological culture with its key discovery: 1. Botai culture; 2. Saka culture (Issyk kurgan).",
+     "options": [
+      "A) 1 – the first spoked-wheel war chariots; 2 – fired-brick domes with drainage systems",
+      "B) 1 – 70,000+ horse bones with bridle wear; 2 – the “Golden Man” with 4,000 gold items",
+      "C) 1 – the chalk towers of Bozzhira; 2 – tin-bronze axes of the Seima-Turbino network",
+      "D) 1 – three-part city plans with a citadel; 2 – pit-houses used for early wheat farming"
+     ],
+     "answer": "B",
+     "why": "Botai in northern Kazakhstan is famous for tens of thousands of horse bones showing bit and bridle wear, evidence of early horse exploitation. The Issyk kurgan yielded the “Golden Man” buried with thousands of gold ornaments."
+    },
+    {
+     "n": 6,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Christoph Baumer, why is the climate of Central Asia especially harsh and contrasting?",
+     "options": [
+      "A) Because the region is shaped by strong seasonal monsoon rains",
+      "B) Because the region lies near the equator and gets intense sun",
+      "C) Because oceans are far away and mountains block moisture",
+      "D) Because the region depends on warm, wet winds from the ocean"
+     ],
+     "answer": "C",
+     "why": "Baumer explains the harsh continental climate by the region’s inland position: distance from oceans and mountain chains (Hindu Kush, Pamir, Kun Lun, Himalaya) blocking moisture, with aridity increasing eastward and southward."
+    },
+    {
+     "n": 7,
+     "topic": "T1",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. Medieval Central Asian caravan cities usually had three parts: the central citadel (______), the walled residential city (______) and the outer trading suburbs (rabat).",
+     "options": [
+      "A) kala or ark / shahristan",
+      "B) ariq or rabat / bozzhira",
+      "C) botai or saka / betpak-dala",
+      "D) kurgan or ark / tamgaly"
+     ],
+     "answer": "A",
+     "why": "The standard tripartite plan of a Central Asian city is the citadel (kala/ark), the walled shahristan where the population lived, and the rabat with its markets outside. The other options mix in names of deserts, cultures or sites."
+    },
+    {
+     "n": 8,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. What does Baumer mean by calling Central Asia a “palimpsest of cultures”?",
+     "options": [
+      "A) All the cultures of the region had one single common origin",
+      "B) The region’s history was completely lost through migration",
+      "C) The region’s cultures developed separately from one another",
+      "D) Cultural layers overlapped and still keep traces of the past"
+     ],
+     "answer": "D",
+     "why": "A palimpsest is a manuscript written over earlier erased writing: Baumer means successive cultures layered over one another while traces of earlier ones remain visible. That implies neither a single origin (A) nor separation (C)."
+    },
+    {
+     "n": 9,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. At the Battle of Talas (751), the Karluk Turks, fighting as Tang allies, changed sides mid-battle. What was the main outcome?",
+     "options": [
+      "A) The Karluks gave up herding and moved to Constantinople as mercenaries",
+      "B) Tang China went on to conquer the Abbasid Caliphate and rule Baghdad",
+      "C) All oasis cities in Central Asia were destroyed and the Silk Road collapsed",
+      "D) Tang expansion stopped, Islam won Transoxiana, and papermaking spread west"
+     ],
+     "answer": "D",
+     "why": "Findley treats Talas as the Muslim victory that ended Tang expansion in Central Asia and opened the region to Islam; captured papermakers carried the craft west. B reverses the outcome, and the Silk Road did not collapse."
+    },
+    {
+     "n": 10,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Peter Golden, what role did qut play in the rule of the Türk Qaghanate?",
+     "options": [
+      "A) It explained the qaghan’s dependence on Sogdian merchants",
+      "B) It confirmed the heavenly legitimacy of the qaghan’s power",
+      "C) It was connected only with the tax system of the qaghanate",
+      "D) It referred only to the military booty taken by the ruler"
+     ],
+     "answer": "B",
+     "why": "Golden defines qut as heaven-granted good fortune and the mandate to rule, analogous to the Chinese “son of heaven”. It was an ideology of legitimacy, not a tax or a term for booty."
+    },
+    {
+     "n": 11,
+     "topic": "T2",
+     "type": "Matching",
+     "q": "Matching. Match each Western Türk administrative term with its function: 1. On Oq; 2. Tudun.",
+     "options": [
+      "A) 1 – the imperial guard of the royal tent; 2 – spiritual leaders who performed sky rites",
+      "B) 1 – ten tribal wings for mobilisation; 2 – officials who oversaw and taxed oasis cities",
+      "C) 1 – a royal reserve for sacred deer; 2 – princes who commanded the western armies",
+      "D) 1 – a seasonal capital in Zhetisu; 2 – envoys sent to negotiate trade with Byzantium"
+     ],
+     "answer": "B",
+     "why": "Golden explains On Oq as the “Ten Arrows”, the ten tribal wings of the western Türks, and the tudun as the official supervising and taxing the Sogdian oasis cities. Xuanzang’s protected deer preserve was a separate feature, not what On Oq meant."
+    },
+    {
+     "n": 12,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Golden, what role did the Sogdians play in the success of the Türks?",
+     "options": [
+      "A) They controlled only the religious life of the steppe",
+      "B) They created an agricultural system for the Türks",
+      "C) They provided trade links and diplomatic mediation",
+      "D) They formed the main fighting part of the Türk army"
+     ],
+     "answer": "C",
+     "why": "Golden shows Sogdian merchants and advisers ran the silk trade, served as envoys (the 568 embassy to Constantinople was largely Sogdian) and supplied administrative skills and script. The Türk army was steppe cavalry, not Sogdian."
+    },
+    {
+     "n": 13,
+     "topic": "T2",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. Under the Karakhanid dual system, the Turkic military elite held political power, while Persian-speaking townspeople, known as ______ or ______, ran civil administration and trade.",
+     "options": [
+      "A) Tuduns / Yabghus",
+      "B) Dulu / Nushibi",
+      "C) Tajiks / Sarts",
+      "D) Tiele / Ashina"
+     ],
+     "answer": "C",
+     "why": "In the Karakhanid state Turkic warriors held military-political power while Persian-speaking urban groups, conventionally called Tajiks or Sarts, staffed the bureaucracy and commerce. The other pairs are Türk tribal or title names."
+    },
+    {
+     "n": 14,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Carter Vaughn Findley, what did Taspar Kaghan do regarding religion?",
+     "options": [
+      "A) He made Manichaeism the only permitted faith across the steppe",
+      "B) He banned all foreign religions throughout the whole qaghanate",
+      "C) He accepted Nestorian Christianity after meeting European envoys",
+      "D) He embraced Buddhism and sponsored translations and monasteries"
+     ],
+     "answer": "D",
+     "why": "Findley records that Taspar Kaghan (572–81) converted to Buddhism and patronised translations and monasteries, before Tonyuquq later dissuaded Bilge from temples as a threat to nomadic military vigour."
+    },
+    {
+     "n": 15,
+     "topic": "T2",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “Heavy taxes imposed by the late Oghuz yabghus and pressure from the expanding Qipchaqs made the Oghuz split up and migrate west and south.”",
+     "options": [
+      "A) True; tax revolts and Qipchaq pressure pushed Oghuz clans to Europe and Khorasan",
+      "B) True; the late yabghus built a permanent empire that banned all clan migration",
+      "C) False; the Oghuz state collapsed because all 24 tribes moved to Tang China",
+      "D) False; the Oghuz defeated the Qipchaqs, so no migration ever took place"
+     ],
+     "answer": "A",
+     "why": "Findley describes the Oghuz dispersal westward and southward, driven by dissatisfaction with late yabghu rule and by pressure from the rising Qipchaqs, whose steppe came to be called the Dasht-i Qipchaq. B contradicts the outcome, and C and D are chronologically impossible or contrary to the record."
+    },
+    {
+     "n": 16,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Findley, why are the early Türk states called “trade-tribute empires”?",
+     "options": [
+      "A) They completely rejected trade and relations with China",
+      "B) They combined collecting tribute with controlling trade",
+      "C) They depended only on nomadic pastoralism and herding",
+      "D) They relied only on plunder from military campaigns"
+     ],
+     "answer": "B",
+     "why": "Findley’s term contrasts them with the Xiongnu: they extracted tribute from sedentary neighbours and also traded directly or patronised merchants among their subjects, above all Sogdians. Hence neither pure herding (C) nor pure plunder (D)."
+    },
+    {
+     "n": 17,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. Where did Kerey and Janibek settle after breaking away from Abu’l-Khayr, and who gave them the land?",
+     "options": [
+      "A) The Lower Volga region, given by the leaders of the Noghays",
+      "B) The Chu Valley, given by Esen Bugha Khan of Moghulistan",
+      "C) The Syr Darya valley, given by a Timurid ruler of Samarkand",
+      "D) The Upper Irtysh region, given by the khan of the Oirats"
+     ],
+     "answer": "B",
+     "why": "Kerey and Janibek, the founders of the Qazaq khanate, moved into Moghulistan’s territory around the Chu valley, where the Moghul khan Esen Bugha granted them grazing land. Frank traces the khanate’s emergence to Semirech’e and this eastern formation."
+    },
+    {
+     "n": 18,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. According to István Vásáry, what was one feature of Golden Horde statehood compared with China and Iran?",
+     "options": [
+      "A) It kept a strong steppe character of rule",
+      "B) It relied only on settled agriculture",
+      "C) It depended only on religious administration",
+      "D) It was based entirely on urban bureaucracy"
+     ],
+     "answer": "A",
+     "why": "Vásáry contrasts the Horde with Yuan China and Ilkhanid Iran: there the Mongols settled among old sedentary civilisations, while in the steppe they were absorbed by fellow nomads, producing a state with a strong steppe character that lasted longer."
+    },
+    {
+     "n": 19,
+     "topic": "T3",
+     "type": "Matching",
+     "q": "Matching. Match each son of Chinggis Khan with what he received. 1. Jochi 2. Chaghatai 3. Ögödei 4. Tolui a. The Mongol heartlands b. The Irtysh region, with the task of conquering the western steppe c. Lands west of Lake Balkhash along the Imil River; supreme khan d. The former Qara Khitai centre in Semirech’e; guardian of the yasa",
+     "options": [
+      "A) 1-a, 2-d, 3-c, 4-b",
+      "B) 1-d, 2-b, 3-a, 4-c",
+      "C) 1-b, 2-d, 3-c, 4-a",
+      "D) 1-b, 2-c, 3-d, 4-a"
+     ],
+     "answer": "C",
+     "why": "Vásáry: Jochi received the Irtysh/Altai appanage and the task of conquering the Dasht-i Qipchaq (b); Chaghatai the old Qara Khitai centre and guardianship of the yasa (d); Ögödei the Imil region and the supreme khan’s position (c); Tolui, as otchigin, the central Mongol lands (a)."
+    },
+    {
+     "n": 20,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Vásáry, why was the capital Sarai built on the Lower Volga?",
+     "options": [
+      "A) The Horde’s main farming regions were located there",
+      "B) That place was safest from internal conflicts and revolts",
+      "C) That location strengthened control over trade and routes",
+      "D) That area was the main religious centre of the Horde"
+     ],
+     "answer": "C",
+     "why": "Vásáry explains Sarai’s site on the lower Volga by its position on the great river and caravan routes linking the steppe, Khwārazm, the Caucasus and Rus’, which let the Horde tax and control trade."
+    },
+    {
+     "n": 21,
+     "topic": "T3",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “The Mongols withdrew from Central Europe in 1242 because the Hungarians defeated them at Muhi.”",
+     "options": [
+      "A) True; Hungary decisively defeated the Mongols at the battle of Muhi in 1241",
+      "B) True; the Mongols lost Kiev in 1240 and had to retreat from all of Europe",
+      "C) False; they left when Ögödei died and the princes went east over the succession",
+      "D) False; the Mongols never withdrew and went on ruling Hungary and Poland"
+     ],
+     "answer": "C",
+     "why": "Muhi (11 April 1241) was a Mongol victory in which Béla IV’s army was crushed, so the statement is false. Vásáry gives the reasons for withdrawal as Ögödei’s death at the end of 1241 (Batu ordered the retreat) and the escape of the king."
+    },
+    {
+     "n": 22,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Allen J. Frank, why should the three zhuzes be understood mainly as a political union?",
+     "options": [
+      "A) Because each zhuz consisted only of descendants of one line",
+      "B) Because they existed only as religious unions of believers",
+      "C) Because new groups kept joining their structure over time",
+      "D) Because they were purely tribal groups with no political role"
+     ],
+     "answer": "C",
+     "why": "Frank treats the zhüzes as historically contingent, probably post-Noghay formations that absorbed new components (Moghul tribes in the Senior Zhüz, Nogay and “newcomer” kilümsäk clans in the Junior, Arghun and Qipchaq in the Middle). Their unity was political, not a single genealogical line (A)."
+    },
+    {
+     "n": 23,
+     "topic": "T3",
+     "type": "Odd one out",
+     "q": "Odd one out. Under Russian rule, several new centres became hubs of trade, administration and Islamic life on the steppe. Which of these was not one of them?",
+     "options": [
+      "A) Semipalatinsk",
+      "B) Orenburg",
+      "C) Petropavlovsk",
+      "D) Karagandinsk"
+     ],
+     "answer": "D",
+     "why": "Frank names Orenburg, Troitsk, Petropavlovsk and Semipalatinsk as the centres of commerce, administration and the Volga-Ural-linked Islamic revival. Karaganda developed later as a coal-mining town, not as a steppe administrative and Muslim hub."
+    },
+    {
+     "n": 24,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Frank, what did the name “Qazaq” originally emphasise in the account of Haydar Dughlat?",
+     "options": [
+      "A) Dependence on the authority of the khans of Moghulistan",
+      "B) Membership of a particular Islamic Sufi brotherhood",
+      "C) Belonging to an ancient urban dynasty of Transoxiana",
+      "D) Separation from a former community and free wandering"
+     ],
+     "answer": "D",
+     "why": "Haydar Dughlat explains the name Qazaq as a term for those who broke away from their former community and wandered freely as fugitives/warriors. It therefore stresses separation and free wandering, not dependence on Moghul khans (A)."
+    },
+    {
+     "n": 25,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. How did the Russian government interpret Abulkhair Khan’s oath in the 1730s?",
+     "options": [
+      "A) As a temporary alliance against the Dzungar threat",
+      "B) As a friendship pact between two independent rulers",
+      "C) As full incorporation, with taxes and hostages due",
+      "D) As a trade agreement leaving Kazakh lands separate"
+     ],
+     "answer": "C",
+     "why": "Noda shows the Russian side read the oath as poddanstvo: Anna’s government expected yasak, amanat hostages and caravan protection. Kazakhs treated it more as a practical alliance, which is why Noda calls the subjection “formal and superficial”."
+    },
+    {
+     "n": 26,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. What was the significance of the 1891 Steppe Statute for Kazakh land rights?",
+     "options": [
+      "A) It banned Russian peasant migration to protect the nomadic economy",
+      "B) It forced Kazakhs to adopt Christianity to keep their land titles",
+      "C) It created a permanent autonomous zone governed by Kazakhs",
+      "D) It declared all Kazakh lands to be the property of the Tsarist state"
+     ],
+     "answer": "D",
+     "why": "Campbell explains that the 1891 Steppe Statute treated Kazakh lands as state property and allowed “surplus” to be seized for resettlement, which is precisely why defining a norm became necessary. It certainly did not protect the nomadic economy (A)."
+    },
+    {
+     "n": 27,
+     "topic": "T4",
+     "type": "Matching",
+     "q": "Matching. Match each figure with his contribution. 1. Ibrai Altynsarin 2. Chokan Valikhanov 3. Abai Kunanbaev 4. Akhmet Baitursynov a. Founded modern Kazakh literature with poems and prose b. Wrote ethnographic studies as a töre and army officer c. Helped lead the Alash movement and the Qazaq newspaper d. Wrote the first Kazakh textbooks and promoted schools",
+     "options": [
+      "A) 1-d, 2-a, 3-b, 4-c",
+      "B) 1-a, 2-b, 3-c, 4-d",
+      "C) 1-b, 2-d, 3-a, 4-c",
+      "D) 1-d, 2-b, 3-a, 4-c"
+     ],
+     "answer": "D",
+     "why": "Altynsarin wrote the first Kazakh textbooks and promoted Russian-Kazakh schools (d); Valikhanov produced ethnographic work as a Chinggisid töre and officer (b); Abai founded modern Kazakh literature (a); Baitursynov led Alash and edited the Qazaq newspaper (c)."
+    },
+    {
+     "n": 28,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. What was the function of the “norm” (norma) in the Tsarist resettlement system?",
+     "options": [
+      "A) A tax rate on Russian settlers based on their annual harvests",
+      "B) The maximum number of livestock one Kazakh family could own",
+      "C) A population quota set for each district of the Kazakh steppe",
+      "D) The minimum land needed for one Kazakh household to survive"
+     ],
+     "answer": "D",
+     "why": "Campbell defines the norm as the land deemed necessary per average household; multiplied by the number of households and subtracted from the total, it produced the surplus handed to settlers. It was a land measure, not a tax, a livestock cap or a population quota."
+    },
+    {
+     "n": 29,
+     "topic": "T4",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “Modern historians agree that Kazakh nomads were only nominal Muslims with little knowledge of Islam.”",
+     "options": [
+      "A) True; nomads lacked fixed mosques and any madrasa-trained clergy",
+      "B) True; Tatar merchants were the first to bring Islam to the steppe",
+      "C) False; Kazakhs converted to Islam only after the Russian conquest",
+      "D) False; Islam had taken root there since the Golden Horde converted"
+     ],
+     "answer": "D",
+     "why": "Frank explicitly rejects the “barely Muslim” view: Islam was established from the Golden Horde’s conversion onward and a lively revival linked to Volga-Ural networks followed. C is also false because conversion long predates the Russian conquest, and B is wrong since Tatars came long after."
+    },
+    {
+     "n": 30,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. Why did the Tsarist regime see the Shcherbina Expedition (1896–1903) as “politically suspect”?",
+     "options": [
+      "A) Its team included former political exiles and radical statisticians",
+      "B) Its surveyors refused to use any modern scientific tools or methods",
+      "C) It was funded by private Kazakh merchants without state approval",
+      "D) Most of its members were secretly spies for the British Empire"
+     ],
+     "answer": "A",
+     "why": "Campbell notes that Shcherbina himself had been exiled for Populism and that the team included suspect statisticians (Sedel’nikov later expelled, Chermak watched) and Kazakh activists such as Bökeikhanov. It was state-funded and methodologically sophisticated, so B, C and D are wrong."
+    },
+    {
+     "n": 31,
+     "topic": "T4",
+     "type": "Odd one out",
+     "q": "Odd one out. Three of these were oasis states with a largely settled population. Which one was not?",
+     "options": [
+      "A) Kazakh Great Juz",
+      "B) Khanate of Khiva",
+      "C) Khanate of Khoqand",
+      "D) Emirate of Bukhara"
+     ],
+     "answer": "A",
+     "why": "Khiva, Khoqand and Bukhara were irrigated oasis states with cities, agriculture and a settled population. The Great Zhüz was a nomadic confederation of clans on the steppe and in Semirech’e."
+    },
+    {
+     "n": 32,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Multiple choice. How did the 1822 Regulation change the legal category of the Kazakhs in the Russian Empire?",
+     "options": [
+      "A) It moved them from inovertsy (‘infidels’) to inorodtsy (‘heterogeneous peoples’)",
+      "B) It classified them as ‘vassal allies’ rather than as subjects of the crown",
+      "C) It made the Kazakh nobility into Cossack officers to guard the empire’s border",
+      "D) It gave them full poddannyi status, equal to Russian peasants for taxation"
+     ],
+     "answer": "A",
+     "why": "Noda explains that the 1822 statutes replaced the term inoverets (“infidel”) with inorodtsy (“another genus”), a category exempt from conscription and the poll tax but liable to tribute (yasak). They did not become equal to Russian peasants (D)."
+    },
+    {
+     "n": 33,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. On which point do Sabol and Malikov agree about Kenesary’s revolt?",
+     "options": [
+      "A) It won wide support from most Kazakh clans and elders",
+      "B) It should not be called a national-liberation movement",
+      "C) It aimed only to restore the old khanate and its elite",
+      "D) It was a true national-liberation movement of the Kazakhs"
+     ],
+     "answer": "B",
+     "why": "Sabol argues the revolt had no national-liberative design, and Malikov likewise questions the label, reading it as a restoration of Kenesary’s traditional authority rather than a national movement. This is why they agree on rejecting the term, whereas A and D contradict both."
+    },
+    {
+     "n": 34,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. Using Eric Wolf’s framework, how did the Russian administrative reforms of 1822 act as a ‘wedge’ in Kazak society?",
+     "options": [
+      "A) They replaced clan-based identities with rigid, foreign administrative units",
+      "B) They ended the nomadic way of life at once and forced everyone into farming",
+      "C) They brought the Kazak elite into the imperial bureaucracy through land grants",
+      "D) They merged Kazak customary law (adat) with Russian imperial law into one system"
+     ],
+     "answer": "A",
+     "why": "Sabol follows Wolf, who describes conquerors driving “a wide wedge” into society: the 1822 reforms imposed the okrug–volost–aul grid on a fluid, genealogical and consensual political order. Nomadism continued (B is false), and adat was not merged with imperial law (D)."
+    },
+    {
+     "n": 35,
+     "topic": "T5",
+     "type": "Matching",
+     "q": "Matching. Match each person with the correct description. 1. Yemelyan Pugachev 2. Khan Nuraly 3. Sapura Matenkyzy 4. Naila Bekmakhanova a. Led the ‘Invisible Man’ movement, aged only 22 b. Claimed to be the deposed Tsar and promised land c. Described the revolt as the first national liberation uprising d. Showed loyalty to Russia but wrote to Pugachev",
+     "options": [
+      "A) 1-b, 2-d, 3-a, 4-c",
+      "B) 1-b, 2-a, 3-d, 4-c",
+      "C) 1-b, 2-d, 3-c, 4-a",
+      "D) 1-d, 2-b, 3-a, 4-c"
+     ],
+     "answer": "A",
+     "why": "Pugachev claimed to be Peter III, the deposed tsar, and promised land (b); Nurali Khan professed loyalty to Russia yet corresponded with Pugachev (d); Sapura Matenkyzy led the “Invisible Man” movement at 22 (a); Bekmakhanova, the Soviet-era historian, called the revolt the first national-liberation uprising (c)."
+    },
+    {
+     "n": 36,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. Why did Imam Shamil of the Caucasus capture the European imagination, while Kenesary stayed largely unknown?",
+     "options": [
+      "A) Kenesary’s revolt was far too short to gain any international attention",
+      "B) European powers had direct interests in the Kazak steppe and wanted to hide them",
+      "C) Shamil’s religious ‘hook’ and colourful image appealed to Western romanticism",
+      "D) Shamil used modern political associations and newspapers to reach Europe"
+     ],
+     "answer": "C",
+     "why": "Sabol suggests the difference lay in the religious dimension: Shamil led a murid holy war against Russia, which gave European readers a familiar, romantic image, whereas Kenesary’s revolt lasted ten years (so A is wrong) but lacked that cultural hook."
+    },
+    {
+     "n": 37,
+     "topic": "T5",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “The 1916 revolt was a single, unified national-liberation movement in all Central Asian regions.”",
+     "options": [
+      "A) True; all regions rebelled on the same day with the same leaders",
+      "B) True; the Alash intelligentsia led the uprising across the steppe",
+      "C) False; it was a series of connected uprisings with local causes",
+      "D) False; the revolt broke out only in Torghai province and nowhere else"
+     ],
+     "answer": "C",
+     "why": "Uyama shows the revolt lacked common leaders and shared aims: it was a set of improvised local insurrections, with Torghay exceptional in scale and duration. It spread widely, so D is wrong, and the Alash intellectuals actually urged compliance, not leadership (B)."
+    },
+    {
+     "n": 38,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. How does the Soviet interpretation of Kenesary’s revolt differ from the post-Soviet view?",
+     "options": [
+      "A) Soviet view: a land crisis; post-Soviet view: only about Sufi religious influence",
+      "B) Soviet view: a proto-socialist struggle; post-Soviet view: rejected as too traditional",
+      "C) Soviet view: a ‘feudal-patriarchal’ revolt; post-Soviet view: proof of a national essence",
+      "D) Soviet view: ignored entirely; post-Soviet view: rediscovered through oral poetry"
+     ],
+     "answer": "C",
+     "why": "Sabol shows the Soviet verdict condemned the revolt as “reactionary” in its feudal-patriarchal character, while post-Soviet scholarship celebrates it as an anti-colonial national-liberation struggle and a symbol of unity. It was never ignored in the USSR (D), since Bekmakhanov’s 1948 study was suppressed but the history was written."
+    },
+    {
+     "n": 39,
+     "topic": "T5",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. According to the historian Mikhail Vyatkin, Syrym Datov’s movement had a double focus: it was ______ and also ______.",
+     "options": [
+      "A) anti-Persian / anti-Cossack",
+      "B) anti-colonial / anti-feudal",
+      "C) anti-Khivan / anti-merchant",
+      "D) anti-Islamic / anti-nomadic"
+     ],
+     "answer": "B",
+     "why": "Vyatkin’s interpretation is the standard Soviet-scholarly one: Syrym’s rising was directed both against Russian colonial pressure and against exploitation by local feudal elites (the khan and sultans). The other pairs name groups not central to that analysis."
+    },
+    {
+     "n": 40,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Multiple choice. What ‘administrative failure’ does Tomohiko Uyama see as a trigger of the mass unrest in 1916?",
+     "options": [
+      "A) Giving full voting rights to the inorodtsy just before the war",
+      "B) Sending Kazak nomads to the trenches as front-line soldiers",
+      "C) Rushing the labour draft without a proper census or registration",
+      "D) Refusing to take any more land for Russian settlers during the war"
+     ],
+     "answer": "C",
+     "why": "Uyama stresses the ukase of 25 June 1916 was issued without consultation, with doubtful legal basis, an unworkable age range (19–43) and no selection rules; with no census, volost officials could manipulate lists and the rich could bribe their way out. Nomads were drafted for rear labour, not front-line service (B)."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Variant C · Topics 1–3",
+   "questions": [
+    {
+     "n": 1,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. When and where did the Agricultural Revolution begin, according to Harari?",
+     "options": [
+      "A) About 3500 BC in the Nile valley",
+      "B) About 9500–8500 BC in the hill country of south-eastern Turkey, western Iran and the Levant",
+      "C) About 4000 BC in the Altai mountains",
+      "D) About 11,700 BC in the Gobi desert"
+     ],
+     "answer": "B",
+     "why": "The Harari digest dates the transition to 9500–8500 BC in the hill country of south-eastern Turkey, western Iran and the Levant. 3500 BC is when the main wave of domestication was over, and 11,700 BC belongs to the Mesolithic dating in Baumer."
+    },
+    {
+     "n": 2,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. What does Harari say wheat offered humans in exchange for 'a rather good life'?",
+     "options": [
+      "A) A more balanced diet",
+      "B) Guaranteed economic security",
+      "C) None of the usual rewards: not a better diet, not security, not protection from violence",
+      "D) Protection from attack by other humans"
+     ],
+     "answer": "C",
+     "why": "Harari argues wheat gave back none of the usual rewards, which is why he calls agriculture 'history's biggest fraud'. A, B and D are precisely the three things the reading says wheat did not provide."
+    },
+    {
+     "n": 3,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. Harari notes that 'domesticate' comes from Latin domus ('house'). What point does he draw from this?",
+     "options": [
+      "A) Wheat, not Sapiens, lives in the house",
+      "B) The word proves farming was a conscious human invention",
+      "C) Only animals can really be domesticated",
+      "D) Sapiens, not wheat, lives in the house"
+     ],
+     "answer": "D",
+     "why": "Harari inverts the usual direction of domestication, but the word's origin shows that it is Sapiens who lives in the house. A states the inversion too literally, as if wheat inhabited it."
+    },
+    {
+     "n": 4,
+     "topic": "T1",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? 'Scholars today agree that agriculture spread from a single Middle Eastern origin.'",
+     "options": [
+      "A) True; all early crops are Middle Eastern in origin",
+      "B) True; Harari traces every domesticate back to the Levant",
+      "C) False; it also spread from China to Europe in the Bronze Age",
+      "D) False; it arose independently in several regions, such as Central America, China and West Africa"
+     ],
+     "answer": "D",
+     "why": "The statement is false: Harari reports that scholars now agree agriculture sprang up independently in several regions, listing maize and beans in Central America, rice and pigs in China and millet and sorghum in West Africa. C gives a diffusion story and a period that the reading does not support."
+    },
+    {
+     "n": 5,
+     "topic": "T1",
+     "type": "Matching",
+     "q": "Matching. Match each definition of Central Asia with its content: 1. Political; 2. UNESCO; 3. Baumer's own; 4. Economic-cultural.",
+     "options": [
+      "A) 1-a, 2-b, 3-c, 4-d",
+      "B) 1-b, 2-a, 3-d, 4-c",
+      "C) 1-c, 2-b, 3-a, 4-d",
+      "D) 1-d, 2-b, 3-c, 4-a"
+     ],
+     "answer": "A",
+     "why": "The political definition (a) is the five former Soviet republics, about 4 million km² and 62 million people; the UNESCO definition (b) is the oceanless space from the Caspian to Mongolia including parts of Russia, Iran, Afghanistan, Kashmir and Tibet, up to 5,000 km east–west; Baumer's own (c) lies between the Caspian, Mongolia, the southern Siberian steppe and the Hindu Kush/Kun Lun, roughly 48–115° E, 35–55° N; the economic-cultural one (d) combines steppe stockbreeding with irrigation agriculture. Option C swaps the political and Baumer definitions."
+    },
+    {
+     "n": 6,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. Baumer gives the Taklamakan less than 20 mm of rain a year. What figure does he give for potential evaporation there?",
+     "options": [
+      "A) About 200 mm",
+      "B) About 4,400 mm",
+      "C) Up to 2,900 mm",
+      "D) Less than 20 mm"
+     ],
+     "answer": "C",
+     "why": "The study sheet gives the Taklamakan less than 20 mm of annual rain with up to 2,900 mm of potential evaporation. 4,400 mm is a confusion with the 4,400 km length of the steppe belt, and 20 mm is the rainfall figure, not evaporation."
+    },
+    {
+     "n": 7,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. In 1730 Strahlenberg fixed the Europe–Asia boundary along which line?",
+     "options": [
+      "A) The Urals, the Emba River and the Kuma-Manych Depression",
+      "B) The Volga, the Don and the Ural",
+      "C) The Syr Darya and the Amu Darya",
+      "D) The Altai, the Irtysh and the Pamir"
+     ],
+     "answer": "A",
+     "why": "Baumer credits Strahlenberg with the Urals–Emba–Kuma-Manych line in 1730. The Syr Darya and Amu Darya (C) are the classical Jaxartes and Oxus, which bound the deserts rather than the Europe–Asia frontier."
+    },
+    {
+     "n": 8,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. What was found at Bayan Zag in 1923 by Roy Chapman Andrews's Gobi expedition?",
+     "options": [
+      "A) The titanothere at Iren Dabasu",
+      "B) Baluchitherium/Paraceratherium, the largest land mammal",
+      "C) Mesolithic stone tools with dinosaur-egg-shell beads",
+      "D) The first scientifically known dinosaur eggs"
+     ],
+     "answer": "D",
+     "why": "The reading records the first scientifically known dinosaur eggs at Bayan Zag in 1923, then Mesolithic tools with egg-shell beads in 1925. The titanothere and Paraceratherium were separate finds, and the beads came two years later."
+    },
+    {
+     "n": 9,
+     "topic": "T1",
+     "type": "Odd one out",
+     "q": "Odd one out. Three of these are among the five factors Baumer says determine Earth's climate. Which one is not?",
+     "options": [
+      "A) Solar orientation (orbital cycles)",
+      "B) Volcanism",
+      "C) Ocean and atmospheric currents",
+      "D) Earth's magnetic field"
+     ],
+     "answer": "D",
+     "why": "Baumer's five factors are solar orientation, solar activity, greenhouse gases, volcanism and ocean/atmospheric currents. The magnetic field is not among them."
+    },
+    {
+     "n": 10,
+     "topic": "T1",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. Baumer's book dates the Mesolithic to ______.",
+     "options": [
+      "A) 9500–8500 BC",
+      "B) 11,700–6000 BC",
+      "C) 3500–2500 BC",
+      "D) 24,000–16,000 BC"
+     ],
+     "answer": "B",
+     "why": "The study sheet gives the Mesolithic as 11,700–6000 BC in Baumer's book. 9500–8500 BC is the start of the Agricultural Revolution, and 24,000–16,000 BC is the period of much lower sea level."
+    },
+    {
+     "n": 11,
+     "topic": "T1",
+     "type": "MCQ",
+     "q": "Multiple choice. What is 'Kazakhstania' in Baumer's account?",
+     "options": [
+      "A) A geological continental block that collided with Laurussia and Siberia in the Permian, helping to form Laurasia",
+      "B) The Kazakh khanate of the eighteenth century",
+      "C) A Turkic language family",
+      "D) The steppe route from the Altai to the Danube"
+     ],
+     "answer": "A",
+     "why": "The study sheet stresses that Kazakhstania is a geological block welded into Laurasia in the Permian when the Urals were raised, not the Kazakh state or people. The Altai-to-Danube route (D) is the 4,400 km steppe belt."
+    },
+    {
+     "n": 12,
+     "topic": "T1",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? 'Because Baumer's epigraph comes from Huntington, he accepts full climate determinism.'",
+     "options": [
+      "A) True; he argues environment fully determines history",
+      "B) True; he says mobility and technology are irrelevant",
+      "C) False; he quotes Huntington but rejects mechanistic determinism, since responses depend on mobility, social organisation, technology, military strength and ideology",
+      "D) False; he rejects any role for geography in history"
+     ],
+     "answer": "C",
+     "why": "Baumer quotes Huntington's 'Geography is the basis of history' yet explicitly rejects mechanistic climate determinism. D overcorrects: Baumer treats climate as a major driver, just not a fully determining one."
+    },
+    {
+     "n": 13,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. Who founded the first state bearing the name Türk, and when?",
+     "options": [
+      "A) Shelun, in the fifth century",
+      "B) Bumïn, in 552",
+      "C) Xieli, in 630",
+      "D) Ilterish, in 682"
+     ],
+     "answer": "B",
+     "why": "Bumïn destroyed the Avar (Rouran) Empire in 552 and took the Qaghan title, founding the first Türk state. Shelun first took the Qaghan title among the Avars, Xieli was the eastern qaghan captured in 630, and Ilterish restored the empire in 682."
+    },
+    {
+     "n": 14,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. What triggered Bumïn's open break with the Avars (Rouran) in 551?",
+     "options": [
+      "A) They refused him a bride, and the Avar royal house answered, 'You are my blacksmith'",
+      "B) The Avars converted to Buddhism",
+      "C) The Tang offered him an alliance",
+      "D) The Tiele captured his capital"
+     ],
+     "answer": "A",
+     "why": "The study sheet states that Bumïn, refused an Avar bride, took a Western Wei princess instead, after the Avar ruler's retort that he was a blacksmith. The Tang did not yet exist in 551, and Bumïn had crushed the Tiele revolt rather than losing to it."
+    },
+    {
+     "n": 15,
+     "topic": "T2",
+     "type": "Matching",
+     "q": "Matching. Match each term with its meaning: 1. qut; 2. Umay; 3. Yol Tengri; 4. khatun.",
+     "options": [
+      "A) 1-c, 2-d, 3-a, 4-b",
+      "B) 1-b, 2-a, 3-d, 4-c",
+      "C) 1-b, 2-c, 3-d, 4-a",
+      "D) 1-d, 2-a, 3-b, 4-c"
+     ],
+     "answer": "B",
+     "why": "The matching is: qut = heaven-granted fortune or mandate to rule (b); Umay = fertility goddess, counterpart of the khatun (a); Yol Tengri = road/fate god, one of the two messenger gods (d); khatun = chief wife, who had to come from the Ashete clan (c). Option C swaps Umay and the khatun."
+    },
+    {
+     "n": 16,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. Why was a doomed Türk qaghan strangled with a silk cord?",
+     "options": [
+      "A) His blood could not be shed",
+      "B) He was always of commoner origin",
+      "C) It was the punishment for converting to Islam",
+      "D) Chinese law required it"
+     ],
+     "answer": "A",
+     "why": "The qaghan's blood was sacred, so executions were carried out by silk-cord strangulation. The investiture ritual itself involved near-strangulation with a silk shawl, but the reason was the sacredness of royal blood, not foreign law."
+    },
+    {
+     "n": 17,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. How did the eastern and western Türk qaghans stand to one another?",
+     "options": [
+      "A) They were exact equals",
+      "B) The western qaghan was senior",
+      "C) The title rotated annually between them",
+      "D) The eastern qaghan was senior to the western one"
+     ],
+     "answer": "D",
+     "why": "The study sheet notes the bilateral empire in which the eastern qaghan was senior. It also notes that lateral succession clashed with the claims of cousins, which fuelled throne wars."
+    },
+    {
+     "n": 18,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. What title did Taizong accept in 630?",
+     "options": [
+      "A) Yabghu of the On Oq",
+      "B) Ilkhan",
+      "C) Tian Kehan (Tengri Qaghan), the 'Heavenly Qaghan'",
+      "D) Tudun of Samarkand"
+     ],
+     "answer": "C",
+     "why": "After Xieli's capture and the surrender of perhaps a million nomads, Taizong accepted Tian Kehan, which equals Tengri Qaghan. Yabghu was a title below qaghan held by western rulers such as Ishtemi, and tudun was an official overseeing oasis cities."
+    },
+    {
+     "n": 19,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. Who restored the Türk Empire by 682, aided by Tonyuquq?",
+     "options": [
+      "A) Bilge Qaghan",
+      "B) Kül Tegin",
+      "C) Ilterish (Elterish)",
+      "D) Qapaghan"
+     ],
+     "answer": "C",
+     "why": "Ilterish founded the Second Türk Empire by 682, beginning with seventeen warriors and ruling over 700 men, with Tonyuquq as commander and counsellor. Bilge and Kül Tegin were his sons, and Qapaghan ruled later, from 691 to 716."
+    },
+    {
+     "n": 20,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. What did the Orkhon inscriptions blame for the Türks' misfortunes?",
+     "options": [
+      "A) The Kirghiz invasion alone",
+      "B) 'Unwise kaghans' and Chinese 'sweet words' and silk, along with discord between begler and bodun",
+      "C) The adoption of the Orkhon script",
+      "D) The loss of Sogdian advisers"
+     ],
+     "answer": "B",
+     "why": "Bilge and Kül Tegin blamed 'unwise kaghans' and Chinese 'sweet words' and silk for corruption, plus discord between the nobles and the people. The inscriptions do not blame the script, which the Türks themselves used, nor the loss of Sogdians."
+    },
+    {
+     "n": 21,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. Who converted Bögü Qaghan in 762, and to what religion?",
+     "options": [
+      "A) Xuanzang, to Buddhism",
+      "B) Qutayba ibn Muslim, to Islam",
+      "C) Khazar merchants, to Judaism",
+      "D) Sogdian Manichaeans, to Manichaeism"
+     ],
+     "answer": "D",
+     "why": "The study sheet says Sogdian Manichaeans converted Bögü Qaghan in 762, and Ordubalik was built around that time. Buddhism at the Uyghur court is not what the sources record for 762, and Qutayba's Islamisation belongs to Transoxania from 705–715."
+    },
+    {
+     "n": 22,
+     "topic": "T2",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. In 840 the ______ destroyed the Uyghur qaghanate.",
+     "options": [
+      "A) Tang",
+      "B) Khazars",
+      "C) Tibetans",
+      "D) Kirghiz"
+     ],
+     "answer": "D",
+     "why": "The Kirghiz destroyed the Uyghur qaghanate in 840, after which Turkic tribes moved west and Mongolia became Mongol country. The Tang had been the Uyghurs' weakened partner, not their destroyer."
+    },
+    {
+     "n": 23,
+     "topic": "T2",
+     "type": "MCQ",
+     "q": "Multiple choice. Which statement about the Khazars (630–965) is correct?",
+     "options": [
+      "A) They were the only western kaghanate between the Türks and the Mongols, and their ruling clan adopted Judaism in the late eighth or early ninth century",
+      "B) They were an eastern Türk qaghanate whose ruler converted to Manichaeism",
+      "C) They were destroyed by Tang China at Talas in 751",
+      "D) They ruled the sacred Ötüken highlands until 744"
+     ],
+     "answer": "A",
+     "why": "The Khazars were the only western kaghanate between the Türks and the Mongols, and their ruling clan adopted Judaism in the late eighth or early ninth century. Manichaeism belongs to the Uyghurs, Talas was fought by Muslims and the Chinese, and Ötüken was the Türk centre."
+    },
+    {
+     "n": 24,
+     "topic": "T2",
+     "type": "Matching",
+     "q": "Matching. Match each figure with the description: 1. Bilge Qaghan; 2. Tonyuquq; 3. Qapaghan; 4. Kül Tegin. a. Commander whose stele boasts 'I myself made him Qaghan'; b. Ilterish's son, blamed Chinese silk, poisoned in 734; c. Bilge's brother, whose Orkhon inscription is a key source; d. qaghan 691–716, killed on a punitive campaign.",
+     "options": [
+      "A) 1-a, 2-b, 3-d, 4-c",
+      "B) 1-b, 2-a, 3-d, 4-c",
+      "C) 1-b, 2-c, 3-a, 4-d",
+      "D) 1-d, 2-a, 3-b, 4-c"
+     ],
+     "answer": "B",
+     "why": "Bilge (1) was Ilterish's son, blamed Chinese 'sweet words' and silk, and was poisoned in 734 (b); Tonyuquq (2) left the stele boasting that he made Ilterish Qaghan (a); Qapaghan (3) ruled 691–716 and was killed on a campaign (d); Kül Tegin (4) was Bilge's brother and an Orkhon inscription subject (c). Option A swaps Bilge and Tonyuquq."
+    },
+    {
+     "n": 25,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. When is the Golden Horde conventionally said to have been 'born'?",
+     "options": [
+      "A) 1227, when Jochi died",
+      "B) 1236, when the western campaign decided at the 1235 quriltai began",
+      "C) 1246, when Güyük was elected",
+      "D) 1257, the year of the census"
+     ],
+     "answer": "B",
+     "why": "Vásáry says the Horde 'was born' in 1236 with the western campaign decided at the 1235 quriltai. 1227 is Jochi's death, 1246 Güyük's election and 1257 the census, all separate milestones."
+    },
+    {
+     "n": 26,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. Which statement about Jochi's death is correct?",
+     "options": [
+      "A) He died in 1240 at Kiev",
+      "B) He survived Chinggis Khan and ruled until 1242",
+      "C) He was killed at Liegnitz in 1241",
+      "D) He died in 1227, half a year before Chinggis Khan"
+     ],
+     "answer": "D",
+     "why": "The reading states that Jochi died in 1227, half a year before his father, so his ulus passed to his heirs. The Kiev and Liegnitz dates belong to the western campaign led by Batu, a generation later."
+    },
+    {
+     "n": 27,
+     "topic": "T3",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. Kiev fell to the Mongols in ______.",
+     "options": [
+      "A) December 1237",
+      "B) February 1238",
+      "C) December 1240",
+      "D) April 1241"
+     ],
+     "answer": "C",
+     "why": "Kiev was taken in December 1240, followed by Galicia and Lodomeria. December 1237 is Riazan', February 1238 Vladimir and Suzdal', and April 1241 Liegnitz and Muhi."
+    },
+    {
+     "n": 28,
+     "topic": "T3",
+     "type": "Matching",
+     "q": "Matching. Match each battle with its outcome: 1. Liegnitz (Legnica), 9 April 1241; 2. Muhi Plain, 11 April 1241; 3. Kulikovo, September 1380; 4. Vorskla, August 1399. a. Henry II of Silesia's cavalry destroyed; b. Béla IV's army crushed; c. Dmitrii Donskoi's victory, blessed by Sergei of Radonezh; d. Vitautas of Lithuania defeated after sheltering Toqtamïsh.",
+     "options": [
+      "A) 1-a, 2-b, 3-c, 4-d",
+      "B) 1-b, 2-a, 3-d, 4-c",
+      "C) 1-c, 2-d, 3-a, 4-b",
+      "D) 1-d, 2-c, 3-b, 4-a"
+     ],
+     "answer": "A",
+     "why": "Liegnitz (1) destroyed Henry II's force (a) and Muhi (2) crushed Béla IV's army (b) two days later; Kulikovo (3) was Dmitrii's victory (c); on the Vorskla (4) Vitautas was beaten after sheltering Toqtamïsh (d). Option B swaps the two April 1241 battles."
+    },
+    {
+     "n": 29,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. Who was elected Great Khan in 1246, after Döregene's regency?",
+     "options": [
+      "A) Möngke",
+      "B) Güyük",
+      "C) Ögödei",
+      "D) Batu"
+     ],
+     "answer": "B",
+     "why": "Güyük, Ögödei's son, was elected in 1246 after Döregene's regency, with Plano Carpini as an eyewitness. Möngke followed in 1250, and Batu never became Great Khan, though he was the empire's 'Grey Eminence'."
+    },
+    {
+     "n": 30,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. Whose support was decisive in electing Möngke Great Khan in 1250?",
+     "options": [
+      "A) Güyük's widow",
+      "B) The Ilkhan Hülegü",
+      "C) Batu, the empire's 'Grey Eminence'",
+      "D) The Russian grand princes"
+     ],
+     "answer": "C",
+     "why": "Batu backed Tolui's son Möngke, who was elected in 1250, after which Ögödeids and Chaghatayids were bloodily repressed. Hülegü was Möngke's brother and only later the founder of the Ilkhanate."
+    },
+    {
+     "n": 31,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. Which best describes Berke's reign?",
+     "options": [
+      "A) He led the western campaign and founded Sarai",
+      "B) Khan from 1257, he organised the census and taxation and began the Horde's Islamisation",
+      "C) He moved the capital to Moscow and converted to Orthodoxy",
+      "D) He was Timur's client and lost the battle on the Terek"
+     ],
+     "answer": "B",
+     "why": "Berke became khan in 1257, probably already a Muslim, and organised administration, the 1257 empire-wide census and taxation, beginning the Horde's Islamisation. Founding Sarai and leading the western campaign belong to Batu, and the Terek defeat belongs to Toqtamïsh."
+    },
+    {
+     "n": 32,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. What did the Russian Church receive from the Horde in 1267?",
+     "options": [
+      "A) The right to appoint the khan",
+      "B) The Grand Principality of Vladimir",
+      "C) An Orthodox bishopric in Moscow only",
+      "D) A tax exemption"
+     ],
+     "answer": "D",
+     "why": "Mengü-Temür granted the Russian Church a tax exemption in 1267, renewed later. The Grand Prince of Vladimir title was the khan's gift to individuals such as Ivan Kalita in the 1320s, and Sarai itself had an Orthodox bishopric."
+    },
+    {
+     "n": 33,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. Where did Toqta defeat Noghai in 1300?",
+     "options": [
+      "A) The Vozha",
+      "B) The Terek",
+      "C) Kügenlik",
+      "D) The Kalka"
+     ],
+     "answer": "C",
+     "why": "Toqta defeated Noghai at Kügenlik in 1300, where Noghai died, and Horde influence in the Balkans never recovered. The Vozha was Dmitrii's 1378 victory over Tatar cavalry, the Terek was Timur's 1395 victory, and on the Kalka Toqtamïsh crushed Mamai in 1380."
+    },
+    {
+     "n": 34,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. What does numismatic evidence show about the bulghaq of 1359–80?",
+     "options": [
+      "A) Sarai changed hands six times in a single year, with six khans' names on its silver coins",
+      "B) Coinage stopped entirely for twenty years",
+      "C) Only one khan ruled throughout the period",
+      "D) The mint moved to Vilnius"
+     ],
+     "answer": "A",
+     "why": "Vásáry prefers coins to narrative sources here: in 762 AH (1360–1) six khans' names appear on Sarai al-jadīd silver, so the capital changed hands six times in a year. More than twenty-five khans ruled over the whole period, so C is wrong."
+    },
+    {
+     "n": 35,
+     "topic": "T3",
+     "type": "Odd one out",
+     "q": "Odd one out. Three of these dominated Horde politics without being khans. Which one was a khan?",
+     "options": [
+      "A) Noghai",
+      "B) Batu",
+      "C) Mamai",
+      "D) Edigü"
+     ],
+     "answer": "B",
+     "why": "Noghai, Mamai and Edigü were the three great non-khan king-makers who dominated Horde politics at different times. Batu was a Jochid khan who led the western campaign and founded Sarai."
+    },
+    {
+     "n": 36,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. What did Toqtamïsh do in 1382?",
+     "options": [
+      "A) He won at Kulikovo",
+      "B) He destroyed Sarai",
+      "C) He burned Moscow while Dmitrii fled to Kostroma",
+      "D) He was defeated on the Vorskla"
+     ],
+     "answer": "C",
+     "why": "Toqtamïsh burned Moscow in 1382 while Dmitrii fled to Kostroma, two years after Kulikovo. The Vorskla defeat in 1399 was Lithuania's, and Sarai was devastated by Timur in 1395."
+    },
+    {
+     "n": 37,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. Why did Timur's campaigns of 1391 and 1395 damage the Horde beyond the defeat of Toqtamïsh?",
+     "options": [
+      "A) He destroyed the caravan cities, including Ükek, Ürgench and Sarai, and with them the Horde's economic base",
+      "B) He became khan of the Horde and centralised it",
+      "C) He converted the Horde's elite to Islam",
+      "D) He restored Jochid unity under Urus Khan"
+     ],
+     "answer": "A",
+     "why": "The cities Timur ravaged carried the China–Europe caravan trade, so both the Horde and its economic base were shattered and never recovered. He was a non-Chinggisid conqueror from Samarqand and did not become Horde khan."
+    },
+    {
+     "n": 38,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. Where did the Qazaq Khanate emerge at the start of the sixteenth century?",
+     "options": [
+      "A) The lower Volga",
+      "B) The Crimea",
+      "C) The Semirech'e (Zhetisu)",
+      "D) The middle Irtysh"
+     ],
+     "answer": "C",
+     "why": "Frank places the khanate's emergence in the Semirech'e, with a Qazaq ethnic-political identity at the start of the sixteenth century, ruled by descendants of Baraq Khan and his sons Kirai and Janibek. The lower Volga and the Crimea belonged to the Horde's successor khanates."
+    },
+    {
+     "n": 39,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. What happened in 1723?",
+     "options": [
+      "A) After a treaty with the Qing, Qalmaqs overran the Semirech'e and Irtysh pastures and sacked the Syr Darya cities, ending the unified khanate",
+      "B) Abulkhair submitted to Empress Anna Ivanovna",
+      "C) The Statute on the Siberian Kirgiz was issued",
+      "D) The Inner (Bükäy) Horde was created"
+     ],
+     "answer": "A",
+     "why": "The 1723 Qalmaq invasion drove Senior and Middle Zhüz Qazaqs to Khojend, Tashkent and Samarqand and Junior Zhüz Qazaqs to Khiva and Bukhara, leaving the zhüzes as the real units of rule. Abulkhair's submission came in 1730, the Statute in 1822 and the Inner Horde in 1801."
+    },
+    {
+     "n": 40,
+     "topic": "T3",
+     "type": "MCQ",
+     "q": "Multiple choice. What did the 1822 Statute on the Siberian Kirgiz do?",
+     "options": [
+      "A) It restored the khans and moved the centre from Omsk to Tobol'sk",
+      "B) It made Qazaqs equal to Russian peasants for the poll tax",
+      "C) It created a 'fourth zhüz' across the Ural",
+      "D) It abolished khans and reorganised Qazaqs into awïls, boluses and okrugs"
+     ],
+     "answer": "D",
+     "why": "The Statute abolished khans and divided nomads into awïls of 50–70 yurts, boluses and okrugs, moving the centre from Tobol'sk to Omsk and classing Qazaqs as inorodtsy, exempt from conscription and the poll tax. The Inner Horde across the Ural was created in 1801 and was genealogically Junior Zhüz, not a fourth zhüz."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Variant D · Topics 4–5",
+   "questions": [
+    {
+     "n": 1,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "On what date did Abulkhair's envoy reach Ufa?",
+     "options": [
+      "8 September 1730",
+      "19 February 1731",
+      "10 October 1731",
+      "20 July 1730"
+     ],
+     "answer": "D",
+     "why": "Noda dates the envoy's arrival at Ufa to 20 July 1730. The other dates belong to the petition (8 September 1730), Anna's approval (19 February 1731) and the Quran oath (10 October 1731)."
+    },
+    {
+     "n": 2,
+     "topic": "T4",
+     "type": "True/False",
+     "q": "True or false: Noda concludes that the 1731 Quran oath made the Kazakhs genuine Russian subjects.",
+     "options": [
+      "True",
+      "False: he calls the subjection “formal and superficial”",
+      "True, but only for the Middle Juz",
+      "False: no oath was ever sworn"
+     ],
+     "answer": "B",
+     "why": "Noda calls the subjection formal and superficial because elders resisted and the Middle and Great Juz sent no hostages or yasak. The oath itself was sworn, so D is wrong, and the Middle Juz in particular did not submit."
+    },
+    {
+     "n": 3,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "After 1822, an agha-sultan headed a district for what term and with what rank?",
+     "options": [
+      "Three years, with the rank of major",
+      "One year, with the rank of captain",
+      "Five years, with the rank of colonel",
+      "For life, with no military rank"
+     ],
+     "answer": "A",
+     "why": "Noda describes the agha-sultan as a Chinggisid töre elected for three years with the rank of major, assisted by two Russian and two Kazakh delegates. The other terms and ranks are not those of the 1822 system."
+    },
+    {
+     "n": 4,
+     "topic": "T4",
+     "type": "Matching",
+     "q": "Match each term from the 1822 system with its meaning: 1. agha-sultan; 2. bi; 3. kibitka; 4. amanat.",
+     "options": [
+      "1 – hereditary volost head; 2 – hostage; 3 – tax collector; 4 – tent or household",
+      "1 – clan elder and judge; 2 – elected district head; 3 – hostage; 4 – tent or household",
+      "1 – tent or household; 2 – tax collector; 3 – elected district head; 4 – clan elder and judge",
+      "1 – elected district head; 2 – clan elder and judge; 3 – tent or household; 4 – hostage"
+     ],
+     "answer": "D",
+     "why": "An agha-sultan was the elected three-year district head, a bi a clan elder and judge, a kibitka a tent or household, and an amanat a hostage guaranteeing loyalty (T4 study sheet, terms). Option A reverses these roles."
+    },
+    {
+     "n": 5,
+     "topic": "T4",
+     "type": "Fill in the blanks",
+     "q": "Complete the sentence: after 1822, yasak was assessed at ____ of livestock per kibitka, following a ____-year exemption.",
+     "options": [
+      "one percent; five",
+      "five percent; one",
+      "ten percent; three",
+      "one percent; ten"
+     ],
+     "answer": "A",
+     "why": "Noda states that yasak was one percent of livestock per kibitka after a five-year exemption. The other options mix up the rate and the length of the exemption."
+    },
+    {
+     "n": 6,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "What did Article 78 of the 1822 Regulation prohibit?",
+     "options": [
+      "The election of agha-sultans",
+      "The payment of yasak",
+      "Kazakhs crossing district borders",
+      "The teaching of the Quran"
+     ],
+     "answer": "C",
+     "why": "Article 78 forbade Kazakhs to cross district borders, part of the effort to fix nomads within taxable districts. Yasak was handled by a separate provision, and elections were created, not banned."
+    },
+    {
+     "n": 7,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Who was recognised as khan of the Small Juz by Empress Elizaveta in 1748?",
+     "options": [
+      "Ablai",
+      "Bokei",
+      "Abulmanbet",
+      "Nurali"
+     ],
+     "answer": "D",
+     "why": "After Abulkhair's death in 1748 Elizaveta recognised his son Nurali, who ruled only the Small Juz and was deposed in 1785. Ablai and Abulmanbet were Middle Juz figures, and Bokei came later."
+    },
+    {
+     "n": 8,
+     "topic": "T4",
+     "type": "True/False",
+     "q": "True or false: Ablai was recognised by Russia as khan in the same year he became khan of the Middle Juz.",
+     "options": [
+      "True: both in 1771",
+      "True: both in 1778",
+      "False: Russia never recognised him",
+      "False: he became khan in 1771 but Russia recognised the title only in 1778"
+     ],
+     "answer": "D",
+     "why": "Ablai became khan in 1771 but Russia recognised the title only in 1778, having earlier called him merely sultan while the Qing granted him the han title. He was recognised, so C is wrong."
+    },
+    {
+     "n": 9,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "In 1740, who told Nadir Shah that Abulkhair was a Russian subject?",
+     "options": [
+      "Abulkhair himself, in his letter",
+      "Tevkelev",
+      "Nadir Shah's own envoy",
+      "Muravin"
+     ],
+     "answer": "D",
+     "why": "Muravin, the Russian envoy on the Khiva trip, made this claim, while Abulkhair's own letter to Nadir omitted it and Nadir addressed him independently as vali-yi Qazaq. Tevkelev had taken the 1731 oath, not this message."
+    },
+    {
+     "n": 10,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "What did Galdan Tsering demand of the Small Juz in April 1742?",
+     "options": [
+      "Hostages, residence at Turkistan and a fox fur from every household",
+      "One percent of livestock as yasak",
+      "The abandonment of Orenburg",
+      "Conversion to Buddhism"
+     ],
+     "answer": "A",
+     "why": "Noda records the Dzungar ruler demanding that Abulmanbet and Batur live at Turkistan, send their sons as hostages, and that every Small Juz household pay a fox fur on pain of annihilation. Option B describes the later Russian yasak, not this Dzungar demand."
+    },
+    {
+     "n": 11,
+     "topic": "T4",
+     "type": "Matching",
+     "q": "Match each figure to the description: 1. Wali; 2. Bokei; 3. Nurali; 4. Abulmanbet.",
+     "options": [
+      "1 – Middle Juz khan 1781–1821; 2 – rival approved by Russia in 1816; 3 – Small Juz khan deposed in 1785; 4 – Middle Juz khan recognised in 1740",
+      "1 – Small Juz khan; 2 – Middle Juz khan 1781–1821; 3 – recognised in 1740; 4 – rival approved in 1816",
+      "1 – rival approved in 1816; 2 – Small Juz khan; 3 – Middle Juz khan 1781–1821; 4 – recognised in 1740",
+      "1 – Middle Juz khan recognised in 1740; 2 – Small Juz khan; 3 – rival approved in 1816; 4 – Middle Juz khan 1781–1821"
+     ],
+     "answer": "A",
+     "why": "Wali succeeded Ablai in 1781 and ruled to 1821, Bokei was the rival approved in 1816, Nurali was the Small Juz khan deposed in 1785, and Abulmanbet was recognised in 1740. Option B swaps Wali with the Small Juz khan."
+    },
+    {
+     "n": 12,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "How many volumes did the Shcherbina Expedition produce?",
+     "options": [
+      "7",
+      "18",
+      "13",
+      "40"
+     ],
+     "answer": "C",
+     "why": "Campbell says the expedition produced 13 volumes. Eighteen was the number of volumes in Pahlen's later report, and 40 refers to the expedition's staff, not its volumes."
+    },
+    {
+     "n": 13,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "To what figure did the Shcherbina Expedition raise the livestock norm?",
+     "options": [
+      "12",
+      "16",
+      "24",
+      "32"
+     ],
+     "answer": "C",
+     "why": "Campbell notes the livestock norm was raised from 16 to 24, which helped inflate the land allocated per household. Sixteen was the earlier figure, not the raised one."
+    },
+    {
+     "n": 14,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "What addition did the Ministry of Agriculture make to the expedition's norms?",
+     "options": [
+      "10 per cent",
+      "15 per cent",
+      "25 per cent",
+      "50 per cent"
+     ],
+     "answer": "C",
+     "why": "Campbell records a 25 per cent addition by the Ministry of Agriculture on top of already high norms. The other percentages are not the one she names."
+    },
+    {
+     "n": 15,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "How much of the counted surplus did Baron Taube order surveyors to take?",
+     "options": [
+      "About a third",
+      "About half",
+      "About a quarter",
+      "All of it"
+     ],
+     "answer": "A",
+     "why": "Campbell says Taube ordered surveyors to take about a third of the counted surplus. The other fractions misstate his instruction."
+    },
+    {
+     "n": 16,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Kuznetsov's 1907 revision raised the Petropavlovsk land fund to what size?",
+     "options": [
+      "738,603 desiatinas",
+      "1,000,000 desiatinas",
+      "1,583,362 desiatinas",
+      "3,200,000 desiatinas"
+     ],
+     "answer": "C",
+     "why": "Campbell gives the increase from 738,603 to 1,583,362 desiatinas. The first figure is the earlier fund, before Kuznetsov cut the norms."
+    },
+    {
+     "n": 17,
+     "topic": "T4",
+     "type": "True/False",
+     "q": "True or false: Pahlen's 1908–09 inquest led to the abolition of the land norms.",
+     "options": [
+      "True: the 1911 conference accepted his recommendations",
+      "True: Krivoshein abolished them",
+      "False: Pahlen never criticised the norms",
+      "False: his report was ignored and the norms survived"
+     ],
+     "answer": "D",
+     "why": "Pahlen condemned the norms, but his 18 volumes gathered dust, an 1911 conference rejected his administrative recommendations, Krivoshein ignored him and Glinka rejected him in the Duma. He did criticise the norms, so C is wrong."
+    },
+    {
+     "n": 18,
+     "topic": "T4",
+     "type": "MCQ",
+     "q": "Which 1897 auditor criticised the Shcherbina surveys but urged modification rather than abolition?",
+     "options": [
+      "Smirnov",
+      "Sedel'nikov",
+      "Kaufman",
+      "Pahlen"
+     ],
+     "answer": "C",
+     "why": "Kaufman's 1897 audit doubted the surveys and classifications yet recommended modification, not abolition. Smirnov audited in 1899, Sedel'nikov published in 1905 and Pahlen led the 1908–09 inquest."
+    },
+    {
+     "n": 19,
+     "topic": "T4",
+     "type": "Matching",
+     "q": "Match each name with the correct number: 1. Veletskii's Semirech'e norms; 2. Rumiantsev's later norms; 3. Shcherbina Expedition dates; 4. Pahlen report volumes.",
+     "options": [
+      "1 – 40–82 desiatinas; 2 – 38–129 desiatinas; 3 – 1896–1903; 4 – 18 volumes",
+      "1 – 38–129 desiatinas; 2 – 40–82 desiatinas; 3 – 1905–09; 4 – 13 volumes",
+      "1 – 40–82 desiatinas; 2 – 38–129 desiatinas; 3 – 1906–10; 4 – 13 volumes",
+      "1 – 25 desiatinas; 2 – 15 desiatinas; 3 – 1891–96; 4 – 5 volumes"
+     ],
+     "answer": "A",
+     "why": "Campbell gives Veletskii's norms as 40–82 desiatinas and Rumiantsev's as 38–129, with the expedition running 1896–1903 and Pahlen's report in 18 volumes. Option B reverses the two sets of norms and the volume counts."
+    },
+    {
+     "n": 20,
+     "topic": "T4",
+     "type": "Odd one out",
+     "q": "Three of these people were closely connected with the Shcherbina Expedition. Which was not?",
+     "options": [
+      "Älikhan Bökeikhanov",
+      "Zhaqïp-Mirza Aqbaev",
+      "Chermak",
+      "Count Pahlen"
+     ],
+     "answer": "D",
+     "why": "Bökeikhanov and Aqbaev were Kazakh participants and Chermak an expedition statistician arrested in 1903. Pahlen had no part in the expedition; he led the 1908–09 senatorial inquest."
+    },
+    {
+     "n": 21,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Which name did Kenesary's family use as a battle-cry (uran)?",
+     "options": [
+      "Abulkhair",
+      "Ablai",
+      "Tauke",
+      "Kasym"
+     ],
+     "answer": "B",
+     "why": "Sabol notes that the family used “Ablai”, Kenesary's grandfather, as its battle-cry. Kasym was his father and Abulkhair and Tauke were not invoked in this way."
+    },
+    {
+     "n": 22,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "In which year was the title of khan abolished in the steppe and the first kibitka (yurt) tax imposed?",
+     "options": [
+      "1822",
+      "1824",
+      "1838",
+      "1840"
+     ],
+     "answer": "B",
+     "why": "Sabol states the khan title was abolished in 1824 and the first kibitka tax imposed then. 1822 was the year of Speransky's reforms, which did not yet abolish the title."
+    },
+    {
+     "n": 23,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "What estimate did the historian Bekmakhanov give for the size of Kenesary's forces?",
+     "options": [
+      "About 500",
+      "6,000–10,000",
+      "Over 20,000",
+      "50,000"
+     ],
+     "answer": "B",
+     "why": "Sabol lists about 500 from tsarist officials, 6,000–10,000 from Bekmakhanov, and over 20,000 from Kenesary's son. The 50,000 figure belongs to the later Torghay revolt of 1916."
+    },
+    {
+     "n": 24,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "What was the outcome of Russia's 1839 Khivan campaign?",
+     "options": [
+      "A Russian victory",
+      "A failure that lost nearly 1,000 men",
+      "No casualties at all",
+      "The conquest of Khiva"
+     ],
+     "answer": "B",
+     "why": "Sabol describes the campaign as a disaster that lost nearly 1,000 men, with Perovskii barely escaping. It was not a victory, and Khiva was not conquered."
+    },
+    {
+     "n": 25,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "In 1840, Khiva agreed to do what?",
+     "options": [
+      "Abolish its khanate",
+      "Cede Tashkent to Russia",
+      "Stop buying Russian slaves",
+      "Join the Russian Empire"
+     ],
+     "answer": "C",
+     "why": "Sabol says Khiva agreed in 1840 to stop buying Russian slaves and soon abandoned its claim to jurisdiction over the steppe. It did not abolish its khanate, cede Tashkent or join Russia."
+    },
+    {
+     "n": 26,
+     "topic": "T5",
+     "type": "Matching",
+     "q": "Match each writer to his interpretation: 1. Bekmakhanov; 2. Seralin; 3. Abai Kunanbaev; 4. Sabol.",
+     "options": [
+      "1 – 1948 study treating the revolt as national-liberation; 2 – Top zharghan's portrait of Kenesary as a dishonest dictator; 3 – blamed Qazaq disunity and livestock-greed; 4 – rejects the national-liberation label",
+      "1 – rejects the national-liberation label; 2 – blamed Qazaq disunity; 3 – hostile portrait of Kenesary; 4 – 1948 national-liberation study",
+      "1 – hostile portrait of Kenesary; 2 – 1948 national-liberation study; 3 – rejects the national-liberation label; 4 – blamed Qazaq disunity",
+      "1 – 1948 national-liberation study; 2 – blamed Qazaq disunity; 3 – hostile portrait of Kenesary; 4 – rejects the national-liberation label"
+     ],
+     "answer": "A",
+     "why": "Bekmakhanov's 1948 study portrayed the revolt as national-liberation, Seralin's Top zharghan depicted Kenesary as a self-enriching dictator, Abai blamed Qazaq disunity and livestock-greed, and Sabol rejects the national-liberation label. Option D swaps Seralin and Abai."
+    },
+    {
+     "n": 27,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "On what date was the Karkaraly petition submitted?",
+     "options": [
+      "26 June 1905",
+      "25 June 1916",
+      "7 August 1916",
+      "5 May 1917"
+     ],
+     "answer": "A",
+     "why": "The petition was sent on 26 June 1905 from the Kuiandy fair. 25 June 1916 is the labour-conscription ukase, 7 August 1916 the Orenburg intellectuals' conference, and 5 May 1917 the demobilisation order."
+    },
+    {
+     "n": 28,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "How many signatures did the Karkaraly petition carry?",
+     "options": [
+      "1,267",
+      "12,767",
+      "127,670",
+      "850"
+     ],
+     "answer": "B",
+     "why": "The text ends “Verified by the signatures of 12,767 people”. The other numbers are not the petition's count."
+    },
+    {
+     "n": 29,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "To whom was the Karkaraly petition addressed?",
+     "options": [
+      "The Tsar",
+      "The Chairman of the Committee of Ministers",
+      "The Steppe Governor-General",
+      "The State Duma"
+     ],
+     "answer": "B",
+     "why": "It was addressed to the Chairman of the Committee of Ministers (then Sergei Witte), not to the Tsar, who had lost legitimacy after the January 1905 Bloody Sunday. It also predates the Duma's work."
+    },
+    {
+     "n": 30,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "Who most likely wrote the Karkaraly petition?",
+     "options": [
+      "Alikhan Bökeikhan",
+      "Mirzaqip Dulatov",
+      "Akhmet Baitursynov",
+      "Mukhammedzhan Seralin"
+     ],
+     "answer": "C",
+     "why": "The source introduction says it was most likely written by Baitursynov, then director of the Karkaraly primary school. Bökeikhan and Dulatov signed it but are not credited as authors."
+    },
+    {
+     "n": 31,
+     "topic": "T5",
+     "type": "True/False",
+     "q": "True or false: the petition claimed that the Qazaq steppe was never conquered but voluntarily accepted Russian subjecthood.",
+     "options": [
+      "True",
+      "False: it admitted that the steppe was conquered",
+      "True, but only for the Great Horde",
+      "False: it demanded complete independence"
+     ],
+     "answer": "A",
+     "why": "The petition says the steppe “was never conquered, but voluntarily accepted Russian subjecthood” and that Qazaqs expected no interference in internal affairs. It did not admit conquest or demand independence."
+    },
+    {
+     "n": 32,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "What age range did the 25 June 1916 ukase cover?",
+     "options": [
+      "18–40",
+      "19–43",
+      "20–45",
+      "21–50"
+     ],
+     "answer": "B",
+     "why": "Uyama says the ukase drafted male inorodtsy aged 19–43, a range he calls unworkable. The other ranges are not those of the ukase."
+    },
+    {
+     "n": 33,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "On what legal basis had inorodtsy been exempt from military service before 1916?",
+     "options": [
+      "Article 78 of the 1822 Regulation",
+      "Article 42 of the 1913 Regulations",
+      "Article 17 of the Steppe Statute",
+      "Article 120 of the Steppe Statute"
+     ],
+     "answer": "B",
+     "why": "Uyama cites Article 42 of the 1913 Regulations as the exemption, which excluded Tatars and Bashkirs in 1916. The Steppe Statute articles concern different matters, such as administrative exile and winter pastures."
+    },
+    {
+     "n": 34,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "How many people did the Torghay revolt mobilise, according to Uyama?",
+     "options": [
+      "5,000",
+      "10,000",
+      "20,000",
+      "Up to 50,000"
+     ],
+     "answer": "D",
+     "why": "Uyama describes Torghay as the exception, with up to 50,000 mobilised under Amangeldy Jmanov. The smaller numbers do not match his figure."
+    },
+    {
+     "n": 35,
+     "topic": "T5",
+     "type": "Matching",
+     "q": "Match each person or place with the description: 1. Amangeldy Jmanov; 2. Abdighapar Janbosynov; 3. Ospan Sholaqov; 4. Yrghyz.",
+     "options": [
+      "1 – Qypshaq khan; 2 – military leader of the Torghay revolt; 3 – place where six subtribes each elected a khan; 4 – Arghyn khan",
+      "1 – Arghyn khan; 2 – place where six subtribes each elected a khan; 3 – military leader of the Torghay revolt; 4 – Qypshaq khan",
+      "1 – place where six subtribes each elected a khan; 2 – Arghyn khan; 3 – Qypshaq khan; 4 – military leader of the Torghay revolt",
+      "1 – military leader of the Torghay revolt; 2 – Qypshaq khan; 3 – Arghyn khan; 4 – place where six subtribes each elected a khan"
+     ],
+     "answer": "D",
+     "why": "Uyama presents Jmanov as the Torghay military leader, Janbosynov as the Qypshaq khan and Sholaqov as the Arghyn khan, while in Yrghyz each of the six Junior Juz subtribes elected its own khan. The other options scramble these roles."
+    },
+    {
+     "n": 36,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "What was the composition of the Alash Orda created in December 1917?",
+     "options": [
+      "15 Qazaqs and 10 non-Qazaqs",
+      "10 Qazaqs and 15 non-Qazaqs",
+      "20 Qazaqs and 5 non-Qazaqs",
+      "25 Qazaqs and no non-Qazaqs"
+     ],
+     "answer": "A",
+     "why": "Uyama says the Second All-Qazaq Congress created a provisional government of 15 Qazaqs and 10 non-Qazaqs with a militia. The other figures misstate the balance."
+    },
+    {
+     "n": 37,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "When was the Alash Orda dissolved?",
+     "options": [
+      "December 1917",
+      "June 1918",
+      "March 1920",
+      "1924"
+     ],
+     "answer": "C",
+     "why": "Uyama dates its dissolution to March 1920, after the Whites' defeat. December 1917 was its creation and June 1918 the expulsion of the Bolsheviks from Semipalatinsk."
+    },
+    {
+     "n": 38,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "What did the Alash Orda do after the Czechoslovak Legion revolt in June 1918?",
+     "options": [
+      "Joined the Bolsheviks",
+      "Expelled the Bolsheviks from Semipalatinsk and restored Provisional Government laws",
+      "Proclaimed full independence",
+      "Dissolved itself at once"
+     ],
+     "answer": "B",
+     "why": "Uyama says it expelled the Bolsheviks from Semipalatinsk, annulled Soviet decrees and restored Provisional Government laws. It did not join the Bolsheviks, declare independence or dissolve then; it was dissolved in March 1920."
+    },
+    {
+     "n": 39,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "What share of the vote did Alash or its equivalent win in Semipalatinsk uezd in the Constituent Assembly elections?",
+     "options": [
+      "50.0%",
+      "75.0%",
+      "85.6%",
+      "95.2%"
+     ],
+     "answer": "C",
+     "why": "Uyama gives 85.6% in Semipalatinsk uezd and 75.0% in Torghay and Ural'sk oblasts. Option B is the Torghay and Ural'sk figure, not Semipalatinsk's."
+    },
+    {
+     "n": 40,
+     "topic": "T5",
+     "type": "MCQ",
+     "q": "How did Bökeikhan describe the Qazaqs at the 1914 Muslim congress?",
+     "options": [
+      "As true Muslims",
+      "As zapadniki",
+      "As Qing subjects",
+      "As “only half-Muslim”"
+     ],
+     "answer": "D",
+     "why": "Uyama reports that Bökeikhan called Qazaqs “only half-Muslim” and said the shari'a was harmful to them, defending adat instead. “Zapadniki” was his label for the movement's own orientation, not his description of the Qazaqs' religion."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Variant E · Topics 6–8",
+   "questions": [
+    {
+     "n": 1,
+     "topic": "T6",
+     "type": "MCQ",
+     "q": "Multiple choice. To whom was the Karkaraly petition of 26 June 1905 addressed?",
+     "options": [
+      "Tsar Nicholas II directly",
+      "The Governor-General of the Steppe region",
+      "Sergei Witte, Chairman of the Committee of Ministers",
+      "The Orenburg Muslim Spiritual Assembly"
+     ],
+     "answer": "C",
+     "why": "The petition was submitted by participants of the Kuiandy fair to the Chairman of the Committee of Ministers, Sergei Witte. The Tsar was not the addressee, because his legitimacy had been shaken by the bloody suppression of the January 1905 demonstration in St Petersburg."
+    },
+    {
+     "n": 2,
+     "topic": "T6",
+     "type": "MCQ",
+     "q": "Multiple choice. Who most likely wrote the Karkaraly petition?",
+     "options": [
+      "Alikhan Bokeikhanov",
+      "Akhmet Baitursynov, then director of the Karkaraly primary school",
+      "Mirzhakip Dulatov",
+      "Mustafa Shoqaev"
+     ],
+     "answer": "B",
+     "why": "The study sheet identifies Baitursynov (1873–1937), linguist and educator, as the most likely author; Bokeikhanov and Dulatov are named as co-signatories rather than as the probable writer."
+    },
+    {
+     "n": 3,
+     "topic": "T6",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. The Karkaraly petition was verified by the signatures of ______ people, gathered by participants of the ______ fair.",
+     "options": [
+      "1,276 / Karkaraly",
+      "27,000 / Orenburg",
+      "6,700 / Semipalatinsk",
+      "12,767 / Kuiandy"
+     ],
+     "answer": "D",
+     "why": "The must-know facts give 12,767 signatures collected at the Kuiandy fair. The other figures appear nowhere in the sources; the petition came from Karkaraly district but the fair that gathered the signatures was at Kuiandy."
+    },
+    {
+     "n": 4,
+     "topic": "T6",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “The Karkaraly petition denied that the Qazaqs had ever voluntarily accepted Russian subjecthood.”",
+     "options": [
+      "False; it affirmed that the steppe was never conquered but voluntarily accepted Russian subjecthood",
+      "True; it demanded full independence from Russia",
+      "True; it argued that Russia had conquered the steppe by force",
+      "False; the petition said nothing at all about Russia"
+     ],
+     "answer": "A",
+     "why": "The petition argues the administration 'has completely lost sight' of the fact that the Qazaqs voluntarily accepted Russian subjecthood for external defence and did not expect interference in internal affairs. The two 'True' options misstate this, and the last option is wrong because the petition discusses Russian rule throughout."
+    },
+    {
+     "n": 5,
+     "topic": "T6",
+     "type": "MCQ",
+     "q": "Multiple choice. What did the imperial ukase of 25 June 1916 order?",
+     "options": [
+      "The confiscation of all Qazaq land",
+      "The closure of Muslim schools and mosques",
+      "The conscription of male inorodtsy aged 19–43 for rear labour and defence works",
+      "The creation of a Qazaq autonomous government"
+     ],
+     "answer": "C",
+     "why": "The ukase required male inorodtsy between 19 and 43 to serve in rear labour and defence works, and it triggered the 1916 revolt. Land confiscation and school closures belong to other contexts, not to this ukase."
+    },
+    {
+     "n": 6,
+     "topic": "T6",
+     "type": "MCQ",
+     "q": "Multiple choice. What is Uyama Tomohiko's position on the Soviet formula that colonial oppression was the cause (prichina) and the 1916 ukase only the pretext (povod)?",
+     "options": [
+      "He fully agrees, since oppression explains everything",
+      "He calls it only partly true: the ukase's haste, imprecision and doubtful legality were themselves decisive",
+      "He rejects any causal explanation, treating the revolt as pure panic",
+      "He attributes the revolt entirely to Islamic fanaticism"
+     ],
+     "answer": "B",
+     "why": "Uyama argues the ukase was hasty, careless, legally dubious, and enforced with manipulated lists, poor communications and rumour, in a population without a sense of Russian citizenship. He therefore does not simply repeat the oppression-as-cause view, nor does he deny that oppression mattered."
+    },
+    {
+     "n": 7,
+     "topic": "T6",
+     "type": "MCQ",
+     "q": "Multiple choice. Which 1916 uprising was the exception to a largely uncoordinated revolt, mobilising up to 50,000 people and building a quasi-state?",
+     "options": [
+      "Torghay, under Amangeldi Jmanov",
+      "The Semirech'e uprising",
+      "The Yrghyz uprising",
+      "The Kokand uprising"
+     ],
+     "answer": "A",
+     "why": "Uyama describes the Torghay revolt under Amangeldi Jmanov as the exception, with prepared organisation, a secretariat and up to 50,000 mobilised. Yrghyz is cited as the opposite case, where each Junior Juz subtribe elected its own khan."
+    },
+    {
+     "n": 8,
+     "topic": "T6",
+     "type": "Odd one out",
+     "q": "Odd one out. Which of these was NOT part of the Torghay quasi-state organisation described by Uyama?",
+     "options": [
+      "A secretariat",
+      "Zasaqsy (tax collectors)",
+      "A council of judges",
+      "A parliament elected by universal suffrage"
+     ],
+     "answer": "D",
+     "why": "Uyama lists chiliarchies, centuries and decuries, a secretariat, elbegi (mediators), a council of judges, zasaqsy and qazynasy (fund-keepers). There is no elected parliament in that list, so it is the odd one out."
+    },
+    {
+     "n": 9,
+     "topic": "T6",
+     "type": "MCQ",
+     "q": "Multiple choice. What did the First All-Qazaq Congress in July 1917 decide?",
+     "options": [
+      "To proclaim Qazaq independence",
+      "To found a national party, named Alash",
+      "To create the Alash Orda government",
+      "To join the Bolsheviks"
+     ],
+     "answer": "B",
+     "why": "The July 1917 congress decided to found a national party, named Alash. Alash Orda, the provisional government, was created only by the Second Congress in December 1917, so option C confuses the two congresses."
+    },
+    {
+     "n": 10,
+     "topic": "T6",
+     "type": "MCQ",
+     "q": "Multiple choice. The Second All-Qazaq Congress in December 1917 established Alash Orda with which composition?",
+     "options": [
+      "10 Qazaqs and 15 non-Qazaqs",
+      "25 Qazaqs and 5 non-Qazaqs",
+      "15 Qazaqs and 10 non-Qazaqs",
+      "40 Qazaqs and no non-Qazaqs"
+     ],
+     "answer": "C",
+     "why": "Alash Orda was formed with 15 Qazaq and 10 non-Qazaq members, plus a militia. Option A simply reverses these numbers, and the others have no basis in the sources."
+    },
+    {
+     "n": 11,
+     "topic": "T6",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “The Alash draft programme of November 1917 demanded an independent Qazaq state.”",
+     "options": [
+      "False; it demanded a democratic federal republic of autonomous states",
+      "True; it declared independence from Russia",
+      "True; but only for the steppe regions",
+      "False; it demanded the restoration of the khanate"
+     ],
+     "answer": "A",
+     "why": "The programme sought autonomy inside a democratic Russian federal republic, and Bokeikhanov described the movement as 'zapadniki' looking West through Russia. There was no independence demand, and no khanate restoration either."
+    },
+    {
+     "n": 12,
+     "topic": "T6",
+     "type": "MCQ",
+     "q": "Multiple choice. What did the November–December 1917 Constituent Assembly elections show about Alash?",
+     "options": [
+      "Alash won less than 10 per cent everywhere",
+      "Alash was banned from the ballot",
+      "Alash lost all support because it had opposed the 1916 revolt",
+      "Alash won 85.6 per cent in Semipalatinsk uezd and 75.0 per cent in Torghay and Ural'sk oblasts"
+     ],
+     "answer": "D",
+     "why": "These results show that opposing the 1916 revolt cost the intellectuals no popularity. Option C states the opposite of the evidence; the sources give no ban and no 10 per cent figure."
+    },
+    {
+     "n": 13,
+     "topic": "T6",
+     "type": "MCQ",
+     "q": "Multiple choice. When was the Alash Orda dissolved?",
+     "options": [
+      "June 1918",
+      "October 1918",
+      "March 1920",
+      "Spring 1919"
+     ],
+     "answer": "C",
+     "why": "Alash Orda was dissolved in March 1920 after the White defeat. June 1918 is when it expelled the Bolsheviks from Semipalatinsk, October 1918 when Omsk ordered autonomies to dissolve, and spring 1919 when Baitursynov joined the Soviets."
+    },
+    {
+     "n": 14,
+     "topic": "T6",
+     "type": "Matching",
+     "q": "Matching. Match each figure with the correct description: 1. Akhmet Baitursynov; 2. Alikhan Bokeikhanov; 3. Mirzhakip Dulatov; 4. Amangeldi Jmanov.",
+     "options": [
+      "A) 1 – leader of the Torghay revolt; 2 – most likely author of the petition; 3 – defender of adat against the shari'a; 4 – writer who hoped the shari'a would reform levirate and bride price",
+      "B) 1 – most likely author of the petition and linguist; 2 – Alash leader who defended adat and called himself a 'zapadnik'; 3 – writer who hoped the shari'a would reform levirate, polygamy and qalyn mal; 4 – leader of the Torghay revolt and organiser of its quasi-state",
+      "C) 1 – defender of adat; 2 – leader of the Torghay revolt; 3 – most likely author of the petition; 4 – writer who hoped the shari'a would reform levirate",
+      "D) 1 – writer who hoped the shari'a would reform levirate; 2 – leader of the Torghay revolt; 3 – defender of adat; 4 – most likely author of the petition"
+     ],
+     "answer": "B",
+     "why": "Baitursynov is the probable petition author and linguist, Bokeikhanov the Alash leader and self-described zapadnik who preferred adat, Dulatov the writer hoping the shari'a would temper levirate, polygamy and qalyn mal, and Jmanov the Torghay leader. The other combinations swap these roles, for instance making the poet a revolt leader."
+    },
+    {
+     "n": 15,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. When and between which cities was the Turksib (Turkestano-Siberian Railroad) built?",
+     "options": [
+      "December 1926 – January 1931, between Novosibirsk and Tashkent",
+      "1917–1922, between Orenburg and Tashkent",
+      "1930–1934, between Akmolinsk and Karagandy",
+      "1921–1925, between Semipalatinsk and Almaty"
+     ],
+     "answer": "A",
+     "why": "The study sheet dates construction from December 1926 to January 1931 between Novosibirsk and Tashkent. The Orenburg–Tashkent line is a different, older Central Asian railway, not the Turksib."
+    },
+    {
+     "n": 16,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. How long was the Turksib roadbed, and how many workers did it employ?",
+     "options": [
+      "About 700 km, with 5,000 workers",
+      "1,000 km, with 10,000 workers",
+      "3,000 km, with a million workers",
+      "1,440 km, with upward of thirty thousand workers"
+     ],
+     "answer": "D",
+     "why": "The sources give 1,440 km of roadbed and upward of thirty thousand workers. The smaller and larger figures are not supported anywhere in the material."
+    },
+    {
+     "n": 17,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. What happened at Sergiopol' on 31 December 1928?",
+     "options": [
+      "Kazakh workers attacked Russian managers and were arrested",
+      "About four hundred Russian workers beat every Kazakh they could find, and the state tried the violence as state treason",
+      "The OGPU arrested the entire Kazakh workforce",
+      "A train derailed and fifty people died"
+     ],
+     "answer": "B",
+     "why": "Payne opens his study with the pogrom, in which Russian workers beat Kazakhs including coworkers, and the state prosecuted the riot as state treason rather than as interpersonal violence. Option A reverses the perpetrators and victims."
+    },
+    {
+     "n": 18,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. How did the Kazakh hiring quota on the Turksib evolve?",
+     "options": [
+      "Narkomput' proposed importing 25 per cent of workers, and the native quota rose to 75 per cent",
+      "50 per cent were imported and no native quota existed",
+      "Narkomput' first proposed importing 75 per cent of workers (25 per cent 'local', not native); a 50 per cent native quota was signed in early 1928 and cut to a monitored 30 per cent for 1929",
+      "90 per cent were imported, with a 10 per cent native quota signed in 1930"
+     ],
+     "answer": "C",
+     "why": "The sequence runs from Narkomput's 75/25 proposal, through the 50 per cent native quota of early 1928, to the monitored 30 per cent of 1929 after the Sergiopol' riot and restructuring. Option A reverses the direction of the change."
+    },
+    {
+     "n": 19,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. What does Payne conclude about Kazakh navvies' productivity on the Turksib?",
+     "options": [
+      "Given the same tools and time to learn, their output was comparable and some gangs exceeded European productivity, so the gap lay in discrimination, segregation and pay",
+      "Kazakhs were inherently less capable workers, as managers claimed",
+      "Kazakhs refused to work and had to be forced",
+      "No productivity records survive, so nothing can be said"
+     ],
+     "answer": "A",
+     "why": "Payne tests the managers' claim by comparing output under equal tools and training, and finds Kazakh gangs comparable and sometimes more productive; Russians earned roughly three times as much. The 'inherently less capable' view is exactly what his evidence contradicts."
+    },
+    {
+     "n": 20,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. By 1934, what shares of workers in some industries were Kazakh?",
+     "options": [
+      "About 10 per cent of coal miners",
+      "About 90 per cent of all industrial workers",
+      "Effectively none, since Kazakhs had left industry",
+      "64 per cent of coal miners, 74 per cent of oil workers and 82 per cent of leather workers"
+     ],
+     "answer": "D",
+     "why": "These figures show the rapid industrial incorporation of Kazakhs in the 1930s. Option C is wrong because Kazakhs were a growing, not vanishing, part of the workforce."
+    },
+    {
+     "n": 21,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. What did the Politburo resolution of 15 July 1930 on 'nomadic regions' decide, according to Pianciola?",
+     "options": [
+      "It banned all meat exports from the USSR",
+      "It ended collectivisation in Kazakhstan",
+      "It made Kazakhstan the strategic Soviet meat reserve, ordering 475,000 cattle for Moscow and Leningrad, 100,000 of them from Kazakhstan",
+      "It created a separate Kazakh national army"
+     ],
+     "answer": "C",
+     "why": "The resolution set meat quotas for the capitals with Kazakhstan as the focal point, supplying meat for 'no more than 14 million people'. Nothing in it ended collectivisation; on the contrary, it coincided with the assault on the Kazakh aul."
+    },
+    {
+     "n": 22,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. Kazakhstan held 11.9 per cent of Soviet livestock in June 1930. What was its 1930–31 meat quota?",
+     "options": [
+      "About 5 per cent of the plan",
+      "493,500 tonnes, 18.4 per cent of the plan, against Ukraine's 16.2 per cent",
+      "Equal to Ukraine's 30 per cent",
+      "Zero, because of the famine"
+     ],
+     "answer": "B",
+     "why": "The quota of 493,500 tonnes was 18.4 per cent of the plan, exceeding Ukraine's 16.2 per cent despite Kazakhstan's smaller share of livestock. A zero quota contradicts the whole argument of extraction."
+    },
+    {
+     "n": 23,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. In February–March 1931, what share of the meat entering Moscow and Moscow oblast' came from Kazakhstan?",
+     "options": [
+      "About 10 per cent",
+      "About 25 per cent",
+      "About 90 per cent",
+      "53.9 per cent"
+     ],
+     "answer": "D",
+     "why": "Pianciola shows that in 1931 half of all meat and livestock entering the RSFSR came from Kazakhstan, including 53.9 per cent of Moscow's imports and 43.3 per cent for Leningrad. The low figures understate this dependence."
+    },
+    {
+     "n": 24,
+     "topic": "T7",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “Pianciola treats total sedentarization as the main direct cause of famine mortality.”",
+     "options": [
+      "False; he calls it 'not a direct significant factor' and dates real sedentarization to the 1933–40 resettlement of survivors",
+      "True; he treats sedentarization as implemented violence",
+      "True; he blames the destruction of nomadic pastoralism above all",
+      "False; he argues that no Soviet policy caused the famine"
+     ],
+     "answer": "A",
+     "why": "Pianciola's archival evidence shows sedentarization was a low-priority campaign that mostly limited seasonal movement, so it was 'not a direct significant factor' in mortality. It still mattered as a discourse and expectation. The last option is wrong because he does blame procurement and collectivisation."
+    },
+    {
+     "n": 25,
+     "topic": "T7",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “Pianciola places the responsibility for the famine squarely on Goloshchekin and the Kazakh republic leadership.”",
+     "options": [
+      "True; Goloshchekin's gigantism caused the catastrophe",
+      "True; the Politburo was simply uninformed",
+      "False; he places responsibility 'entirely with decisions taken in the Kremlin' and notes Moscow later scapegoated Goloshchekin for gigantism it had planned",
+      "False; he blames Kazakh herdsmen for hoarding animals"
+     ],
+     "answer": "C",
+     "why": "Pianciola points to Politburo quotas, Mikoyan's charge that stock retention was sabotage, and Moscow's later blaming of the republic. Goloshchekin's rhetoric is treated as discourse, not as the cause, and hoarding is rejected as an explanation."
+    },
+    {
+     "n": 26,
+     "topic": "T7",
+     "type": "MCQ",
+     "q": "Multiple choice. Which estimate of Kazakh dead in 1931–33 does Payne cite?",
+     "options": [
+      "About 0.5 million",
+      "1.75 million",
+      "3.3 million",
+      "About 10 million"
+     ],
+     "answer": "B",
+     "why": "Payne cites 1.75 million Kazakh dead. The 3.3 million figure is Olcott's, given without a source, and 0.5 million is closer to the undercount Pianciola attributes to official statistical data."
+    },
+    {
+     "n": 27,
+     "topic": "T7",
+     "type": "Matching",
+     "q": "Matching. Match each person or concept with the correct association: 1. Elena Osokina; 2. Terry Martin; 3. T. R. Ryskulov; 4. Anastas Mikoyan.",
+     "options": [
+      "A) 1 – hierarchy of consumption; 2 – 'affirmative action empire'; 3 – told Stalin the 1928 herd was 32 million, not 40 million; 4 – called the holding back of animals 'a clear act of sabotage'",
+      "B) 1 – 'affirmative action empire'; 2 – hierarchy of consumption; 3 – 'sabotage'; 4 – the 32 million herd",
+      "C) 1 – the 32 million herd; 2 – 'sabotage'; 3 – hierarchy of consumption; 4 – 'affirmative action empire'",
+      "D) 1 – 'sabotage'; 2 – the 32 million herd; 3 – 'affirmative action empire'; 4 – hierarchy of consumption"
+     ],
+     "answer": "A",
+     "why": "Osokina developed the hierarchy of consumption that Pianciola adapts, Martin coined 'affirmative action empire', Ryskulov disputed the inflated 1928 herd figures with Stalin, and Mikoyan condemned perederzhka as sabotage. Option B swaps the two historians' concepts."
+    },
+    {
+     "n": 28,
+     "topic": "T7",
+     "type": "Odd one out",
+     "q": "Odd one out. Which is NOT one of the sources of resistance to nativization on the Turksib identified by Payne?",
+     "options": [
+      "Kazakh society, where wells were covered, stakes stolen and auls fled",
+      "Turksib managers, mostly European 'bourgeois specialists'",
+      "European workers at the construction site",
+      "The Politburo, which banned the native quota outright"
+     ],
+     "answer": "D",
+     "why": "Payne names Kazakh society, managers and European workers as the three sources of resistance. The Politburo did not ban the quota: a 50 per cent quota was signed in 1928 and later cut to 30 per cent, a cut made after the riot and restructuring, not an outright ban."
+    },
+    {
+     "n": 29,
+     "topic": "T8",
+     "type": "MCQ",
+     "q": "Multiple choice. What was the chief aim of Khrushchev's memorandum of 22 January 1954 on virgin and fallow land?",
+     "options": [
+      "To punish Kazakh nationalists",
+      "To settle deported Chechens and Ingush",
+      "To ease the burden on collective farmers by opening 13–15 million hectares, so the state could buy grain instead of extracting it",
+      "To close the Gulag camps"
+     ],
+     "answer": "C",
+     "why": "Pohl shows the memorandum was chiefly about kolkhoz pressure: opening 13–15 million hectares would let Moscow buy grain rather than requisition it. Neither punishment of Kazakhs nor settling deportees figures in the memorandum."
+    },
+    {
+     "n": 30,
+     "topic": "T8",
+     "type": "MCQ",
+     "q": "Multiple choice. When was Akmolinsk renamed Tselinograd?",
+     "options": [
+      "1954",
+      "1960",
+      "1992",
+      "1998"
+     ],
+     "answer": "B",
+     "why": "Akmolinsk became Tselinograd in 1960, when the Virgin Lands krai was created. It was Akmola from 1992 and Astana from 1998, so 1954 is too early and the last two options are much later renamings."
+    },
+    {
+     "n": 31,
+     "topic": "T8",
+     "type": "MCQ",
+     "q": "Multiple choice. In 1946, how many special settlers lived in Akmolinsk region?",
+     "options": [
+      "None; the region had no exiles",
+      "13,662",
+      "About 1.3 million",
+      "136,625, within a population of about 508,000"
+     ],
+     "answer": "D",
+     "why": "The 1946 figure is 136,625 special settlers in a population of about 508,000; with kulaks and prisoners, 'special' people were about a third of the total. The other figures are not attested."
+    },
+    {
+     "n": 32,
+     "topic": "T8",
+     "type": "MCQ",
+     "q": "Multiple choice. How many separate violent crowd incidents do police and Party records report in the Virgin Lands in 1954–57?",
+     "options": [
+      "At least 135",
+      "12",
+      "1,350",
+      "Three"
+     ],
+     "answer": "A",
+     "why": "Records list at least 135 separate incidents, a figure large enough to show systematic rather than exceptional violence. The lower numbers contradict the records, and 1,350 looks like a misreading of the same count."
+    },
+    {
+     "n": 33,
+     "topic": "T8",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “Police records of the Virgin Lands violence blamed the deported Chechens and Ingush for most of the incidents.”",
+     "options": [
+      "True; the records blame them for most incidents",
+      "True; Germans were the main culprits",
+      "False; police blamed Virgin Landers for most of them, and Germans and Kazakhs generally avoided confrontation",
+      "False; no violence occurred in the Virgin Lands"
+     ],
+     "answer": "C",
+     "why": "Pohl notes that police blamed the Virgin Landers, not the deported Caucasians; many Caucasian men fought back, while Germans and Kazakhs generally avoided clashes. Options A and B reverse who was blamed, and D denies the 135 recorded incidents."
+    },
+    {
+     "n": 34,
+     "topic": "T8",
+     "type": "True/False",
+     "q": "True/False. Is this statement true or false? “In summer 1956 all remaining exiles were freed to return to their homelands with compensation.”",
+     "options": [
+      "True; they returned and were compensated",
+      "False; they were removed from the rolls but still barred from home and forced to sign a property waiver, which 5,000 in the region refused",
+      "True; only Germans had to stay",
+      "False; nothing at all changed in 1956"
+     ],
+     "answer": "B",
+     "why": "Removal from the rolls did not mean the right to return: exiles were still barred from home and had to waive property claims, and thousands refused. Something did change, so the last option is too strong, and no compensation was given."
+    },
+    {
+     "n": 35,
+     "topic": "T8",
+     "type": "MCQ",
+     "q": "Multiple choice. When Germans lost their 'special regulations' in December 1955, what did they receive?",
+     "options": [
+      "Full compensation and the right to return to the Volga",
+      "Soviet citizenship for the first time",
+      "Automatic rehabilitation in 1955",
+      "No compensation and no right to return"
+     ],
+     "answer": "D",
+     "why": "The December 1955 change, linked by Pohl to Adenauer's visit, lifted special regulations but gave neither compensation nor the right of return; Germans were rehabilitated only in 1964. Option C therefore dates rehabilitation too early."
+    },
+    {
+     "n": 36,
+     "topic": "T8",
+     "type": "MCQ",
+     "q": "Multiple choice. How was Khrushchev's Secret Speech delivered in February 1956?",
+     "options": [
+      "At the Twentieth Party Congress, in closed session, read at primary cells but neither broadcast nor printed",
+      "At the Nineteenth Congress in 1952 and printed in Pravda",
+      "At a Virgin Lands plenum in 1954",
+      "In Almaty in 1957 before a mass rally"
+     ],
+     "answer": "A",
+     "why": "The speech denouncing the 'cult of personality' was closed, read out at primary cells, and neither broadcast nor printed, which is one reason copies were scarce. The other options misdate or misplace it entirely."
+    },
+    {
+     "n": 37,
+     "topic": "T8",
+     "type": "MCQ",
+     "q": "Multiple choice. Which was the only Soviet republic where the titular ethnic group did not form an absolute majority in the mid-1950s?",
+     "options": [
+      "Ukraine",
+      "Kazakhstan",
+      "Latvia",
+      "Uzbekistan"
+     ],
+     "answer": "B",
+     "why": "Kazakhstan was the only republic where the titular group, the Kazakhs, lacked an absolute majority in the mid-1950s, after famine, immigration and exile had reshaped the population. The other republics are not identified this way in the sources."
+    },
+    {
+     "n": 38,
+     "topic": "T8",
+     "type": "MCQ",
+     "q": "Multiple choice. How does Wojnowski explain Kazakhstan's apparent silence after the Secret Speech?",
+     "options": [
+      "Complete popular loyalty to the leadership",
+      "A one-year official ban on all meetings",
+      "Partly the Party itself: few copies of the speech, no Kazakh-language materials, spring sowing, cancelled meetings and a shortage of cadres",
+      "The absence of any Kazakh Party members"
+     ],
+     "answer": "C",
+     "why": "Wojnowski argues the silence was partly produced by weak provincial structures and missing materials rather than by consensus. Loyalty alone cannot explain it, since the speech caused riots in Georgia and floods of questions elsewhere."
+    },
+    {
+     "n": 39,
+     "topic": "T8",
+     "type": "Matching",
+     "q": "Matching. Match each person with the correct description: 1. Nikolai Zhurin; 2. Antonina Azeeva; 3. Galina Tarasiuk; 4. Michaela Pohl.",
+     "options": [
+      "A) 1 – Akmolinsk Party chief who eagerly backed the Virgin Lands; 2 – settler who recalled 'The train station was terrifying! ... Chechens, and Ingush!'; 3 – land surveyor who never noticed German agronomists were under a special regime; 4 – historian who used archives and about fifty oral-history interviews",
+      "B) 1 – historian; 2 – land surveyor; 3 – settler; 4 – Party chief",
+      "C) 1 – settler; 2 – Party chief; 3 – historian; 4 – land surveyor",
+      "D) 1 – land surveyor; 2 – historian; 3 – Party chief; 4 – settler"
+     ],
+     "answer": "A",
+     "why": "Zhurin was the Akmolinsk Party chief who backed the campaign, Azeeva the settler recalling the shock of arrival, Tarasiuk the surveyor who respected German agronomists without noticing their special regime, and Pohl the historian who interviewed about fifty people in 1994 and 1996. The others rotate these roles."
+    },
+    {
+     "n": 40,
+     "topic": "T8",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. Pohl describes the Virgin Lands as a ______ inside the larger Soviet fatherland, while the Soviet-era image of the tselina spoke of a 'planet of ______ languages'.",
+     "options": [
+      "colony / two",
+      "second Gulag / fifty",
+      "krai of exile / ten",
+      "\"pays within patrie\" / one hundred"
+     ],
+     "answer": "D",
+     "why": "Pohl coins 'pays within patrie' for the region's own character inside the Soviet fatherland, and the 'planet of one hundred languages' image referred to the tselina's multilingual population, with 125 nationalities on one state farm. 'Colony' and 'second Gulag' are critical labels that Pohl qualifies rather than adopts."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Variant F · Topics 9–10 & GRP debates",
+   "questions": [
+    {
+     "n": 1,
+     "topic": "T9",
+     "type": "MCQ",
+     "q": "Multiple choice. What is Martha Brill Olcott's central thesis about Kazakhstan's independence?",
+     "options": [
+      "It was won by a mass national-liberation movement with heroic founding figures.",
+      "It was inherited from the Soviet collapse rather than won, leaving no founding myths.",
+      "It came from a treaty that preserved the Soviet system unchanged.",
+      "It was driven mainly by oil companies wanting a separate state."
+     ],
+     "answer": "B",
+     "why": "Olcott writes that there was 'no popular movement for national liberation and no heroic figures around whom founding myths might be constructed', and that independence 'was born in Moscow' (Olcott, 'Creating an Independent Kazakhstan')."
+    },
+    {
+     "n": 2,
+     "topic": "T9",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. At independence, only about ______ of industrial and extraction facilities were entirely under Kazakh authority, while ______ percent were wholly Moscow-controlled.",
+     "options": [
+      "43% / 48%",
+      "27% / 70%",
+      "6% / 43%",
+      "48% / 6%"
+     ],
+     "answer": "C",
+     "why": "Olcott reports that only 6 percent of industrial and extraction facilities were entirely under Kazakh authority, 43 percent were wholly Moscow-controlled and 48 percent were joint."
+    },
+    {
+     "n": 3,
+     "topic": "T9",
+     "type": "MCQ",
+     "q": "Multiple choice. The 1989 census counted 16.7 million people. Which set of shares matches Olcott's figures?",
+     "options": [
+      "Kazakhs 39.7%, Russians 37.8%, Germans 5.8%",
+      "Kazakhs 37.8%, Russians 39.7%, Germans 5.8%",
+      "Kazakhs 44.3%, Russians 39.7%, Germans 5.8%",
+      "Kazakhs 39.7%, Russians 44.3%, Germans 5.8%"
+     ],
+     "answer": "A",
+     "why": "Olcott gives Kazakhs 39.7 percent, Russians 37.8 percent, Slavs 44.3 percent and Germans 5.8 percent, leaving Russian speakers a 'bare but absolute majority'."
+    },
+    {
+     "n": 4,
+     "topic": "T9",
+     "type": "True/False",
+     "q": "True/False. 'The ruble tied Kazakhstan to Russian monetary policy; after Russia's 1993 withdrawal Kazakhstan was left with worthless Soviet notes and introduced the tenge.'",
+     "options": [
+      "False; the tenge was introduced before the ruble withdrawal.",
+      "False; Kazakhstan kept the ruble until 1995 without difficulty.",
+      "True; but the tenge was introduced only after Nazarbaev's 1995 referendum.",
+      "True; the tenge followed in late 1993, worth about 5 to the dollar and about 56 a year later."
+     ],
+     "answer": "D",
+     "why": "Olcott calls the ruble the deepest trap: Russia's 1992 price liberalisation imported hyperinflation, and the 1993 ruble withdrawal left Kazakhstan holding worthless Soviet notes. Nazarbaev abandoned the ruble in October-November 1993 and the tenge was worth about 5 to the dollar, then about 56 a year later."
+    },
+    {
+     "n": 5,
+     "topic": "T9",
+     "type": "MCQ",
+     "q": "Multiple choice. What kind of state did the 28 January 1993 constitution create, in Olcott's words?",
+     "options": [
+      "A 'strong presidential democracy' in a democratic, secular and unitarian state",
+      "A parliamentary republic with a ceremonial president",
+      "A federal state with equal powers for Russian and Kazakh regions",
+      "An Islamic republic governed by sharia and biy courts"
+     ],
+     "answer": "A",
+     "why": "Olcott describes a 'strong presidential democracy': the president appoints the government, judges and prosecutor, controls the currency and may rule by decree, within a 'democratic, secular, and unitarian' state."
+    },
+    {
+     "n": 6,
+     "topic": "T9",
+     "type": "MCQ",
+     "q": "Multiple choice. Why did the constitutional court annul the March 1994 Majlis elections in March 1995?",
+     "options": [
+      "Because the Majlis had refused to ratify the Baikonur lease",
+      "Because the president had dissolved the Soviet-era parliament",
+      "Because they violated the principle of 'one man-one vote'",
+      "Because the People's Congress had won 16 seats"
+     ],
+     "answer": "C",
+     "why": "Olcott explains that the court found the elections unconstitutional for violating 'one man-one vote'; Nazarbaev then closed the Majlis and moved to extend his presidency by referendum."
+    },
+    {
+     "n": 7,
+     "topic": "T9",
+     "type": "MCQ",
+     "q": "Multiple choice. How did Kazakhstan dispose of the 1,360 nuclear warheads it inherited?",
+     "options": [
+      "It kept them and became a recognised nuclear state under the Lisbon Protocol.",
+      "It traded them for international standing, joining Lisbon and START and accepting $85 million in spring 1994 for dismantlement.",
+      "It handed them to China in exchange for a border settlement.",
+      "It sold them directly to Russia in exchange for the Baikonur cosmodrome."
+     ],
+     "answer": "B",
+     "why": "Olcott stresses that Kazakhstan had the warheads but no operational control. Nazarbaev insisted on full participation in the Lisbon protocols and START, and in spring 1994 agreed to dismantlement for $85 million from the United States."
+    },
+    {
+     "n": 8,
+     "topic": "T9",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. The March 1994 Baikonur lease gave Russia ______ years for a one-time payment of over ______ (deducted from Kazakh debt) plus $115 million annual rent.",
+     "options": [
+      "10 years / $85 million",
+      "20 years / $3 billion",
+      "50 years / $1 billion",
+      "20 years / $1 billion"
+     ],
+     "answer": "D",
+     "why": "Olcott gives a twenty-year lease, a one-time payment of over $1 billion deducted from Kazakh debt, and $115 million a year, far below the $3 billion a year Kazakhstan had demanded."
+    },
+    {
+     "n": 9,
+     "topic": "T9",
+     "type": "True/False",
+     "q": "True/False. 'Under General Sagadat Nurmagambetov the army was barely functional: a third of draftees refused induction in 1992 and two-thirds of company and battalion commanders had to be replaced.'",
+     "options": [
+      "False; the army was fully staffed and air force units were at full strength.",
+      "True; Olcott also reports air force units at 30-50 percent strength.",
+      "False; only 3 percent of draftees refused and commanders stayed in place.",
+      "True; but this describes the border troops rather than the army."
+     ],
+     "answer": "B",
+     "why": "Olcott records the one-third refusal of induction, the replacement of two-thirds of company and battalion commanders, and air force units at 30-50 percent strength, with only three Kazakhs ever having graduated from the Military Academy of the General Staff."
+    },
+    {
+     "n": 10,
+     "topic": "T9",
+     "type": "MCQ",
+     "q": "Multiple choice. How does Anuar Galiev define mythologized history?",
+     "options": [
+      "A scientific reconstruction based on primary sources and peer review",
+      "A Soviet propaganda genre that disappeared after 1991",
+      "A non-scientific version of the past built on a Golden Age, ancestors as missionaries, usurping enemies and a hoped-for restoration",
+      "A legal history of the khanate compiled from the Zheti Zharghy"
+     ],
+     "answer": "C",
+     "why": "Galiev describes mythologization as a non-scientific past built on mythological concepts: a Golden Age, ancestors as kulturträger or missionaries, cruel enemies who usurped achievements, and a return to the 'good old days'."
+    },
+    {
+     "n": 11,
+     "topic": "T9",
+     "type": "MCQ",
+     "q": "Multiple choice. According to Galiev, who produces most mythologized history, and why?",
+     "options": [
+      "Natural scientists, who believe Soviet-era history was censored and must be urgently rewritten",
+      "Professional historians, who dominate popular publishing",
+      "State officials, who commission textbooks to legitimise the regime",
+      "Foreign scholars, who misinterpret Kazakh sources"
+     ],
+     "answer": "A",
+     "why": "Galiev finds that professional historians largely stay within their scholarly traditions while physicists, mathematicians and engineers produce the parallel version, believing that Soviet-era history was censored and needs urgent rewriting."
+    },
+    {
+     "n": 12,
+     "topic": "T9",
+     "type": "Matching",
+     "q": "Matching. Match each position on the zhuzes to its holder: 1. Zuev; 2. Most Kazakh historians; 3. Galiev, using Dumézil.",
+     "options": [
+      "1 - geographical explanation; 2 - hunting-army flanks; 3 - the zhuzes are purely Soviet inventions",
+      "1 - hunting-army system (left flank, centre, right flank); 2 - geographical explanation; 3 - the functional theory is useful, but the division hardened under Russian and Soviet rule",
+      "1 - functional theory; 2 - hunting-army system; 3 - geographical explanation",
+      "1 - geographical explanation; 2 - functional theory; 3 - hunting-army system"
+     ],
+     "answer": "B",
+     "why": "Galiev reports that Zuev links the zhuzes to a hunting-army system organised as left flank, centre and right flank, that most Kazakh historians explain them geographically, and that he himself finds the functional theory useful but argues the division hardened under Russian and Soviet rule."
+    },
+    {
+     "n": 13,
+     "topic": "T9",
+     "type": "Odd one out",
+     "q": "Odd one out. Three of these are things Galiev says about the Cossacks; which one is his opponents' claim rather than his own?",
+     "options": [
+      "They are a military-feudal estate of heterogeneous origin.",
+      "Many are descendants of Kazakhs.",
+      "Four Cossack armies existed in Kazakhstan before 1917.",
+      "They are a single people with a right to national autonomy."
+     ],
+     "answer": "D",
+     "why": "Galiev rejects the revivalists' claim that Cossacks are either an independent people or part of the Russians with a right to autonomy. He argues they are a military-feudal estate, notes that many are descendants of Kazakhs, and records four Cossack armies in Kazakhstan before 1917."
+    },
+    {
+     "n": 14,
+     "topic": "T9",
+     "type": "MCQ",
+     "q": "Multiple choice. How does Galiev answer R. Zhanguzhin's claim that Chokan Valikhanov, as a Chingizid tore, distanced himself from Kazakhs?",
+     "options": [
+      "He agrees, noting that Valikhanov wrote only in Russian.",
+      "He argues that genealogy alone proves Zhanguzhin right.",
+      "He quotes Valikhanov's own texts, which say 'our nationality' and rank Kazakhs first among non-Russian tribes.",
+      "He says Valikhanov was not a Kazakh at all."
+     ],
+     "answer": "C",
+     "why": "Galiev refutes Zhanguzhin with Valikhanov's own words: 'our nationality' in 'On Muslim religion in the steppe', and the pride in 'Notes on judicial reform' that among non-Russian tribes 'the first place for number, wealth and development opportunities is attributed to us, the Kazakhs'."
+    },
+    {
+     "n": 15,
+     "topic": "T10",
+     "type": "MCQ",
+     "q": "Multiple choice. When did Nazarbayev first set out Kazakhstan's multi-vector policy?",
+     "options": [
+      "1 December 1991, just after the first presidential election",
+      "1996, in Tokayev's book",
+      "2010, during the OSCE chairmanship",
+      "2020, in Presidential Decree No. 280"
+     ],
+     "answer": "A",
+     "why": "Nyshanbayev and co-authors date the idea to 1 December 1991, just after the first presidential election, when Nazarbayev described equal trust and mutual benefit with all political actors: 'The future of Kazakhstan lies in Asia, Europe, East and West.'"
+    },
+    {
+     "n": 16,
+     "topic": "T10",
+     "type": "MCQ",
+     "q": "Multiple choice. How did Tokayev define multi-vectorism in his 1996 book?",
+     "options": [
+      "Total neutrality and withdrawal from all alliances",
+      "A foreign policy where China can be used to balance against Russia and vice versa",
+      "Economic integration with the EU as the only priority",
+      "A union of Turkic states against Russia and China"
+     ],
+     "answer": "B",
+     "why": "The article quotes Tokayev's 1996 definition: 'it is a foreign policy where China can be used to balance against Russia and vice versa'."
+    },
+    {
+     "n": 17,
+     "topic": "T10",
+     "type": "MCQ",
+     "q": "Multiple choice. What do Nyshanbayev and his co-authors conclude about the 2019 power transition?",
+     "options": [
+      "It ended multi-vectorism and replaced it with a pro-Russian policy.",
+      "It changed nothing at all in either direction or style.",
+      "It preserved the policy's direction but shifted style from charismatic, personalised diplomacy to a more institutionalised and economic approach.",
+      "It replaced diplomacy with military integration through the CSTO."
+     ],
+     "answer": "C",
+     "why": "The authors argue the transition did not break multi-vectorism but reshaped it: Nazarbayev's interpersonal, charismatic diplomacy gave way to Tokayev's more institutionalised and diplomatic approach, with greater weight on economic diplomacy and regional leadership."
+    },
+    {
+     "n": 18,
+     "topic": "T10",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. Presidential Decree No. 280 (2020) approved the Foreign Policy Concept for ______ and raised the number of economic priorities from ______ to ______.",
+     "options": [
+      "2014-2020 / 14 / 9",
+      "2020-2030 / 14 / 9",
+      "2030-2040 / 9 / 14",
+      "2020-2030 / 9 / 14"
+     ],
+     "answer": "D",
+     "why": "Decree No. 280 approved the Foreign Policy Concept for 2020-2030, and the article notes that economic priorities rose from 9 to 14, covering sectors such as mechanical engineering, agro-industry, health, education, transport and tourism."
+    },
+    {
+     "n": 19,
+     "topic": "T10",
+     "type": "MCQ",
+     "q": "Multiple choice. How do the authors situate Kazakhstan in neorealist terms?",
+     "options": [
+      "In 'pragmatic balance' rather than bandwagoning, while critics call the same behaviour hedging",
+      "As a classic bandwagoner following Russia's lead",
+      "As a neutral state outside any balance-of-power logic",
+      "As a revisionist state seeking to overturn the regional order"
+     ],
+     "answer": "A",
+     "why": "The authors use Cheng-Chwee's balancing-versus-bandwagoning framework and conclude that Kazakhstan chose 'pragmatic balance' rather than bandwagoning; critics cited in the article describe the same behaviour as ambiguous hedging or opportunism."
+    },
+    {
+     "n": 20,
+     "topic": "T10",
+     "type": "True/False",
+     "q": "True/False. 'The border with Russia is the world's longest (about 6,800 km, also given as about 7,000), and roughly four million ethnic Russians live in Kazakhstan.'",
+     "options": [
+      "False; the border is about 1,782 km and there are few ethnic Russians.",
+      "True; the article gives both border figures and the Russian population estimate.",
+      "False; the longest border is with China, and Russians number about one million.",
+      "True; but the article says the border is about 4,000 km."
+     ],
+     "answer": "B",
+     "why": "The article calls the Russian border the longest in the world, giving both 'about 6,800 km' and 'about 7000 km', and estimates roughly four million ethnic Russians in Kazakhstan."
+    },
+    {
+     "n": 21,
+     "topic": "T10",
+     "type": "MCQ",
+     "q": "Multiple choice. During the January 2022 unrest, which organisation's forces began deploying on 6 January and helped Tokayev consolidate power?",
+     "options": [
+      "NATO",
+      "The Shanghai Cooperation Organization",
+      "The CSTO, with forces from Russia, Belarus, Armenia, Tajikistan and Kyrgyzstan",
+      "The Eurasian Economic Union"
+     ],
+     "answer": "C",
+     "why": "The article states that CSTO forces from Russia, Belarus, Armenia, Tajikistan and Kyrgyzstan began deploying on 6 January 2022 after Tokayev requested help, and that this helped him consolidate power."
+    },
+    {
+     "n": 22,
+     "topic": "T10",
+     "type": "Matching",
+     "q": "Matching. Match each actor to the article's claim: 1. EU; 2. US.",
+     "options": [
+      "1 - first Western state to recognise independence; 2 - 49% of trade and investment",
+      "1 - supplies 49% of investment but almost no trade; 2 - the main security guarantor through NATO",
+      "1 - the first state to recognise independence; 2 - supplies most of Kazakhstan's grain",
+      "1 - 49% of trade and 49% of investment; 2 - first Western state to recognise independence"
+     ],
+     "answer": "D",
+     "why": "The article reports that the EU takes 49 percent of Kazakhstan's trade and supplies 49 percent of its investment, while the United States was the first Western state to recognise Kazakh independence."
+    },
+    {
+     "n": 23,
+     "topic": "T10",
+     "type": "MCQ",
+     "q": "Multiple choice. Which diplomatic record does the article attribute to Kazakhstan?",
+     "options": [
+      "Initiating CICA, chairing the OSCE in 2010 and holding a non-permanent UN Security Council seat in 2017-2018",
+      "Founding the CSTO and leading the EEU",
+      "Chairing NATO in 2010 and joining the UN Security Council permanently",
+      "Hosting the P5+1 talks in Moscow and mediating between China and India"
+     ],
+     "answer": "A",
+     "why": "The article lists CICA as a Kazakh initiative, the 2010 OSCE chairmanship as the flagship of multi-vectorism, and the 2017-2018 non-permanent UN Security Council seat, alongside mediation and forum-hosting."
+    },
+    {
+     "n": 24,
+     "topic": "T10",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. The article stresses that about ______ of exports are petroleum products and about ______ of the annual budget depends on raw materials.",
+     "options": [
+      "40% / 70%",
+      "70% / 40%",
+      "49% / 25%",
+      "25% / 49%"
+     ],
+     "answer": "B",
+     "why": "The authors write that 70 percent of exports are petroleum products and that 40 percent of the annual budget depends on raw materials, which reinforces the economic drivers of the policy."
+    },
+    {
+     "n": 25,
+     "topic": "T10",
+     "type": "True/False",
+     "q": "True/False. 'The 2018 Convention on the Legal Status of the Caspian Sea underpins cooperation on transport, energy and the environment and is also relevant to Iran.'",
+     "options": [
+      "False; it concerns only fishing rights between Russia and Kazakhstan.",
+      "False; it was signed in 1991 and is irrelevant to Iran.",
+      "True; the article links it to transport, energy, environment and Iran.",
+      "True; but the article says it applies only to the Kazakh and Russian sectors."
+     ],
+     "answer": "C",
+     "why": "The article describes the 2018 Convention as underpinning cooperation on transport, energy and the environment and notes that it is also relevant to Iran."
+    },
+    {
+     "n": 26,
+     "topic": "T10",
+     "type": "MCQ",
+     "q": "Multiple choice. What happened to the capital's name under Tokayev?",
+     "options": [
+      "It was renamed Astana in 2019 and has kept that name since.",
+      "It was renamed Almaty in 2019 and then Akmola in 2022.",
+      "It kept the name Astana throughout Tokayev's presidency.",
+      "It was renamed Nur-Sultan in 2019 and reverted to Astana on 17 September 2022."
+     ],
+     "answer": "D",
+     "why": "The article notes that after Nazarbayev resigned on 19 March 2019 the capital was renamed Nur-Sultan, and that it reverted to Astana on 17 September 2022."
+    },
+    {
+     "n": 27,
+     "topic": "T10",
+     "type": "Matching",
+     "q": "Matching. Match each critic or defender to their view of multi-vectorism: 1. Campi; 2. Lemon and Jardine.",
+     "options": [
+      "1 - may look like hedging or opportunism and undermine credibility; 2 - the most equitable model",
+      "1 - the most equitable model; 2 - may look like hedging and undermine credibility",
+      "1 - a rational response to globalisation; 2 - risky because it spreads effort too thin",
+      "1 - a strategy that preserved autonomy under revisionism; 2 - a risk-benefit ratio"
+     ],
+     "answer": "A",
+     "why": "The article groups Campi among the critics who argue multi-vectorism may look like hedging or opportunism and undermine credibility, while Lemon and Jardine defend it as the most equitable model."
+    },
+    {
+     "n": 28,
+     "topic": "T10",
+     "type": "MCQ",
+     "q": "Multiple choice. What did Duma deputy Vyacheslav Nikonov say in December 2020, and what followed?",
+     "options": [
+      "That Kazakhstan should join the CSTO; Kazakhstan agreed.",
+      "That northern Kazakhstan was 'a gift from Russia and the USSR'; Kazakhstan sent a diplomatic note and summoned the Russian ambassador.",
+      "That the Kazakh border was the longest in the world; the two states signed a border treaty.",
+      "That the EEU was harmful to Russia; Kazakhstan withdrew from it."
+     ],
+     "answer": "B",
+     "why": "The article records that on 10 December 2020 Nikonov called northern Kazakhstan 'a gift from Russia and the USSR', prompting a diplomatic note and the summoning of the Russian ambassador."
+    },
+    {
+     "n": 29,
+     "topic": "GRP",
+     "type": "MCQ",
+     "q": "Multiple choice. What is the required format of the Group Research Project defence?",
+     "options": [
+      "A 20-minute written exam followed by a museum report",
+      "A 5-minute pitch with no questions",
+      "A 10-minute presentation followed by 5 minutes of Q&A, in groups of four",
+      "A 30-minute debate between two groups"
+     ],
+     "answer": "C",
+     "why": "The GRP Assignment Guide specifies groups of four students, a 10-minute presentation and 5 minutes of Q&A, with the final defence worth 30 percent of the total grade."
+    },
+    {
+     "n": 30,
+     "topic": "GRP",
+     "type": "True/False",
+     "q": "True/False. 'The GRP requires two secondary sources that address the same phenomenon but reach different conclusions, plus a museum artifact or an approved primary source.'",
+     "options": [
+      "True; the guide asks groups to analyse why the scholars disagree and to connect their arguments to an artifact.",
+      "False; the two sources may be on unrelated topics.",
+      "True; but popular non-scholarly sources are acceptable substitutes.",
+      "False; no primary source or artifact is required."
+     ],
+     "answer": "A",
+     "why": "The guide asks each group to read two secondary sources on the same phenomenon that reach different conclusions, to explain why the scholars disagree, and to bring the analysis into dialogue with an artifact from the National Museum or an approved printed primary source."
+    },
+    {
+     "n": 31,
+     "topic": "GRP",
+     "type": "MCQ",
+     "q": "Multiple choice. Which evidence does Steven Sabol use to reconstruct the Kenesary revolt?",
+     "options": [
+      "Only Soviet textbooks and Kenesary's son's account",
+      "Tsarist observers, Kenesary's correspondence in the Central State Archive of Kazakhstan, oral epics and a participant memoir, with conflicting troop estimates",
+      "Chinese dynastic records and archaeological excavations",
+      "Kazakh-language court records from the biy courts alone"
+     ],
+     "answer": "B",
+     "why": "Sabol draws on tsarist-era observers, Kenesary's correspondence in the Central State Archive of Kazakhstan, oral epics by aqyndar, a participant's 1848 memoir and Kenesary's son's 1889 account; troop estimates range from about 500 to over 20,000."
+    },
+    {
+     "n": 32,
+     "topic": "GRP",
+     "type": "Matching",
+     "q": "Matching. Match each scholar to a claim from the paired readings: 1. Sabol; 2. Uyama.",
+     "options": [
+      "1 - the 1916 revolt lacked common leaders; 2 - post-1991 memory reflects present imperatives",
+      "1 - Alash sought independence; 2 - Kenesary was a national-liberation leader",
+      "1 - oral epics prove Kenesary's national programme; 2 - Alash was a mass revolt",
+      "1 - memories are subjective constructions, so post-1991 celebration says more about present imperatives; 2 - the Alash movement was the more coherent state-building project, seeking autonomy rather than independence"
+     ],
+     "answer": "D",
+     "why": "Sabol argues that national memories are 'representations and constructions that are subjective not objective', so the post-1991 celebration of Kenesary reflects current social and political imperatives. Uyama concludes that Alash was the more coherent state-building project, Western-oriented and seeking Qazaq autonomy within a democratic federal Russian republic."
+    },
+    {
+     "n": 33,
+     "topic": "GRP",
+     "type": "MCQ",
+     "q": "Multiple choice. How does Tomohiko Uyama characterise the 1916 revolt?",
+     "options": [
+      "As a classic anti-colonial uprising explained entirely by long-term oppression",
+      "As a coordinated proto-national revolution with common leaders and aims",
+      "As not a coordinated state-building movement: it lacked common leaders and shared aims, and the hasty, legally dubious ukase, rumour and the absence of Russian citizenship mattered",
+      "As a movement led by the Alash intellectuals from the start"
+     ],
+     "answer": "C",
+     "why": "Uyama argues the revolt was produced by colonial policy plus the careless, legally dubious issuance of the 25 June 1916 ukase, rumour and the absence of any sense of Russian citizenship; it had no common leaders or shared conscious aims, and the locally elected 'khanates' were amorphous."
+    },
+    {
+     "n": 34,
+     "topic": "GRP",
+     "type": "True/False",
+     "q": "True/False. 'Uyama concludes that Islam served as an ideology of resistance but not of state-building in either the 1916 revolt or the Alash movement.'",
+     "options": [
+      "True; he adds that no rebel leader explicitly called for an Islamic state.",
+      "False; he says Islam was the central state-building ideology of Alash.",
+      "True; but he says the 1916 revolt was led by mullahs seeking an Islamic state.",
+      "False; he says Alash rejected any role for mullahs in family life."
+     ],
+     "answer": "A",
+     "why": "Uyama's conclusion is exactly that Islam served as an ideology of resistance but not of state-building in either movement; he notes that no rebel leader explicitly called for an Islamic state, and the Alash programme left marriage and funerals to mullahs within a secular state."
+    },
+    {
+     "n": 35,
+     "topic": "GRP",
+     "type": "Odd one out",
+     "q": "Odd one out. Three of these are findings of Uyama on the 1916 revolt; which one is NOT?",
+     "options": [
+      "The hasty, legally dubious issuance of the ukase mattered.",
+      "The revolt was a coordinated movement with common leaders and a shared programme.",
+      "Torghay was exceptional in scale, preparation and duration.",
+      "Elected khans often came from single tribes or volosts rather than from Chingizid prestige across tribes."
+     ],
+     "answer": "B",
+     "why": "Uyama explicitly argues the revolt was not a coordinated state-building movement: it lacked common leaders and shared aims. The other statements are his: he treats the ukase's making and enforcement as decisive, calls Torghay a quasi-state exception, and shows khans were elected by single tribes or volosts, sometimes without Chingizid descent."
+    },
+    {
+     "n": 36,
+     "topic": "GRP",
+     "type": "True/False",
+     "q": "True/False. 'Michaela Pohl argues that the Virgin Lands investments which Sovietologists dismissed as wasteful in fact transformed millions of lives.'",
+     "options": [
+      "False; she agrees the investment was simply wasted.",
+      "False; she says the Virgin Lands had no social effects.",
+      "True; but she says the transformation was purely demographic aggression.",
+      "True; she treats the campaign as a contradictory but lasting social reform that rehabilitated an exile region."
+     ],
+     "answer": "D",
+     "why": "Pohl argues that seen from the periphery the Virgin Lands were 'one of Khrushchev's most successful and lasting social reforms', part of de-Stalinization and the rehabilitation of a region of exiles, even though the results were contradictory and often violent."
+    },
+    {
+     "n": 37,
+     "topic": "GRP",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. Pohl draws on Soviet archives and about ______ oral-history interviews conducted in the ______ region in 1994 and 1996.",
+     "options": [
+      "135 / Akmola",
+      "50 / Semipalatinsk",
+      "50 / Akmola",
+      "120 / Tselinograd"
+     ],
+     "answer": "C",
+     "why": "Pohl's evidence combines Soviet archives with about 50 life-history interviews in the Akmola region in 1994 and 1996; the 135 figure belongs to the violent crowd incidents she counted in 1954-57."
+    },
+    {
+     "n": 38,
+     "topic": "GRP",
+     "type": "Fill in the blanks",
+     "q": "Fill in the blanks. Wojnowski argues that de-Stalinization made little progress in Kazakhstan because the imagined Soviet community failed to resonate, shaped by the limited reach of ______, the weakness of ______ in the provinces and deep social and ethnic fragmentation.",
+     "options": [
+      "utopian ideas / Soviet structures",
+      "the Kazakh language / Russian archives",
+      "market reforms / Party cells",
+      "Islamic law / nomadic traditions"
+     ],
+     "answer": "A",
+     "why": "Wojnowski's thesis is that the imagined Soviet community united around overcoming Stalinism failed to resonate because of 'the limited reach of utopian ideas, the weakness of Soviet structures in the provinces, and deep social and ethnic fragmentation'."
+    },
+    {
+     "n": 39,
+     "topic": "GRP",
+     "type": "Matching",
+     "q": "Matching. Pohl and Wojnowski both study the post-1953 Soviet era. Match each scholar to the emphasis that best explains their different assessments: 1. Pohl; 2. Wojnowski.",
+     "options": [
+      "1 - failure of Soviet identity building; 2 - Virgin Lands as social reform",
+      "1 - 1956 Secret Speech reactions; 2 - oral history of Akmola",
+      "1 - the famine of 1931-33; 2 - collectivisation",
+      "1 - long-run social transformation in the Virgin Lands, using archives and oral history; 2 - the weak resonance of de-Stalinization in 1956 Party records and letters"
+     ],
+     "answer": "D",
+     "why": "Pohl reads the Virgin Lands through ethnic relations, everyday life and oral testimony and stresses their socially transformative side, while Wojnowski reads Party transcripts, agitators' reports and citizens' letters about the Secret Speech and concludes that Soviet identity-building failed. Their disagreement follows from different questions, periods and evidence rather than from contradictory facts."
+    },
+    {
+     "n": 40,
+     "topic": "GRP",
+     "type": "True/False",
+     "q": "True/False. 'Pianciola argues that the 1930-33 Kazakh famine was primarily caused by forced sedentarization.'",
+     "options": [
+      "True; he calls sedentarization the decisive factor.",
+      "True; he blames Goloshchekin's local excesses.",
+      "False; he says the famine was a deliberate genocide of Qazaqs.",
+      "False; he calls sedentarization 'not a direct significant factor' and locates responsibility in Kremlin meat-procurement decisions, arguing Qazaqs were knowingly sacrificed but not exterminated."
+     ],
+     "answer": "D",
+     "why": "Pianciola argues that Moscow's July 1930 decision to make Kazakhstan a strategic meat reserve led to the requisition of an unsustainable share of livestock, which fed Moscow and Leningrad. He rejects both the modernization explanation and genocidal intent, calling sedentarization 'not a direct significant factor' while describing a conscious sacrifice within the Stalinist hierarchy of consumption."
+    }
+   ]
+  }
+ ]
+}

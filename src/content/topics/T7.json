@@ -1,0 +1,478 @@
+{
+  "id": "T7",
+  "title": "Soviet Modernisation: Turksib, Nativization and the Great Famine, 1926-1940",
+  "period": "1926-1940, with background from 1914-1922",
+  "overview": "Under Stalin's First Five-Year Plan the Soviet state built the Turkestano-Siberian Railroad (Turksib, 1926-31) while pursuing korenizatsiia, a programme for creating Kazakh cadres, language and institutions, which Matt Payne reads as the Soviet state being at once the maker and breaker of the Kazakh nation. In the same years grain and meat procurement, collectivisation, dekulakisation and settlement destroyed the nomadic economy, and Niccolò Pianciola argues that Moscow's July 1930 decision to make Kazakhstan the USSR's strategic meat reserve turned an existing regional famine into the largest mass-death event in Central Asian history. Roughly 1.5 million Qazaqs died (about a third of the population) and 28-35 million head of livestock were lost, while meat from Kazakhstan fed Moscow and Leningrad. The 'Great Break' also brought the Sergiopol' pogrom's prosecution as state treason, purges of old specialists, and the cutting of the Kazakh hiring quota from 50 to 30 percent. The two readings disagree about responsibility (Goloshchekin or the Kremlin), intent (sacrifice or genocide) and the role of sedentarization, but agree that the nomadic basis of Kazakh life was destroyed in the early 1930s.",
+  "mustKnow": [
+    "The Turksib was built from December 1926 to January 1931 between Novosibirsk and Tashkent, with 1,440 km of roadbed and upward of thirty thousand workers.",
+    "On 31 December 1928 about four hundred Russian workers beat every Kazakh they could find at Sergiopol', including coworkers, and the state tried the violence as state treason rather than as interpersonal violence.",
+    "Narkomput' first proposed importing 75 percent of workers from European Russia (25 percent 'local', not native), a 50 percent native quota was signed in early 1928, and the quota was cut to a monitored 30 percent for 1929.",
+    "The Kazakh quota was rarely met: the share hovered between a quarter and a third (27 percent of workers at best in spring 1930), and in June 1929 Kazakh turnover was 34.2 percent against 18.7 percent for Europeans.",
+    "Payne argues that given the same tools and time to learn, Kazakh navvies had comparable output (some gangs exceeded European productivity), so the gap lay in discrimination, segregation and pay: Russians earned roughly three times Kazakhs.",
+    "By 1934 Kazakhs were 64 percent of coal miners, 74 percent of oil workers and 82 percent of leather workers, and by 1936 they were 41 percent of industrial workers against just over 35 percent of the republic's population.",
+    "Pianciola argues that a Politburo resolution of 15 July 1930 on 'nomadic regions' made Kazakhstan the strategic Soviet meat reserve, ordering 475,000 cattle for Moscow and Leningrad, 100,000 of them from Kazakhstan, and meat for 'no more than 14 million people'.",
+    "Kazakhstan held 11.9 percent of Soviet livestock in June 1930, but its 1930-31 meat quota was 493,500 tonnes, 18.4 percent of the plan, against Ukraine's 16.2 percent.",
+    "In 1931 half of all meat and livestock entering the RSFSR came from Kazakhstan, supplying 53.9 percent of meat entering Moscow and Moscow oblast' in February-March 1931 and 43.3 percent for Leningrad.",
+    "Livestock fell from 20.36 million head in June 1930 to 8.85 million in June 1931 (a 56.5 percent fall on official figures), and 28-35 million head were lost over the famine years.",
+    "Estimates of the toll differ: about 1.15-1.5 million Qazaq dead (roughly a third), 1.84 million total demographic losses including emigration, 1.75 million Kazakh dead cited by Payne, 2.5 million in Izvestiia (1991), and Olcott's 3.3 million dead plus 1.2 million exiled without a source.",
+    "Pianciola rejects genocidal intent but argues that the Politburo knowingly continued lethal procurement after the consequences were clear, and places responsibility 'entirely with decisions taken in the Kremlin' rather than with Goloshchekin."
+  ],
+  "timeline": [
+    {
+      "date": "1914-1922",
+      "event": "The 'continuum of crisis' in Kazakhstan: wartime requisitions, the 1916 revolt and its suppression, civil war, the 1918 Semirech'e famine and the 1921-22 famine."
+    },
+    {
+      "date": "1916",
+      "event": "The Central Asian revolt against wartime conscription and its violent suppression, one element in the later famine's medium-term causes."
+    },
+    {
+      "date": "1920-1926",
+      "event": "About 700,000 population losses in Kazakhstan and only incomplete recovery under NEP."
+    },
+    {
+      "date": "1921-1922",
+      "event": "Kazakhstan is the main site of Bolshevik de-colonization of Slavic settlers; famine strikes the region."
+    },
+    {
+      "date": "1924-1925",
+      "event": "Under NEP only 18 percent of cattle reaching Leningrad came from Kazakhstan and the North Caucasus together, so Kazakhstan was not yet the capitals' main meat supplier."
+    },
+    {
+      "date": "December 1926 - January 1931",
+      "event": "Construction of the Turksib from Novosibirsk to Tashkent, 1,440 km of roadbed, employing upward of thirty thousand workers."
+    },
+    {
+      "date": "Winter 1927-1928",
+      "event": "Forced grain procurement begins; in December 1927, 5,078 of 9,653 workers registered at labour exchanges were Kazakh, with nomads given the same priority as Red Army veterans and union members."
+    },
+    {
+      "date": "1928",
+      "event": "Grain quotas are imposed on a net grain-consuming population; the 50 percent native hiring quota is signed; Narkomput' plans 25,000 workers, of whom 12,500 would be Kazakh."
+    },
+    {
+      "date": "31 December 1928",
+      "event": "The Sergiopol' pogrom: more than four hundred Russian workers riot, sack OGPU headquarters and besiege party offices; more than fifty Kazakhs are seriously beaten and none die."
+    },
+    {
+      "date": "1928-1929",
+      "event": "The 'Great Break': rapid industrialisation, collectivisation, class war and purges; the Shakhty affair removes old specialists in favour of 'Red engineers'."
+    },
+    {
+      "date": "1929",
+      "event": "The Kazakh quota is cut to 30 percent and monitored; collectivisation and total sedentarization are launched from 1930; the August 1928 Northern Construction workforce was 26.1 percent Kazakh."
+    },
+    {
+      "date": "15 July 1930",
+      "event": "The Politburo resolution on 'nomadic regions' sets meat quotas for the capitals with Kazakhstan as the focal point: 475,000 cattle, 100,000 from Kazakhstan, meat for no more than 14 million people."
+    },
+    {
+      "date": "1930-1933",
+      "event": "The Great Famine: deaths begin in some regions in 1930 and peak in 1931-33; in 1930 the OGPU records nearly 110,000 starving people."
+    },
+    {
+      "date": "June 1931",
+      "event": "Official livestock figures fall to 8.85 million head, down 56.5 percent from 20.36 million in June 1930; by end-1931 only 6.2 million and by end-1932 5.2 million."
+    },
+    {
+      "date": "1931-1932",
+      "event": "The grain quota falls from 85 to 53.88 million pud, 40.4 million are collected, and the 1932 plan of 43 million is over-fulfilled with 45.3 million."
+    },
+    {
+      "date": "1931-1934",
+      "event": "Turksib courses and apprenticeships produce 8,200 skilled workers, 4,500 of them Kazakh."
+    },
+    {
+      "date": "1933-1940",
+      "event": "Post-famine resettlement of destitute survivors, the period in which real sedentarization takes place."
+    },
+    {
+      "date": "1940",
+      "event": "The Turksib employs 79 Kazakh locomotive engineers, 123 assistant engineers and nearly two hundred train schedulers."
+    }
+  ],
+  "people": [
+    {
+      "name": "F. I. Goloshchekin",
+      "role": "Kazakh Party secretary described by Payne as 'notoriously anti-Kazakh' yet a fighter against Great Power chauvinism on the Turksib; Pianciola quotes his 'dying aul' rhetoric as discourse and rejects blaming him for the famine, noting the Kremlin later scapegoated him for 'gigantism' it had planned."
+    },
+    {
+      "name": "T. R. Ryskulov (Rysqulov)",
+      "role": "Leading Kazakh Communist and 'National Communist' who headed the Committee to Aid Construction and lobbied for the Turksib quota; he argued backward nations could be led to socialism without long capitalist development, told Stalin the 1928 herd was 32 million rather than 40 million, and admitted in April 1930 that quotas had been fulfilled 'neither in extent nor quality'."
+    },
+    {
+      "name": "Vladimir Shatov",
+      "role": "Head of Turksib construction, who echoed the civilising mission, demanded an end to 'last in, first out', and called for purges of 'wreckers' after the Sergiopol' riot."
+    },
+    {
+      "name": "I. N. Borisov",
+      "role": "Turksib manager who claimed Kazakh navvies produced 'a fifth' of a good Russian worker's output, a claim Payne tests against output under equal tools and training."
+    },
+    {
+      "name": "Gol'dman",
+      "role": "Section chief who said 'A proletariat will never arise from such as them', and who was dismissed and charged as a counterrevolutionary after the pogrom."
+    },
+    {
+      "name": "Mukhtar Kaptagaev",
+      "role": "Kazakh who rose from illiterate shepherd to Stakhanovite and Supreme Soviet delegate, cited by Payne as evidence of long-term cadre creation."
+    },
+    {
+      "name": "Dzhumagali Omarov",
+      "role": "The Turksib's first Kazakh director."
+    },
+    {
+      "name": "Tansyk and Uruspek Amangel'dinov",
+      "role": "Workers whose trajectories illustrate how young, impoverished, herdless jataki used the Turksib for social mobility."
+    },
+    {
+      "name": "Anastas Mikoyan",
+      "role": "Politburo envoy sent to Kazakhstan in early 1931 who called the republic's attempt to hold animals back ('perederzhka') 'a clear act of sabotage'."
+    },
+    {
+      "name": "Uraz Isaev",
+      "role": "Kazakh leader whose reports, alongside Rysqulov's, reached the Kremlin directly during the famine."
+    },
+    {
+      "name": "Fedorovich",
+      "role": "Observer quoted by Payne: the former nomads 'worked just like automatons'."
+    },
+    {
+      "name": "Dobzhansky",
+      "role": "Leader of a 1927-28 expedition whose findings called official livestock data inflated and the animals poorer than before 1914."
+    },
+    {
+      "name": "Elena Osokina",
+      "role": "Historian whose concept of the 'hierarchy of consumption' (and 'hierarchy of poverty') Pianciola adapts to explain who was fed and who was left to die."
+    },
+    {
+      "name": "Talas Omarbekov",
+      "role": "Historian (1948-2021) whose 1997 monograph on meat and livestock exports during the famine Pianciola's article complements and qualifies; the article is dedicated to him."
+    },
+    {
+      "name": "Sarah Cameron, Robert Kindler and Sultan Akimbekov",
+      "role": "Scholars whose 'modernization' explanation of the famine Pianciola argues against."
+    },
+    {
+      "name": "Davies and Wheatcroft",
+      "role": "Historians whose estimate of about 1.5 million total famine victims in Kazakhstan Pianciola cites."
+    },
+    {
+      "name": "Aubakirova and Alekseenko",
+      "role": "Researchers who estimate 1,839,400 demographic losses, roughly 47 percent of Qazaqs in the republic in 1930."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Korenizatsiia (nativization)",
+      "def": "The Soviet programme of building titular nations, cultures, languages, cadres and institutions inside a politically and economically unitary state; in industry it worked as affirmative action through quotas, training mandates and intervention against chauvinism."
+    },
+    {
+      "term": "Affirmative action empire",
+      "def": "Terry Martin's term for a state that sponsored ethnic particularism while suppressing nationalism, which historians such as Payne apply to the USSR of the 1920s."
+    },
+    {
+      "term": "Proletarianization",
+      "def": "The process of turning nomads into wage workers with 'production habits' and class consciousness, the goal invoked for the Turksib."
+    },
+    {
+      "term": "The Great Break",
+      "def": "The 1928-29 turn to rapid industrialisation, collectivisation, class war and purges, which produced both the Turksib quota drive and the assault on the Kazakh aul."
+    },
+    {
+      "term": "Conscious workers",
+      "def": "Activists and shock workers who identified with the regime, took unpopular causes and mentored Kazakhs in skills, Russian and proletarian comportment, while often aiming at assimilation."
+    },
+    {
+      "term": "Samotyok ('self-flow')",
+      "def": "Unrecruited workers who flooded the Turksib railheads in search of jobs, mostly European cadre workers amid unemployment."
+    },
+    {
+      "term": "Class-based Russification",
+      "def": "Payne's phrase for assimilation transmitted through the definition of the 'proletarian' and of worker norms, so Russification 'came in the back door of class' rather than through overt ethnic policy."
+    },
+    {
+      "term": "Jataki",
+      "def": "Poor, herdless Kazakhs, the main recruits to the Turksib, for whom wage work offered social mobility."
+    },
+    {
+      "term": "National Communists",
+      "def": "Kazakh Communist intellectuals such as T. R. Ryskulov who believed backward nations could be led to socialism without enduring a long stage of capitalist development."
+    },
+    {
+      "term": "NEP",
+      "def": "The New Economic Policy, whose incomplete recovery left Kazakhstan vulnerable; Payne notes the NEP closed-shop turf war sharpened European workers' sense of entitlement."
+    },
+    {
+      "term": "Collectivization",
+      "def": "The forced pooling of farms and herds launched from 1929-30; Pianciola calls it destructive and genuinely implemented, unlike sedentarization."
+    },
+    {
+      "term": "Dekulakization",
+      "def": "The campaign against 'kulaks' and wealthier peasants or herders, which Payne lists among the push factors that made Turksib wages and rations attractive."
+    },
+    {
+      "term": "Sedentarization",
+      "def": "The planned settling of nomads, ideologically central but, per Pianciola's archival evidence, administratively weak and largely unrealized until the 1933-40 resettlement of survivors; it was 'not a direct significant factor' in famine mortality."
+    },
+    {
+      "term": "Grain procurement (khlebzagotovka)",
+      "def": "Compulsory delivery quotas from 1928, modest in absolute terms compared with Ukraine but extractive for a net grain-consuming population, forcing herdsmen to sell livestock to buy grain."
+    },
+    {
+      "term": "Meat requisition (myasozagotovka)",
+      "def": "The 1930-32 meat and livestock plans run by Soiuzmiaso, including komplektovanie (stocking collective and state farms) as well as meat supply; Pianciola's central evidence."
+    },
+    {
+      "term": "Soiuzmiaso",
+      "def": "The Soviet agency running meat and livestock requisition and slaughter, whose Moscow archives underpin Pianciola's study."
+    },
+    {
+      "term": "Komplektovanie",
+      "def": "The stocking of collective and state farms with livestock, one face of the meat-requisition system beyond supplying meat."
+    },
+    {
+      "term": "Hierarchy of consumption",
+      "def": "Osokina's concept: rationing from December 1928 ranked consumers socially (workers first) and geographically (Moscow and Leningrad first); Pianciola adds the production dimension of supplying versus receiving regions, and notes that in famine years the hierarchy decided who was 'left to die'."
+    },
+    {
+      "term": "Gigantism",
+      "def": "The creation of oversized farms and artels, such as the May 1931 merger of 2,710 artels into 516 farms that would have concentrated 1.5 million Qazaq herdsmen; Moscow later blamed Goloshchekin for it."
+    },
+    {
+      "term": "Perederzhka",
+      "def": "The holding back of livestock by the republic's authorities, which Mikoyan condemned as sabotage."
+    },
+    {
+      "term": "Jüt",
+      "def": "Winter starvation of livestock; the readings note it appears only in the title of Valerii Mikhailov's popular chronicle (1990) and is not developed as an analytic category by Pianciola."
+    },
+    {
+      "term": "KazUNKhU",
+      "def": "The Kazakhstan statistical agency whose population data cannot separate death from out-migration and whose implied death figures Pianciola calls politically motivated undercounting."
+    },
+    {
+      "term": "Basmachi",
+      "def": "Central Asian armed resisters whose raids occurred during Turksib construction but never suspended it, one element of diffused Kazakh resistance."
+    },
+    {
+      "term": "Show trial",
+      "def": "The staged prosecution after Sergiopol' which produced one execution, two commuted death sentences, fourteen long solitary terms and one acquittal, and which framed the riot as state treason."
+    }
+  ],
+  "debates": [
+    {
+      "question": "Was the Qazaq catastrophe a generic result of Soviet 'modernization' or a specific Kremlin decision about meat?",
+      "sides": [
+        {
+          "who": "Sarah Cameron, Robert Kindler and Sultan Akimbekov",
+          "claim": "The famine is best explained by modernization: collectivization, sedentarization and the assault on nomadic life."
+        },
+        {
+          "who": "Niccolò Pianciola",
+          "claim": "All Soviet nomads faced those campaigns without comparable mortality; the July 1930 decision to make Kazakhstan the meat reserve, and the hierarchy of consumption that carried its livestock to Moscow and Leningrad, made the Qazaqs a sacrifice."
+        }
+      ],
+      "whyItMatters": "It decides whether the famine is just Stalinism applied to nomads or an imperial distributional choice specific to Kazakhstan's livestock, railways and size, and therefore whether 'modernization' language exonerates the decision-makers."
+    },
+    {
+      "question": "Who bears responsibility for the famine: Goloshchekin and the republic leadership, or the Kremlin?",
+      "sides": [
+        {
+          "who": "Popular literature (e.g., Mikhailov's jüt chronicle) and later Kremlin scapegoating",
+          "claim": "Goloshchekin's radicalism and 'gigantism' caused the catastrophe."
+        },
+        {
+          "who": "Pianciola",
+          "claim": "The quotas came from the Politburo, Mikoyan treated stock retention as sabotage, and Moscow later blamed the republic for a 'gigantism' it had planned; responsibility lies 'entirely with decisions taken in the Kremlin'."
+        }
+      ],
+      "whyItMatters": "It shifts the explanation from individual excesses to the centre's procurement policy, and it exposes how blame was redistributed after the fact."
+    },
+    {
+      "question": "Did the famine involve genocidal intent?",
+      "sides": [
+        {
+          "who": "Pianciola",
+          "claim": "It was not an 'anti-Qazaq' policy aiming at extermination, since pigs and European peasants' animals were requisitioned too; but once consequences were clear, continuing was conscious sacrifice and callous indifference."
+        },
+        {
+          "who": "Critics who read intent from the outcome (the scale and the knowledge in Moscow)",
+          "claim": "A policy that kept taking food after continuous reports, envoys and direct testimony is hard to separate from intent."
+        }
+      ],
+      "whyItMatters": "The distinction between sacrifice and genocide changes legal and moral judgements, but either way the evidence shows the Politburo knew and continued."
+    },
+    {
+      "question": "Was sedentarization a cause of the famine?",
+      "sides": [
+        {
+          "who": "Common assumption in accounts of nomad collectivization",
+          "claim": "Total sedentarization destroyed pastoral life and thus caused mass death."
+        },
+        {
+          "who": "Pianciola",
+          "claim": "It was a low-priority, poorly executed campaign, 'not a direct significant factor'; it mattered as justification and as an expectation shaping Kremlin assumptions."
+        }
+      ],
+      "whyItMatters": "It distinguishes implemented violence (meat and grain procurement) from ideological projects, and it prevents a comfortable 'modernization' narrative."
+    },
+    {
+      "question": "How should the famine dead be counted?",
+      "sides": [
+        {
+          "who": "Pianciola, Davies and Wheatcroft",
+          "claim": "About 1.5 million direct victims (1.15-1.5 million Qazaq dead, about a third), with a significant margin of uncertainty."
+        },
+        {
+          "who": "Aubakirova and Alekseenko",
+          "claim": "1,839,400 demographic losses, about 47 percent of Qazaqs in the republic in 1930, including emigration."
+        },
+        {
+          "who": "Olcott; Maksudov and Ellman; Izvestiia (1991); Payne",
+          "claim": "Estimates range from 1.3-1.5 million to 2.5 million, or Olcott's 3.3 million dead plus 1.2 million exiled (unsourced), and Payne cites 1.75 million Kazakh dead in 1931-33."
+        }
+      ],
+      "whyItMatters": "The range reflects whether one counts deaths or demographic losses and whether out-migration is separated from death (913,000 left in 1931, 453,000 in 1932, 228,000 returned), so quoting a single figure as fact is misleading."
+    },
+    {
+      "question": "Was korenizatsiia genuine affirmative action or a route to assimilation?",
+      "sides": [
+        {
+          "who": "Payne",
+          "claim": "It was real affirmative action that recruited and promoted Kazakhs, yet it defined the worker by Russian norms, so Russification came 'in the back door of class'."
+        },
+        {
+          "who": "Ryskulov and other National Communists",
+          "claim": "It was a development project that would bring culture and Soviet power to areas where Soviet power was doubtful."
+        },
+        {
+          "who": "European workers and managers",
+          "claim": "Quotas betrayed their status as the 'ruling class' and were economically irrational amid unemployment."
+        }
+      ],
+      "whyItMatters": "It shows that nationality policy cannot be judged one-sidedly: the same state protected Kazakhs with quotas and punished chauvinists while destroying the nomadic economy, and the terms of inclusion shaped later identity problems such as the mankurty concern."
+    }
+  ],
+  "seminarQA": [
+    {
+      "q": "Why does Payne open with the Sergiopol' pogrom, and what paradox does he build from it?",
+      "a": "He opens with the 31 December 1928 pogrom, when about four hundred Russian workers beat Kazakhs including coworkers, to show that the 'forge' of a Kazakh proletariat was resisted by the very workers it was meant to forge. The paradox is that the same state which ran quotas, training mandates and prosecutions of chauvinists also imposed settlement, collectivization and dekulakization with a 'nearly genocidal effect' on Kazakhs. This frames his question of whether the Soviet state was the maker or the breaker of the Kazakh nation."
+    },
+    {
+      "q": "How does Payne define nativization, and what does he add by stressing individual agency?",
+      "a": "Nativization (korenizatsiia) is the programme of building ethnically based nations, cultures, languages and cadres inside a politically and economically unitary state, even expecting Russians to learn titular languages; in industry it worked as affirmative action. Stressing agency, Payne insists Kazakhs were not passive objects: they could stay away from construction, and the programme depended on managers and European workers accepting Kazakh 'savages' as proletarians. Identity formation was thus an interaction among state, social formations and individuals, and communities are 'not only imagined but what is imaginable'."
+    },
+    {
+      "q": "Who supported turning the Turksib into 'the forge' of a Kazakh proletariat, and why does it matter that many of them were Kazakhs?",
+      "a": "Supporters included Kazakh intellectuals and officials, many of them National Communists around T. R. Ryskulov, who headed the Committee to Aid Construction, plus Kazakh cadres who wanted investment; leftists like Sadvokasov and rightists like Khodzhanov backed modernisation across factional lines. It matters because Moscow's cooptation had left continuity between the prerevolutionary intelligentsia and Soviet cadres, so the project had a genuine local constituency rather than being purely a Moscow design. Ryskulov argued the railroad would bring 'culture and Soviet power' to areas where talking of Soviet power was 'very dubious'."
+    },
+    {
+      "q": "What does the struggle over the Kazakh hiring quota reveal about how the Soviet state actually worked?",
+      "a": "It shows the state was not monolithic. Narkomput' first proposed importing 75 percent of workers from European Russia and hiring only 25 percent from the 'local' (not native) population, resisting on grounds of cost and efficiency, and it signed the 50 percent native quota in early 1928 only after Sovnarkom RSFSR ordered it. The quota came from lobbying and bargaining among republic, central and construction bodies, not from a single directive."
+    },
+    {
+      "q": "What were the three sources of resistance to nativization, and how does Payne test managers' claim that Kazakhs 'did not know how to work'?",
+      "a": "The three sources were Kazakh society (wells covered up, stakes stolen, carting withheld, rumours, auls fleeing), Turksib managers, mostly European 'bourgeois specialists', and European workers. Payne tests the claim by comparing output under equal tools and training: Kazakh gangs were comparable and sometimes more productive, and Fedorovich wrote that they 'worked just like automatons, these former nomads'. The documented differences lay in assignments, training, housing, segregated dining sheds and wages, not in inherent capacity."
+    },
+    {
+      "q": "Why did European workers turn on their Kazakh coworkers, and how does Payne explain high Kazakh turnover?",
+      "a": "European workers combined a sense of entitlement as the 'ruling class', sharpened by unemployment and the NEP closed-shop turf war, with chauvinism, so quotas looked like betrayal; in early 1928 about thirteen thousand unemployed Europeans were in Semipalatinsk, beatings of Kazakh jobseekers followed, and a spring 1928 'unemployment riot' and pogrom erupted. Payne explains Kazakh turnover (34.2 percent versus 18.7 percent for Europeans in June 1929) by discrimination, violence and an alien milieu, not by 'nomadic inclinations', noting Kazakhs had worked on railroads before; they 'voted with their feet'."
+    },
+    {
+      "q": "How did the state respond after Sergiopol', and what does that response reveal about Soviet nationalities policy during the 'Great Break'?",
+      "a": "The state treated the riot as state treason: a show trial yielded one execution, two commuted death sentences, fourteen long solitary terms and one acquittal, while officials blamed a 'colonial attitude' and 'subjective' deficiencies rather than samotyok or turnover. Shatov demanded purges of 'wreckers', the Shakhty affair replaced old specialists with 'Red engineers', unions gained power over managers (Gol'dman was dismissed and charged as a counterrevolutionary), the 1929 quota was cut to a monitored 30 percent, and recruiters were paid 1.50 rubles per Kazakh. It shows the Great Break on several fronts at once: class-war coercion enforced nativization while collectivization and dekulakization hit the nomads."
+    },
+    {
+      "q": "What role did the 'conscious workers' play, and why does Payne argue that Russification 'came in the back door of class'?",
+      "a": "Conscious workers were activists and shock workers who enforced integration in production and barracks, taught Kazakhs Russian, a trade and 'how to comport oneself as a proletarian', and through brigade-level mentoring trained about three thousand Kazakhs in craft skills by early 1931. Payne notes their condescension: the aim was assimilation, as in 'they will little by little come to eat pork with us'. Because the model worker was defined by Russian proletarian norms and language, mobility required assimilation, so Russification entered through the category of class."
+    },
+    {
+      "q": "How successful was nativization on the Turksib? Weigh the failed quota against the long-term outcomes.",
+      "a": "The quota largely failed: 30 percent was rarely reached, the share stayed around a quarter to a third, and Ryskulov admitted in April 1930 that decrees had been fulfilled 'neither in extent nor quality', because of the rush to finish and high turnover. Yet Kazakh cadres were created: 8,200 skilled workers trained in 1931-34, 4,500 of them Kazakh; Kazakhs were 22 percent of skilled workers within a year of opening and about a third of the labour force through the 1930s; by 1936 they were 41 percent of industrial workers; and by 1940 there were 79 Kazakh locomotive engineers. Payne calls this a short-term failure inside a long-term transformation: the Turksib was also 'the forge of Kazakhstan's nomenklatura'."
+    },
+    {
+      "q": "How does Payne resolve the 'maker or breaker' question, and what is his contribution to debates on Soviet nationalities policy and identity?",
+      "a": "Payne answers 'both': nativization created opportunities and a modern Kazakh elite, while collectivization, settlement and famine destroyed the nomadic basis and drove survivors into industry. His contribution is to restore individual agency and the notion of the 'imaginable' to a debate dominated by state intentions, and to link nativization to post-Soviet concerns about mankurty. He concludes that identity formed through interaction among state, social formations and individuals, and that after the famine 'the nomadic way of life sank into the realm of the unimaginable'."
+    },
+    {
+      "q": "What question does Pianciola set out to answer, and what exactly is his thesis?",
+      "a": "He asks why a famine already under way in 1930 became, in 1931, the largest mass-death event in Central Asian history and the only Soviet famine comparable to the Holodomor. His thesis: grain and livestock requisitions and collectivization began the famine, but a Moscow decision of July 1930 to make Kazakhstan the strategic meat reserve multiplied deaths, as from summer 1930 to summer 1932 the state took an unsustainable share of Qazaq livestock for Moscow and Leningrad. The Qazaqs were thus consciously sacrificed to an imperial hierarchy of consumption rather than merely 'modernized' into disaster; the key word is sacrifice, not extermination."
+    },
+    {
+      "q": "Why does Pianciola reject the 'modernization' explanation of the famine, and how does comparison with other Soviet nomads support him?",
+      "a": "All Soviet nomadic groups faced collectivization and sedentarization, but none suffered comparably: the Kyrgyz kept over 20 percent of their pre-collectivization livestock (more than double the Qazaqs' share) and fewer than 4 percent died (about 26,000), a proportion eight to ten times smaller, while Buryats lost people through repression and emigration without a significant famine. Since the campaigns were common, modernization cannot explain the magnitude. What was specific was Kazakhstan's place as a livestock supplier to the top of the consumption hierarchy, along with its size, two rail links with Russia and separate economic-region status."
+    },
+    {
+      "q": "Why does Pianciola say the famine exposes the 'imperial and neo-colonial features of Stalinism', and why were the Qazaqs targeted rather than other nomads?",
+      "a": "Stalinism was at once integrationist, nation-building ('nationalising') and imperial, able to target whole ethnic groups or 'sacrifice populations deemed less useful'; Kazakhstan's shift from a target of Bolshevik de-colonization of Slavic settlers in 1921-22 to a site of new agricultural colonization illustrates it. The Qazaqs were singled out because the republic was huge and economically separate, nomads were nearly half the population with no competing priority like cotton elsewhere in Central Asia, it held by far the largest livestock reserves among Soviet nomadic groups, and two railways made extraction easy."
+    },
+    {
+      "q": "How does Pianciola organize the famine's causes into long-, medium- and short-term factors, and how does this explain why mostly Qazaqs died?",
+      "a": "Long-term: the agro-pastoral system built by Tsarist colonization, in which Qazaq herdsmen depended far more on peasant grain than peasants depended on livestock. Medium-term: the 1914-22 'continuum of crisis' - wartime requisitions, the 1916 revolt and its suppression, civil war, the 1918 Semirech'e and 1921-22 famines - with about 700,000 losses in 1920-26 and incomplete NEP recovery. Short-term: forced procurement from winter 1927-28, collectivization and total sedentarization from 1930, and the July 1930 meat decision. Mostly Qazaqs died because grain procurement pushed net grain-consuming herdsmen below subsistence first, and with only 10.9 percent of the republic urban in 1931, and towns largely European, the famine was overwhelmingly rural and Qazaq."
+    },
+    {
+      "q": "What is Elena Osokina's 'hierarchy of consumption', and how does Pianciola adapt it for his own argument?",
+      "a": "Osokina's hierarchy is the rationing system begun in December 1928 for industrial centres, extended to urban bread (February 1929), meat (July 1929) and uniform norms (October 1929), which ranked consumers socially (workers first) and geographically (Moscow and Leningrad first). Pianciola adds a production dimension: the hierarchy also separated supplying regions from receiving ones, so Kazakhstan was not merely a low rung but a source for the top. In famine years her 'hierarchy of poverty' became the line between groups guaranteed survival and groups 'left to die'."
+    },
+    {
+      "q": "How does Pianciola reconstruct the July 1930 decision and the 1930-31 quotas, and how does he deal with unreliable Soviet livestock statistics?",
+      "a": "The 15 July 1930 Politburo resolution on 'nomadic regions' ordered 475,000 cattle to the capitals, 100,000 of them from Kazakhstan, meat for 'no more than 14 million people' (about 9 percent of the population), and a 1930-31 quota of 493,500 tonnes (18.4 percent) against Kazakhstan's 11.9 percent of Soviet livestock. He triangulates the statistics: the Statistical Office knew animals escaped fiscal counting and may have compensated upwards, Dobzhansky's expedition called the data inflated, and Rysqulov told Stalin the 1928 herd was 32 million, not the Party committee's 40 million. Soiuzmiaso's assumed carcass weights (230 kg cattle, 45 kg small livestock) were contradicted by Kazakh telegrams (171 and 37 kg), so the tonnage plan implied about five million animals, probably six."
+    },
+    {
+      "q": "What evidence shows that Qazaq livestock fed Moscow and Leningrad, and why does Pianciola insist that this was not an 'anti-Qazaq' policy and that the Kremlin, not Goloshchekin, was responsible?",
+      "a": "In 1931 half of all meat and livestock entering the RSFSR came from Kazakhstan: 53.9 percent of Moscow and Moscow oblast's imported meat in February-March 1931, 43.3 percent for Leningrad, and still 16.7 and 13.5 percent in the fourth quarter of 1932; he infers 33-40 percent of Moscow's 1931 meat intake was Qazaq. He denies an anti-Qazaq exterminationist policy because pigs (59 percent of those present) and European peasants' animals were taken too, and the policy answered the meat crisis created by collectivization. On responsibility he points to Politburo quotas, Mikoyan's charge of sabotage against stock retention, and Moscow's later scapegoating of Goloshchekin for 'gigantism' it had planned."
+    },
+    {
+      "q": "How do farm 'gigantism', the meat-packing industry, livestock imports and grain policy complicate a simple story of extraction?",
+      "a": "Partly the livestock was meant for a Kazakh-based meat industry and for rebuilding herds: 100 of 350 planned livestock sovkhozy were to be in Kazakhstan (41 by October 1931), and a May 1931 decree merging 2,710 artels into 516 farms would have concentrated 1.5 million Qazaq herdsmen. But the sovkhozy concentrated animals in fodderless, diseased conditions, procurement happened in the coldest months, imports were negligible (a plan for 30,000 cattle and 400,000 sheep from Xinjiang yielded 4,000 and 34,352), and grain kept flowing out (quota 85 to 53.88 million pud, 40.4 collected, 45.3 against a 43 million plan in 1932). The result was net extraction with enormous waste."
+    },
+    {
+      "q": "Why does Pianciola conclude that sedentarization was 'not a direct significant factor' in the famine, and yet still important? How does he handle the death toll?",
+      "a": "Archival evidence shows sedentarization was a low-priority campaign with endless delay and neglect, often only limiting seasonal movement, and the real sedentarization was the 1933-40 resettlement of survivors, so it does not explain mortality. It still mattered as a discourse justifying procurement, as an expectation shaping Kremlin assumptions, and as a way of framing death as 'progressive'. On the toll he uses KazUNKhU data with caveats: it cannot separate death from out-migration (913,000 left in 1931, 453,000 in 1932, 228,000 returned), its implied 0.5 million deaths are 'politically motivated undercounting', and he sets about 1.5 million direct Qazaq deaths beside 1.84 million demographic losses, acknowledging a significant margin of uncertainty."
+    },
+    {
+      "q": "In the conclusion, how does Pianciola weigh ideology, structure and intent, and what does the article add to the field?",
+      "a": "Ideology - the colonial gaze and Martin's hierarchy of 'backwardness' - is real but cannot carry the explanation, since most famine victims were Ukrainians not classed as backward; structure (agro-pastoral economy, railways, livestock scale) explains vulnerability; intent was a knowing decision to continue lethal procurement after consequences were known, not a plan of extermination. Four further factors shaped Politburo decisions: Kazakhstan's image as both grain producer and consumer, unrealistic capacity estimates, the expectation that sedentarization would transform the pastoral sector, and callous indifference. The article's contribution is to move explanation from modernization and Goloshchekin's excesses to Kremlin meat policy and the hierarchy of consumption, and to set the famine in a Soviet-wide comparative frame."
+    },
+    {
+      "q": "How do you understand korenizatsiia (nativization), why was it important, and how did it differ from practices of the Russian Empire?",
+      "a": "Payne defines korenizatsiia as the Soviet programme of building ethnically based nations, cultures, languages, cadres and institutions inside a politically and economically unitary state, even expecting Russians to learn titular languages; in industry it worked as affirmative action with quotas, training mandates and intervention against chauvinism. It mattered because it sponsored ethnic particularism while suppressing nationalism, which is Terry Martin's 'affirmative action empire'. It differed from imperial practice in that the tsarist state did not sponsor non-Russian languages and cadres this way, but Payne shows the same state also destroyed the nomadic economy, so korenizatsiia was neither purely cynical nor purely sincere."
+    },
+    {
+      "q": "How do you understand 'affirmative action', and why do some historians call the Soviet Union an 'affirmative action empire'?",
+      "a": "'Affirmative action' means preferential policies - quotas, reserved training places, political protection - for groups defined as disadvantaged; on the Turksib it meant hiring quotas, training mandates and punishment of chauvinists. Terry Martin's term 'affirmative action empire' captures a state that sponsored ethnic particularism and built national institutions while suppressing genuine nationalism and keeping the polity unitary. The 'empire' label fits because these policies came from a centre that also exercised coercive colonial power, as collectivisation and the famine in Kazakhstan show."
+    },
+    {
+      "q": "What is grain procurement (khlebzagotovka)?",
+      "a": "Grain procurement was the system of compulsory delivery quotas imposed from 1928, which Pianciola calls modest in absolute terms compared with Ukraine's but extractive for a net grain-consuming population. Because Qazaq herdsmen depended on peasant grain more than peasants depended on livestock, quotas forced them to sell animals to buy grain, and they were not reduced during the famine (37.8 million pud from the 1929 harvest, 40.7 million from 1930)."
+    },
+    {
+      "q": "What is collectivization, how is it different from sedentarization, and why did the Soviet Union call these policies modernization?",
+      "a": "Collectivization was the forced pooling of farms and herds into collective and state farms, launched in 1929-30, which Pianciola calls destructive and genuinely implemented. Sedentarization was the planned settling of nomads: ideologically central but administratively weak, often only limiting seasonal movement, with the real sedentarization coming in the 1933-40 resettlement of survivors, so Pianciola calls it 'not a direct significant factor' in famine mortality. The regime called this modernization because it presented the move from nomadism to wage labour and industry as progress, a framing Pianciola argues obscures the distributional decision that killed roughly a third of the Qazaqs."
+    },
+    {
+      "q": "What are meat requisitions (myasozagotovki)?",
+      "a": "Meat requisition was the 1930-32 system of meat and livestock plans run by the agency Soiuzmiaso, covering not only meat supply but komplektovanie, the stocking of collective and state farms with animals. It is Pianciola's central evidence: the 15 July 1930 Politburo resolution set a 1930-31 quota of 493,500 tonnes for Kazakhstan (18.4 percent of the plan) against its 11.9 percent share of Soviet livestock. Requisitions happened in the coldest months, when animals were weakest, contributing to the loss of 28-35 million head."
+    },
+    {
+      "q": "What is jüt (dzhuт)?",
+      "a": "Jüt is winter starvation of livestock, when animals cannot reach pasture through ice or snow. Pianciola does not develop it as an analytic category; in his article it appears only in the title of Valerii Mikhailov's popular chronicle Khronika velikogo dzuta (1990), which he cites as literature that blamed Goloshchekin. The official livestock collapse (20.36 million head in June 1930 to 8.85 million in June 1931) is attributed by Pianciola mainly to procurement, drives and fodderless giant farms rather than to jüt."
+    }
+  ],
+  "traps": [
+    "Do not say the famine was mainly caused by sedentarization: Pianciola calls it 'not a direct significant factor' (p. 261), however central it was ideologically.",
+    "Do not blame Goloshchekin alone: the quotas came from the Politburo, Mikoyan called stock retention sabotage, and Moscow later scapegoated the republic for 'gigantism' it had planned.",
+    "Do not label Pianciola a genocide theorist: he rejects an exterminationist 'anti-Qazaq' policy while arguing that the Qazaqs were consciously sacrificed and that lethal procurement continued knowingly.",
+    "Do not treat the 50 percent quota as a top-down decree: Narkomput' resisted it, the state was not monolithic, and the quota was cut to 30 percent after the Sergiopol' riot and restructuring.",
+    "Do not explain Kazakh turnover by 'nomadic inclinations': Payne stresses discrimination and violence, and notes Kazakhs had worked on railroads before.",
+    "Do not quote one death toll as settled fact: estimates run from about 1.15-1.5 million Qazaq deaths to 1.84 million demographic losses and higher, and official data cannot separate death from emigration.",
+    "Do not date the famine only to 1932-33: Pianciola shows deaths began in some regions in 1930, even though the article's title covers 1931-33.",
+    "Do not project later events onto these readings: their evidence stops with late-1930s industrial statistics and the 1933-40 resettlement, so they cannot be cited for the Great Terror's later mass purges or for Kazakhstan in the Second World War."
+  ],
+  "sources": [
+    "T7_payne_turksib.md",
+    "T7_pianciola_sacrificing_qazaqs.md",
+    "Topic 7 discussion seinar slides.pptx.txt",
+    "Seminar questions.docx.txt"
+  ]
+}

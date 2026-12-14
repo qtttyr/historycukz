@@ -1,0 +1,292 @@
+{
+  "id": "T2",
+  "title": "Turkic civilisation and the Great Steppe",
+  "period": "c. 350-1097 CE (core qaghanal era 552-840)",
+  "overview": "This topic traces Inner Asia from the post-Xiongnu successor states (Tabghach, the Asian Avars or Rouran, and the Hephthalites) to the rise of the Türks in 552, their split into eastern and western qaghanates, their subjection to Tang China, their revival under Ilterish and Bilge, and their replacement by the Uyghurs in 744. It presents the steppe not as a source of pure 'barbarian' invasions but as a zone where states were assembled from mixed materials: an Ashina ruling clan, Chinese colour-direction symbolism, a wolf-ancestor myth, Sogdian commercial advisers, and an ideology of heaven-granted fortune (qut) centred on the sacred Ötüken highlands. Pre-Islamic Turkic states are best understood as 'trade-tribute empires' that extracted tribute and also traded directly or patronised merchants among their subjects. Durable structures - bilateral east-west rule, appanages, lateral succession, contested succession - shaped later Turkic and Mongol states, while the recurring cycle of rapid rise and disintegration remained. The topic closes with the Khazars, the beginning of Islamisation in Central Asia (Qutayba ibn Muslim, Talas in 751), and Turkic diffusion westward to the Hungarians, Pechenegs and Kuman-Kipchaks.",
+  "mustKnow": [
+    "The first state bearing the name Türk was founded in 552 by Bumïn, who destroyed the Avar (Rouran) Empire after being refused an Avar bride.",
+    "Before 552, some 500 Ashina families worked as ironsmiths for the Rouran, and Chinese accounts place them in Gansu and Xinjiang before a fifth-century move to the Altai.",
+    "Ashina, the ruling clan, probably means 'blue' (kök), the colour of the East, and is likely Iranian in origin.",
+    "Türk legitimacy rested on qut (heaven-granted fortune), possession of the sacred Ötüken and Orkhon grounds, Ashina descent, and the redistribution of pastoral wealth, tribute and plunder.",
+    "The qaghan was 'heaven-like, heaven-conceived'; his blood could not be shed, so a doomed ruler was strangled with a silk cord.",
+    "The eastern qaghan was senior to the western qaghan; the empire was bilateral, and lateral (brother-to-brother) succession clashed with the claims of cousins.",
+    "Sogdians from Transoxania and Sogdia served the Türks as merchants, diplomats, scribes, officials and advisers, creating a 'Turko-Sogdian cultural complex' and a Pax Turcica.",
+    "Tang China subdued the eastern Türks by buying off Xieli, fostering Ashina feuds and exploiting snow, famine and Tiele rebellion; Xieli was captured in 630 and Taizong took the title Tian Kehan (Tengri Qaghan).",
+    "Ilterish (Elterish) restored the Türk Empire by 682 with the commander Tonyuquq, and the Orkhon inscriptions of Tonyuquq, Bilge and Kül Tegin blamed 'unwise kaghans' and Chinese 'sweet words' and silk for corruption.",
+    "The Uyghur qaghanate (744-840), a Toquz Oghuz confederation of eastern Tiele origin, built Ordubalik and converted to Manichaeism in 762 under Bögü Qaghan; the Kirghiz destroyed it in 840.",
+    "The Khazars (630-965) were the only western kaghanate between the Türks and the Mongols, and their ruling clan adopted Judaism in the late eighth or early ninth century.",
+    "At Talas in 751 the Muslims defeated the Chinese, after which Central Asia began entering the Islamic world."
+  ],
+  "timeline": [
+    {"date": "c. 350-370", "event": "Hunnic groups leave the Altai; the Huns cross the Volga around 370, setting off migrations that reshape post-Roman Europe."},
+    {"date": "386-534", "event": "Northern Wei (Tabghach/Tuoba) rules the Yellow River region, holding it, Xinjiang and part of the steppe by 439."},
+    {"date": "439", "event": "Some 500 Ashina families are recorded making iron for the Rouran."},
+    {"date": "453", "event": "Attila dies and the Hunnic confederation falls apart."},
+    {"date": "Mid-5th century", "event": "The Hephthal dynasty takes power, controlling Sogdia, much of Xinjiang and northern India."},
+    {"date": "Late 5th century", "event": "Xiao Wen-ti bans Tabghach language, names and dress at court, takes the name Yuan, moves the capital to Luoyang and promotes Buddhism."},
+    {"date": "5th century", "event": "Shelun takes the Xianbei title Qaghan ('emperor') among the Avars/Rouran."},
+    {"date": "520-552", "event": "Anagui rules the Avars amid Tiele unrest while the Wei splits east and west."},
+    {"date": "545-742", "event": "Chinese rulers send over seventy missions to Türk rulers, and the Türks over ninety in return, often for dynastic marriage."},
+    {"date": "546", "event": "Bumïn crushes a Tiele revolt."},
+    {"date": "551", "event": "Refused an Avar bride, Bumïn takes a Western Wei princess; the Avar royal house answers, 'You are my blacksmith.'"},
+    {"date": "552", "event": "Bumïn destroys the Avar Empire and takes the Qaghan title; Anagui kills himself."},
+    {"date": "553-555", "event": "Bumïn dies (553); by 555 the Avars are finished in the east."},
+    {"date": "557-563", "event": "Allied with Sasanid Iran, the Türks crush the Hephthalites and take Transoxiana and Sogdia."},
+    {"date": "568", "event": "A largely Sogdian embassy reaches Constantinople; Ishtemi swears the Avars will escape neither birds nor fish."},
+    {"date": "572-581", "event": "Taspar Kaghan converts to Buddhism."},
+    {"date": "576", "event": "Ishtemi (Sir Yabghu Qaghan) dies."},
+    {"date": "581-618", "event": "The Sui dynasty manipulates Ashina feuds with agents such as Zhengsun Sheng."},
+    {"date": "603", "event": "Tardu's attempt to unite east and west ends after a Tiele revolt, perhaps Sui-inspired."},
+    {"date": "618-630", "event": "Tong Yabghu restores western Türk power, reaching southern Afghanistan and aiding Byzantium's 628 victory over Iran; he is assassinated after harsh rule."},
+    {"date": "618-907", "event": "The Tang dynasty rules; Taizong reigns 626-649."},
+    {"date": "630", "event": "Xieli is captured; perhaps a million nomads surrender; Taizong accepts the title Tian Kehan (Tengri Qaghan). The Khazar kaghanate also begins (to 965)."},
+    {"date": "640", "event": "Tang conquers Kocho."},
+    {"date": "651", "event": "The Arabs take Iran, challenging western Türk Sogdia."},
+    {"date": "659", "event": "The western Türks submit to the Tang."},
+    {"date": "660s-670s", "event": "Tibetans push China from parts of the Tarim Basin."},
+    {"date": "682", "event": "Ilterish restores the Türk Empire, 'like a wolf' against sheep-like enemies."},
+    {"date": "691-716", "event": "Qapaghan reigns; he dies on a punitive campaign."},
+    {"date": "705-715", "event": "Qutayba ibn Muslim begins the Islamisation of Central Asia."},
+    {"date": "726", "event": "The Tonyuquq stele is set up: 'because Tengri gave me wisdom, I myself made him Qaghan.'"},
+    {"date": "734", "event": "Bilge Qaghan is poisoned by rivals."},
+    {"date": "742", "event": "The Basmïl, led by an Ashina branch, overthrow the Türks."},
+    {"date": "744", "event": "The Uighurs topple the Basmïl, ending the Second Türk Empire (682-745) and founding the Uyghur qaghanate (744-840)."},
+    {"date": "751", "event": "Muslim victory over the Chinese at the Talas River."},
+    {"date": "755-757", "event": "An Lushan's revolt; the Tang summons the Uighurs, who sack the capitals and extort silk for horses."},
+    {"date": "758-759", "event": "Princess Ningguo marries El Etmish (758) and escapes live burial in 759 by slashing her face in mourning."},
+    {"date": "759", "event": "A Uighur inscription boasts that the conquered Türks 'ceased to exist'."},
+    {"date": "762", "event": "Sogdian Manichaeans convert Bögü Qaghan; Ordubalik is built."},
+    {"date": "790s", "event": "Charlemagne destroys the European Avar state."},
+    {"date": "819-1005", "event": "The Samanids make Persian the prestige language of Islamic high culture as Central Asia grows more Turkic."},
+    {"date": "821-843", "event": "Princess Taihe goes to the steppe in 821 and returns only in 843."},
+    {"date": "839-842", "event": "Horse prices for the Tang triple."},
+    {"date": "840", "event": "The Kirghiz destroy the Uyghur qaghanate; Turkic tribes move west and Mongolia becomes Mongol country."},
+    {"date": "Late 10th century", "event": "Rus' allied with Oghuz tribes overwhelms the Khazars."},
+    {"date": "1097", "event": "A Kuman chief howls like a wolf, predicts victory and uses a feigned retreat against the Hungarians."}
+  ],
+  "people": [
+    {"name": "Bumïn (Bumin)", "role": "Türk founder; crushed the Tiele revolt in 546, was refused an Avar bride, took a Western Wei princess, destroyed the Avar Empire in 552 and took the Qaghan title; died 553, ruling the east."},
+    {"name": "Istemi (Ishtemi, Sir Yabghu Qaghan)", "role": "Bumïn's brother and western ruler (d. 576); bore a Sanskrit-derived title from Śrī ('fortunate') and possibly an Iranian one; allied with Sasanid Iran against the Hephthalites and led the 568 diplomacy with Byzantium."},
+    {"name": "Shelun", "role": "Avar/Rouran ruler of the fifth century, first to take the Qaghan title, of unknown origin."},
+    {"name": "Mugulü", "role": "Fourth-century Wei slave whom the Wei annals name as the Avar ruling house's ancestor; his name meant 'head has become bald'; fled to the steppe with about 100 desperados."},
+    {"name": "Juluhui", "role": "Mugulü's son; forged a people, accepted Wei overlordship and traded horse, cattle and fur tribute for market access."},
+    {"name": "Anagui", "role": "Avar ruler (520-552) who faced Tiele unrest and killed himself after the Türk conquest."},
+    {"name": "Xiao Wen-ti", "role": "Northern Wei emperor who banned Tabghach language, names and dress at court, took the name Yuan, moved the capital to Luoyang and promoted Buddhism."},
+    {"name": "Mani", "role": "Prophet (216-277) who saw himself as completing Zoroaster, Buddha and Jesus; his dualism opposed light to matter, with ascetic 'elect' and lay 'listeners'."},
+    {"name": "Tardu", "role": "Western qaghan who briefly united east and west until a Tiele revolt ended his bid in 603."},
+    {"name": "Tong Yabghu", "role": "Western qaghan (618-630) who restored western power and aided Byzantium in 628, but was assassinated after harsh rule."},
+    {"name": "Xieli", "role": "Eastern qaghan bought off and undermined by the Tang, captured in 630."},
+    {"name": "Taizong", "role": "Tang emperor (626-649) who accepted the title Tian Kehan in 630 and claimed he alone 'loved' the nomads, who followed him 'like a father or mother'; Findley calls him 'a veritable Chinese kaghan'."},
+    {"name": "Gaozong", "role": "Sickly Tang emperor (649-683), dominated by bureaucrats hostile to soldiers."},
+    {"name": "Tonyuquq (Tonyukuk)", "role": "Commander and counsellor who helped Ilterish restore the empire; his 726 stele records his boast that he made Ilterish Qaghan; dissuaded Bilge from building Buddhist and Taoist temples."},
+    {"name": "Ilterish (Elterish, Kutlugh)", "role": "Restored the Türk Empire by 682 from 700 men (he began with seventeen warriors), founding the Second Türk Empire (682-745)."},
+    {"name": "Bilge Qaghan", "role": "Ilterish's son; with Kül Tegin blamed Chinese 'sweet words' and silk for corruption; poisoned in 734."},
+    {"name": "Kül Tegin", "role": "Bilge's brother, whose Orkhon inscription is a key source."},
+    {"name": "Qapaghan", "role": "Second Türk qaghan (691-716), killed on a punitive campaign."},
+    {"name": "Bögü Qaghan", "role": "Uyghur ruler converted by Sogdian Manichaeans in 762."},
+    {"name": "An Lushan (Rokhshan)", "role": "Son of a Turkic father and Sogdian mother, symbol of the Turko-Sogdian complex; his 755 revolt made the Tang dependent on the Uighurs."},
+    {"name": "Qutayba ibn Muslim", "role": "Arab commander (705-715) with whom the Islamisation of Central Asia began."},
+    {"name": "Attila", "role": "Hun ruler (d. 453), described by Findley as 'more than a nuisance to the Romans, though at no time a real danger'."},
+    {"name": "Princess Ningguo", "role": "Tang bride married in 758; refused burial with her dead husband and slashed her face in mourning instead, successfully negotiating survival."},
+    {"name": "Princess Taihe", "role": "Tang bride sent in 821 who returned only in 843."},
+    {"name": "Xuanzang", "role": "Pilgrim visiting around 630 who described lavish silk and gold display and a protected deer preserve at Tong Yabghu's court."},
+    {"name": "Zhengsun Sheng", "role": "Sui agent used to deepen Ashina feuds."},
+    {"name": "Charlemagne", "role": "Destroyed the European Avar state in the late 790s."},
+    {"name": "al-Istakhri", "role": "Arab geographer whose report says Khazar kaghans were killed when their foretold years of rule ended."}
+  ],
+  "terms": [
+    {"term": "Qaghan (kaghan)", "def": "Steppe 'emperor'; the title was first used by Shelun and its origin is unknown."},
+    {"term": "Qut (kut)", "def": "Heaven-granted good fortune, mandate or life force to rule, held by the qaghan and shared by the royal clan; parallel to the Chinese 'son of heaven' idea."},
+    {"term": "Tengri", "def": "Heaven, the supreme Türk deity; the Tang title Tian Kehan equals Tengri Qaghan."},
+    {"term": "Ötüken", "def": "Sacred highlands (with the Orkhon grounds) whose possession confirmed a qaghan's legitimacy."},
+    {"term": "Umay", "def": "Fertility goddess, counterpart of the khatun, paired with Tengri."},
+    {"term": "Yol Tengri", "def": "Road or fate god, one of the two messenger gods in the state cult."},
+    {"term": "Khatun", "def": "Chief wife of the qaghan, mirroring Umay; she had to come from the Ashete clan."},
+    {"term": "Yabghu", "def": "Title just below qaghan, held by Ishtemi together with Śir (from Sanskrit Śrī, 'fortunate')."},
+    {"term": "Ashina", "def": "The ruling clan, probably Iranian for 'blue' (kök), the colour of the East; only an Ashina could be qaghan."},
+    {"term": "Böri", "def": "'Wolf', the ruler's retinue or bodyguard; probably an Iranian loanword, not a native Turkic word."},
+    {"term": "Törü", "def": "The law furnished by the qaghan, comparable to the later yasa."},
+    {"term": "El and bodun", "def": "Administrative organisation (el) and the tribal confederation (bodun, made of bod tribes and ogush clans)."},
+    {"term": "Trade-tribute empire", "def": "A steppe state that extracts tribute from sedentary neighbours and also trades or patronises merchants among its subjects, unlike the Xiongnu."},
+    {"term": "Sogdian symbiosis", "def": "Iranian merchants of Bukhara and Samarkand acting as traders, advisers, officials, architects and scribes whose script became the Türks'."},
+    {"term": "Pax Turcica", "def": "The cosmopolitan order of the Türk Empire, connecting Bukhara to Byzantium under Turkic military protection."},
+    {"term": "On Oq", "def": "'Ten Arrows', the two western Türk unions after 630."},
+    {"term": "Toquz Oghuz", "def": "'Nine related groups', the Uighur-led confederation of eastern Tiele origin."},
+    {"term": "Tiele", "def": "A sprawling Turkic union, ancestral to Uighur Toquz Oghuz identity."},
+    {"term": "Manichaeism", "def": "Dualist religion of light and matter with 'elect' clergy and lay 'listeners'; adopted by the Uighurs in 762."},
+    {"term": "Orkhon script", "def": "The Türkic 'runic' writing of the Orkhon stelae, descended (like Sogdian cursive) from Aramaic."},
+    {"term": "Appanage", "def": "Section of the realm granted to a prince, a source of both effective governance and rivalry."},
+    {"term": "Lateral succession", "def": "Power passing brother to brother rather than father to son; it united brothers but clashed with cousins and bred civil war."},
+    {"term": "Pseudo-Avars", "def": "Byzantine label for Avar-claiming migrants of disputed origin; whether the European Avars were genuine remnants remains controversial."},
+    {"term": "Rouran / Ruanruan", "def": "Chinese names for the Asian Avars, who called themselves Abar/Avar; 'Ruanruan' ('writhing insects') is a mocking sobriquet."}
+  ],
+  "debates": [
+    {
+      "question": "Was qut ideology borrowed from the Chinese Mandate of Heaven or shared?",
+      "sides": [
+        {"who": "Golden (one possibility)", "claim": "The resemblance to the Chinese 'son of heaven' idea may reflect borrowing."},
+        {"who": "Golden (another possibility)", "claim": "It may instead reflect a shared pool of steppe and Chinese ideas; he leaves the question open."},
+        {"who": "Seminar framing", "claim": "Students are asked explicitly to compare qut with the Chinese Mandate of Heaven rather than assume identity."}
+      ],
+      "whyItMatters": "It decides whether Türk sovereignty is an imitation of China or an independent Inner Asian concept, and it shapes how 'symbiosis' between steppe and sown world is understood."
+    },
+    {
+      "question": "Were the European Avars genuine Avar remnants or 'Pseudo-Avars'?",
+      "sides": [
+        {"who": "Golden", "claim": "Whether the European Avars were genuine remnants or Pseudo-Avars remains controversial."},
+        {"who": "Byzantine sources", "claim": "They label Avar-claiming migrants as 'Pseudo-Avars' because their origin was disputed."}
+      ],
+      "whyItMatters": "It affects the story of how Asia's steppe peoples entangled with Byzantium and Pannonia, and whether the Avar name is a political label or an ethnic fact."
+    },
+    {
+      "question": "What are the origins of the Türks and the Ashina?",
+      "sides": [
+        {"who": "Golden", "claim": "Little is really known; the Ashina name probably means 'blue' and the clan's antecedents are mixed."},
+        {"who": "Findley", "claim": "Turkic origins 'lead to a multiethnic and multilingual steppe milieu'; the word Türk became a political label, and even Ashina and böri are partly non-Turkic."},
+        {"who": "Chinese accounts", "claim": "They place the Ashina in Gansu and Xinjiang before a fifth-century move to the Altai as Avar ironsmiths."}
+      ],
+      "whyItMatters": "Nationalist readings treat the Türks as a pure ethnic essence, while the sources suggest a composite formation; the answer changes how 'Turkic' identity is defined."
+    },
+    {
+      "question": "How much does the she-wolf myth tell us about real Ashina genealogy?",
+      "sides": [
+        {"who": "Book of Zhou / Beishi / Zhoushu", "claim": "They record the tale of the mutilated boy fed by a she-wolf who bore ten sons in a cave near Turfan, each with a clan name."},
+        {"who": "Findley", "claim": "The myth is 'symbolically fecund' rather than historical: it is chronologically implausible and is better read as a political symbol; it is weak in the Türks' own inscriptions."},
+        {"who": "Golden", "claim": "The wolf legend comes through Chinese renderings, so it is better evidence of ideology than of genealogy."}
+      ],
+      "whyItMatters": "It tests whether origin myths should be used as sources for descent or for political identity, and it shows the dependence of steppe history on Chinese texts."
+    },
+    {
+      "question": "Is 'shamanism' the right label for pre-Islamic Türk religion?",
+      "sides": [
+        {"who": "Many scholars", "claim": "They still use the term 'shamanism' for the Türks' religious life."},
+        {"who": "Findley", "claim": "The label is misleading, because shamans were exceptional specialists; everyday religion centred on ancestral rites at the hearth, while the state cult stressed Tengri."}
+      ],
+      "whyItMatters": "The label flattens a complex religion into an exotic stereotype and obscures the political role of the qaghan as high priest."
+    },
+    {
+      "question": "Why did the Khazar elite adopt Judaism, and what became of Khazar Jewry?",
+      "sides": [
+        {"who": "Findley", "claim": "Judaism was a universal religion without political entanglement, a strategic choice like Buddhism or Manichaeism elsewhere."},
+        {"who": "Critics", "claim": "His functional explanation and his speculation that Khazar survivors fed into Russian Jewry are contested."}
+      ],
+      "whyItMatters": "Religion appears as a strategic choice for steppe rulers, and the question is a case study in how historians move from evidence to speculative explanation."
+    }
+  ],
+  "seminarQA": [
+    {
+      "q": "How did Bumïn turn the Türks from Rouran subjects into founders of an independent qaghanate, and why was the marriage dispute politically important?",
+      "a": "Bumïn first crushed a Tiele revolt in 546, showing that the Türks had become militarily indispensable. When he sought an Avar princess in 551 he was rejected, and the Avar ruler retorted that he was merely a blacksmith; he then took a Western Wei princess instead, secured backing and destroyed the Avar Empire in 552. The refusal turned a subordinate relationship into an open claim to sovereignty, and Bumïn took the Qaghan title soon after."
+    },
+    {
+      "q": "How was qaghanal authority legitimised?",
+      "a": "Legitimacy rested on qut, heaven-granted fortune, so that the qaghan was 'heaven-like, heaven-conceived' and the earthly counterpart of Tengri. It also required Ashina descent, possession of the sacred Ötüken and Orkhon grounds, the performance of ancestral and shamanic rites, the giving of law (törü), and the ability to feed, clothe and enrich followers through pastoral wealth, tribute, trade and plunder. A ruler was 'loved' only while redistribution continued."
+    },
+    {
+      "q": "Why was dual rule and lateral succession both effective and destabilising?",
+      "a": "Two brother-rulers embodied the empire's bilateral east-west structure, with the eastern qaghan senior, which let an enormous transcontinental realm be governed locally. Lateral succession passed power from brother to brother rather than father to son, uniting brothers but clashing with the claims of cousins. Impatient rivals turned these competing claims into throne wars, and the Tang exploited the feuds to intervene."
+    },
+    {
+      "q": "How did the Sogdians and the silk trade shape Türk foreign policy toward Iran and Byzantium?",
+      "a": "Sogdian merchants were the Türks' commercial partners, advisers, scribes and diplomats, with colonies reaching Inner Mongolia and China. Their interest in direct silk markets made the Türk-Sasanid alliance untenable, since the Sasanids were themselves silk middlemen, and pushed the Türks toward Byzantium. In 568 a largely Sogdian embassy reached Constantinople, and silk functioned as diplomatic currency and international money whose control legitimated sovereignty."
+    },
+    {
+      "q": "How did Chinese 'soft power' contribute to the fall of the First Türk Empire?",
+      "a": "The Sui and Tang used flattery, gifts, agents such as Zhengsun Sheng, and marriage diplomacy to deepen Ashina feuds and encourage rebellion. The Tang bought off the eastern qaghan Xieli, and severe snow, frost and famine undermined him further, so that he was captured in 630. Perhaps a million nomads surrendered and were settled on the frontier, and Taizong accepted the title Tian Kehan."
+    },
+    {
+      "q": "Why do the Orkhon inscriptions criticise nomads for falling for Chinese gifts and 'sweet words'?",
+      "a": "Bilge and Kül Tegin blamed corruption on Chinese 'sweet words' and silk, which drew the Türks away from their own customs and made them dependent. The inscriptions also blame 'unwise kaghans' and discord between begler (nobles) and bodun (the people) for collapse. Tonyuquq went further, dissuading Bilge from building Buddhist or Taoist temples because fixed structures threatened nomadic mobility and martial vigour: the capital was wherever the qaghan's cart stopped."
+    },
+    {
+      "q": "In what ways did the Uyghur Empire represent a new degree of 'civilisation' on the steppes?",
+      "a": "The Uighurs extracted so much silk and wealth from the Tang that they needed a fixed centre, Ordubalik, to store it and Sogdian administrators to manage it. In 762 Bögü Qaghan adopted Manichaeism, a universal religion that elevated the qaghan above local tribal traditions. This urban, literate, religiously cosmopolitan order differed sharply from the mobile Türk model - and its wealth and fixed sites made it vulnerable, as the Kirghiz destruction of 840 showed."
+    },
+    {
+      "q": "Were the Tang princesses sent to the steppe really tragic victims?",
+      "a": "Only partially. Chinese poetry depicts them as exiles ('a yurt for a room / kumiss is all'), but becoming a khatun offered power unavailable in China: steppe women managed the camp, owned property, intervened in state affairs to prevent wars and acted as diplomatic agents. Princess Ningguo, married in 758, refused burial with her dead husband in 759 and slashed her face in ritual mourning instead, thereby surviving; Princess Taihe went in 821 and returned only in 843."
+    },
+    {
+      "q": "What was the significance of Talas (751)?",
+      "a": "It was the Muslim victory over the Chinese, after which Central Asia began entering the Islamic world. Islamisation had begun with Qutayba ibn Muslim (705–715), and the Samanids (819–1005) then made Persian the prestige language of Islamic high culture while the region grew more Turkic. Findley notes it is the only named battle in this material."
+    },
+    {
+      "q": "How did the she-wolf and ironworking origin myths shape Türk political identity?",
+      "a": "The Chinese accounts make the Ashina a Xiongnu branch: all were killed except a boy with severed feet, whom a she-wolf fed and mated with, fleeing to a cave near Turfan to bear ten sons whose descendants became Rouran ironsmiths. In 439 some 500 Ashina families were recorded making iron for the Rouran, and the clan later moved to the Altai as subject smiths. The myth tied sovereignty to a charismatic clan with a Xiongnu heritage and a shamanic wolf ancestor; the ironworking tradition matches their recorded occupation, though the readings describe them as subject smiths rather than explaining any smith ideology."
+    },
+    {
+      "q": "Why is the imagery of the wolf and the smith so prevalent in Turkic political culture?",
+      "a": "Findley explains the wolf as ancestor and shamanic form, and suggests the böri ('wolf') retinue identified with the predatory pack more than ordinary tribesmen did, which would explain contradictory evidence and why the myth is weak in the Türks' own inscriptions. The smith imagery matches the recorded Ashina position as Rouran ironsmiths. The readings do not develop a separate ideology of the smith, so the claim that the smith ranked second only to the shaman comes from the seminar slide rather than from these texts."
+    },
+    {
+      "q": "Did the she-wolf myth apply to all Türks uniformly?",
+      "a": "No. Findley notes there are three Türk origin myths and suggests the wolf myth may have belonged especially to the böri retinue rather than to ordinary tribesmen. Golden adds that the legend reaches us through Chinese renderings, so it is better evidence of ideology than of genealogy, and 'Türk' itself became a political label for peoples who did not descend from the original tribe."
+    },
+    {
+      "q": "How did Tang-Türk interaction produce a 'symbiosis' of cultures?",
+      "a": "The Tang had steppe-influenced northern roots (ayran had replaced tea at court), and Taizong, called 'a veritable Chinese kaghan', claimed after 630 that the nomads followed him 'like a father or mother'. Chinese rulers sent over seventy missions to Türk rulers between 545 and 742, and the Türks over ninety in return, often for dynastic marriage, which was cheaper than border defence. Meanwhile Central Asian music, dance and fashions flooded the Tang capitals, so the relationship combined warfare and manipulation with political and cultural exchange."
+    },
+    {
+      "q": "What do the Orkhon inscriptions reveal about kut and törü?",
+      "a": "They present the qaghan as 'heaven-like, heaven-conceived' and as holding qut, heaven-granted fortune or mandate, a life force shared by the royal clan. Törü is the law the qaghan furnishes, comparable to the later yasa. Tonyuquq's stele (c. 726) has Tengri rebuke the Türks for abandoning their khan, while Bilge and Kül Tegin blame unwise kaghans, Chinese 'sweet words' and silk, and discord between the begler and the bodun."
+    },
+    {
+      "q": "If the inscriptions blame 'unwise Kaghans', what was the structural flaw?",
+      "a": "The deeper weakness was structural: the qaghanate was split between east and west, any member of the royal clan could claim supreme power, and the succession rules (lateral, brother to brother) were undermined by impatient rivals. This bred chronic throne wars between brothers and cousins, which the Sui and Tang deepened through agents and alliances. Discord between the begs and the bodun was the social counterpart of the same fragility."
+    },
+    {
+      "q": "What is the difference between qut and the Chinese Mandate of Heaven?",
+      "a": "The readings do not set out a detailed doctrinal difference. Golden describes qut as heaven-granted good fortune and mandate to rule, explicitly parallel to the Chinese 'son of heaven', and leaves open whether the resemblance reflects borrowing from China or a shared pool of steppe and Chinese ideas. Findley likewise treats it as a heavenly mandate shared by the royal clan, so the similarity is clear but its explanation remains unresolved."
+    },
+    {
+      "q": "How does Türk-Iranian symbiosis challenge the concept of 'ethno-nationalism' in ancient history?",
+      "a": "Findley argues that the search for Turkic origins 'leads to a multiethnic and multilingual steppe milieu': Ashina probably means 'blue' in Iranian, böri is probably an Iranian loanword, the founders bore non-Turkic names, and 'Türk' became a political label for peoples who did not descend from the original tribe. The earliest Turkic inscriptions already contain Sogdian words, and Sogdians served the empire as merchants, scribes, diplomats and officials. The Türk polity was therefore polyethnic rather than an ethnic essence."
+    },
+    {
+      "q": "Unlike the Xiongnu, how did the Türks behave in trade?",
+      "a": "Findley defines the pre-Islamic Turkic states as 'trade-tribute empires': unlike the Xiongnu, they extracted tribute and also traded directly or patronised merchants among their subjects, above all the Sogdians. Golden shows that silk was diplomatic currency and international money whose control legitimated sovereignty, and that Sogdian middlemen linked the Türks to markets from Inner Mongolia to Byzantium."
+    },
+    {
+      "q": "Why would a nomadic empire build a city and adopt a foreign, ascetic religion?",
+      "a": "The seminar's framing is that the Uighurs extracted so much silk and wealth from the Tang that they needed a fixed centre to store it and Sogdian administrators to manage it, while Manichaeism, a universal religion, elevated the qaghan above local tribal traditions. The readings confirm that they built Ordubalik and that Bögü Qaghan converted in 762 under Sogdian Manichaean influence, after An Lushan's revolt made the Tang dependent on them. Manichaeism had ascetic 'elect' and lay 'listeners', though the readings do not describe Uighur vegetarian practice."
+    },
+    {
+      "q": "How did the Khazar Empire reflect the survival and adaptation of Turkic political norms in Western Eurasia?",
+      "a": "The Khazars (630–965) were the only western kaghanate between the Türks and the Mongols, keeping a kaghan whose sacred authority is illustrated by al-Istakhri's report that kaghans were killed when their foretold years of rule ended. Their ruling clan adopted Judaism in the late eighth or early ninth century, which Findley reads as a universal religion without political entanglement. Byzantines called Khazaria 'Eastern Tourkia', and Rus' allied with Oghuz tribes overwhelmed them by the late tenth century."
+    },
+    {
+      "q": "What were the origins of the Türks and the Ashina clan?",
+      "a": "The readings stress how little is known. Chinese accounts make the Ashina a Xiongnu branch and place them in Gansu and Xinjiang before a fifth-century move to the Altai, where they were Rouran ironsmiths; Golden says the clan name probably means 'blue' (the east) and may be eastern Iranian or Tokharian, and Findley notes mixed antecedents and three origin myths. Bumïn's rise from 546 is covered separately: he crushed a Tiele revolt, was refused an Avar bride, and destroyed the Avar Empire in 552."
+    },
+    {
+      "q": "How did the Tabghach elite become Sinicized, and how did they keep some cultural distinction?",
+      "a": "Northern Wei (386–534) was ruled by a small Tabghach elite, only about 20 percent across 119 clans, governing Chinese and tribal subjects through separate administrations. In the late fifth century Xiao Wen-ti banned Tabghach language, names and dress at court, took the name Yuan, moved the capital to Luoyang and promoted Buddhism. The separate administrations for tribal subjects were one institutional distinction, but the readings describe Sinicization far more fully than any deliberate preservation, and Golden notes that the confidence of 'irresistible' Chinese cultural attraction can itself be questioned."
+    },
+    {
+      "q": "Who were the Tabghach, Asian Avars and Hephthalites, and how did they shape the steppe before the Türks?",
+      "a": "After the Xiongnu-Han era, Tabghach (Tuoba) ruled northern China as Northern Wei (386–534), holding the Yellow River region and by 439 Xinjiang and part of the steppe, with a capital supported by 100,000 soldiers and reputedly a million horses. The Asian Avars (Hua/Rouran) ruled Mongolia from the Gobi to Baikal and from Xinjiang to Manchuria; the Chinese sobriquet Rouran became the mocking Ruanruan, the people called themselves Abar/Avar, and Shelun first took the Qaghan title. The Hephthalites, from 'Hunnic' groups leaving the Altai around 350–370, came under the Hephthal dynasty in the mid-fifth century and controlled Sogdia, much of Xinjiang and northern India, blending Kushan and Graeco-Bactrian traditions with Buddhism, Zoroastrianism, Hinduism, Christianity and Manichaeism."
+    },
+    {
+      "q": "What led to the collapse of the Eastern Türk Qaghanate, and how did Ilterish restore it?",
+      "a": "The Tang bought off the eastern qaghan Xieli while fostering Ashina feuds, and snow and famine helped; he died a captive in 630, perhaps a million nomads surrendered, and Taizong took the title Tian Kehan. Ilterish, aided by the commander Tonyuquq, refounded the empire by 682, beginning with seventeen warriors and some 700 men, 'like a wolf' against sheep-like enemies. The Orkhon inscriptions reasserted Türk identity through Tengri's favour, possession of Ötüken, and rejection of Chinese 'sweet words' and silk, and Tonyuquq dissuaded Bilge from building Buddhist and Taoist temples."
+    },
+    {
+      "q": "What made steppe empires powerful but also fragile and prone to collapse?",
+      "a": "Power rested on pastoral wealth, horses, trade routes, tribute and raiding, all redistributed to followers, so a qaghan was 'loved' only while he fed, clothed and enriched them. Fragility came from the east-west split, open claims by any royal-clan member, succession rules undermined by impatient rivals, and Chinese manipulation, which together explain the repeated collapses. The Uighurs add a further pattern: their wealth, city and Manichaean court order ended when the Kirghiz destroyed them in 840."
+    }
+  ],
+  "traps": [
+    "Calling the eastern and western qaghans equals - the eastern qaghan was senior.",
+    "Saying Tonyuquq urged Bilge to build temples - he dissuaded him, arguing that fixed structures threatened nomadic mobility and martial vigour.",
+    "Assuming böri ('wolf') is native Turkic - it is probably an Iranian loanword, as Ashina ('blue') likely is.",
+    "Thinking royal blood could be shed in battle - executions were by silk-cord strangulation, since the qaghan's blood was sacred.",
+    "Confusing 552 (founding of the Türk state) with 439 (Ashina as Rouran smiths), 630 (Xieli captured) and 682 (Ilterish's restoration); likewise importing Dandanaqan (1040) or Manzikert (1071), which belong to later Seljuk material - Talas (751) is the only named battle here.",
+    "Treating qut as simply the Chinese Mandate of Heaven, or the she-wolf myth as reliable genealogy - Golden leaves borrowing versus sharing open, and the myth is better evidence of ideology than descent."
+  ],
+  "sources": [
+    "_notes/readings/T2_golden_heavenly_qaghans.md",
+    "_notes/readings/T2_findley_preislamic_turks.md",
+    "_extracted/Seminar Topic 2.pptx.txt",
+    "_extracted/text/T2_Turkic civilisation and the Great Steppe/Seminar Materials/2 week 2026.pptx.txt"
+  ]
+}
